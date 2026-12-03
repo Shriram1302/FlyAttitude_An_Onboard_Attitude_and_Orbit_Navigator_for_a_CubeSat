@@ -1,0 +1,1 @@
+-debug "typical" "tb_flyattitude_soc" -s "sim_p3_soc" 

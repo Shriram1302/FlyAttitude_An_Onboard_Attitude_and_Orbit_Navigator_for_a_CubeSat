@@ -1,0 +1,24 @@
+Vivado Simulator 2018.3
+Copyright 1986-1999, 2001-2018 Xilinx, Inc. All Rights Reserved.
+Running: C:/Xilinx/Vivado/2018.3/bin/unwrapped/win64.o/xelab.exe -wto e9272229034b416c80be0efe8863ad0d --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot tb_pcmac_verif_behav xil_defaultlib.tb_pcmac_verif xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module xil_defaultlib.posar_lzc(WIDTH=15,CW=4)
+Compiling module xil_defaultlib.posar_decoder(N=16,ES=1,WORK_W=2...
+Compiling module xil_defaultlib.posar_lzc(WIDTH=40,CW=6)
+Compiling module xil_defaultlib.posar_encoder(N=16,ES=1,WORK_W=2...
+Compiling module xil_defaultlib.posar_fma(N=16,ES=1)
+Compiling module xil_defaultlib.posar_lzc(WIDTH=256,CW=9)
+Compiling module xil_defaultlib.posar_encoder_pipe(WORK_W=20,EW=...
+Compiling module xil_defaultlib.posar_quire_param(N=16,ES=1)
+Compiling module xil_defaultlib.posar_fma_pipe(N=16,ES=1)
+Compiling module xil_defaultlib.posar_lzc(WIDTH=20,CW=5)
+Compiling module xil_defaultlib.posar_add_pipe(N=16,ES=1)
+Compiling module xil_defaultlib.posit_cordic_pcmac(MAX_ITER=16)
+Compiling module xil_defaultlib.tb_pcmac_verif
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot tb_pcmac_verif_behav

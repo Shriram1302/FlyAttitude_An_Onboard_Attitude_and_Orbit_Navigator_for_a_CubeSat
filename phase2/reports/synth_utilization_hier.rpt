@@ -1,0 +1,49 @@
+Copyright 1986-2018 Xilinx, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2018.3 (win64) Build 2405991 Thu Dec  6 23:38:27 MST 2018
+| Date         : Mon Nov 30 20:39:36 2026
+| Host         : Santhosh running 64-bit major release  (build 9200)
+| Command      : report_utilization -hierarchical -hierarchical_depth 3 -file {C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/reports/synth_utilization_hier.rpt}
+| Design       : soc_top_boolean
+| Device       : 7s50csga324-1
+| Design State : Synthesized
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Utilization Design Information
+
+Table of Contents
+-----------------
+1. Utilization by Hierarchy
+
+1. Utilization by Hierarchy
+---------------------------
+
++----------------------+------------------------+------------+------------+---------+------+------+--------+--------+--------------+
+|       Instance       |         Module         | Total LUTs | Logic LUTs | LUTRAMs | SRLs |  FFs | RAMB36 | RAMB18 | DSP48 Blocks |
++----------------------+------------------------+------------+------------+---------+------+------+--------+--------+--------------+
+| soc_top_boolean      |                  (top) |      18702 |      18654 |      48 |    0 | 6307 |      4 |      0 |           25 |
+|   (soc_top_boolean)  |                  (top) |          2 |          2 |       0 |    0 |    5 |      0 |      0 |            0 |
+|   u_soc              |        flyattitude_soc |      18700 |      18652 |      48 |    0 | 6302 |      4 |      0 |           25 |
+|     u_fp64_accel     |        fp64_mmio_accel |        586 |        586 |       0 |    0 |  755 |      0 |      0 |            9 |
+|       (u_fp64_accel) |        fp64_mmio_accel |         99 |         99 |       0 |    0 |  233 |      0 |      0 |            0 |
+|       u_mult         |      double_multiplier |        487 |        487 |       0 |    0 |  522 |      0 |      0 |            9 |
+|     u_gpio           |                   gpio |         23 |         23 |       0 |    0 |   45 |      0 |      0 |            0 |
+|     u_i2c            |         i2c_controller |         74 |         74 |       0 |    0 |   82 |      0 |      0 |            0 |
+|     u_interconnect   |   soc_bus_interconnect |          2 |          2 |       0 |    0 |    1 |      0 |      0 |            0 |
+|     u_pcmac          |     posit_cordic_pcmac |      15398 |      15398 |       0 |    0 | 3262 |      0 |      0 |           12 |
+|       (u_pcmac)      |     posit_cordic_pcmac |        602 |        602 |       0 |    0 |  533 |      0 |      0 |            0 |
+|       u_angle_adder  |         posar_add_pipe |       1473 |       1473 |       0 |    0 |  259 |      0 |      0 |            0 |
+|       u_fma_lane1    |         posar_fma_pipe |       2647 |       2647 |       0 |    0 |  396 |      0 |      0 |            4 |
+|       u_fma_lane2    |       posar_fma_pipe_0 |       2600 |       2600 |       0 |    0 |  396 |      0 |      0 |            4 |
+|       u_quire        |      posar_quire_param |       8076 |       8076 |       0 |    0 | 1678 |      0 |      0 |            4 |
+|     u_picorv32       |               picorv32 |       2107 |       2059 |      48 |    0 |  840 |      0 |      0 |            4 |
+|       (u_picorv32)   |               picorv32 |       1493 |       1445 |      48 |    0 |  603 |      0 |      0 |            0 |
+|       pcpi_div       |      picorv32_pcpi_div |        406 |        406 |       0 |    0 |  200 |      0 |      0 |            0 |
+|       pcpi_mul       | picorv32_pcpi_fast_mul |        208 |        208 |       0 |    0 |   37 |      0 |      0 |            4 |
+|     u_ram            |                soc_ram |         37 |         37 |       0 |    0 |    1 |      4 |      0 |            0 |
+|     u_sensor_mailbox |         sensor_mailbox |        310 |        310 |       0 |    0 | 1057 |      0 |      0 |            0 |
+|     u_timer          |                  timer |         43 |         43 |       0 |    0 |  146 |      0 |      0 |            0 |
+|     u_uart           |        uart_controller |        120 |        120 |       0 |    0 |  113 |      0 |      0 |            0 |
++----------------------+------------------------+------------+------------+---------+------+------+--------+--------+--------------+
+
+

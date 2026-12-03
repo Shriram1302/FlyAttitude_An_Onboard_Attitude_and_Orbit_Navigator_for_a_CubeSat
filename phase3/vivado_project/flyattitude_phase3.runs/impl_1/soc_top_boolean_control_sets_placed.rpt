@@ -1,0 +1,312 @@
+Copyright 1986-2018 Xilinx, Inc. All Rights Reserved.
+--------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2018.3 (win64) Build 2405991 Thu Dec  6 23:38:27 MST 2018
+| Date         : Tue Dec  1 21:52:09 2026
+| Host         : Santhosh running 64-bit major release  (build 9200)
+| Command      : report_control_sets -verbose -file soc_top_boolean_control_sets_placed.rpt
+| Design       : soc_top_boolean
+| Device       : xc7s50
+--------------------------------------------------------------------------------------------
+
+Control Set Information
+
+Table of Contents
+-----------------
+1. Summary
+2. Histogram
+3. Flip-Flop Distribution
+4. Detailed Control Set Information
+
+1. Summary
+----------
+
++----------------------------------------------------------+-------+
+|                          Status                          | Count |
++----------------------------------------------------------+-------+
+| Number of unique control sets                            |   236 |
+| Unused register locations in slices containing registers |   219 |
++----------------------------------------------------------+-------+
+
+
+2. Histogram
+------------
+
++--------+--------------+
+| Fanout | Control Sets |
++--------+--------------+
+|      1 |            1 |
+|      3 |            1 |
+|      4 |            9 |
+|      5 |            4 |
+|      6 |            5 |
+|      8 |          136 |
+|      9 |            3 |
+|     10 |            2 |
+|     12 |            2 |
+|     13 |            2 |
+|     14 |            1 |
+|     15 |            5 |
+|    16+ |           65 |
++--------+--------------+
+
+
+3. Flip-Flop Distribution
+-------------------------
+
++--------------+-----------------------+------------------------+-----------------+--------------+
+| Clock Enable | Synchronous Set/Reset | Asynchronous Set/Reset | Total Registers | Total Slices |
++--------------+-----------------------+------------------------+-----------------+--------------+
+| No           | No                    | No                     |             217 |          106 |
+| No           | No                    | Yes                    |              90 |           39 |
+| No           | Yes                   | No                     |             132 |           52 |
+| Yes          | No                    | No                     |             769 |          282 |
+| Yes          | No                    | Yes                    |            1685 |          570 |
+| Yes          | Yes                   | No                     |            4008 |         1242 |
++--------------+-----------------------+------------------------+-----------------+--------------+
+
+
+4. Detailed Control Set Information
+-----------------------------------
+
++--------------+-------------------------------------------------------------------+-------------------------------------------------------+------------------+----------------+
+| Clock Signal |                           Enable Signal                           |                    Set/Reset Signal                   | Slice Load Count | Bel Load Count |
++--------------+-------------------------------------------------------------------+-------------------------------------------------------+------------------+----------------+
+|  clk_sys     | u_soc/u_uart/uart_tx_i_1_n_0                                      | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                1 |              1 |
+|  clk_sys     |                                                                   | btn_IBUF[0]                                           |                1 |              3 |
+|  clk_sys     |                                                                   | u_soc/u_picorv32/pcpi_div/instr_rem_i_1_n_0           |                1 |              4 |
+|  clk_sys     |                                                                   | u_soc/u_picorv32/pcpi_mul/instr_mulhu_i_1_n_0         |                1 |              4 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr[31]_i_1_n_0                             | u_soc/u_picorv32/mem_wstrb[3]_i_1_n_0                 |                1 |              4 |
+|  clk_sys     | u_soc/u_picorv32/pcpi_timeout_counter[3]_i_2_n_0                  | u_soc/u_picorv32/pcpi_div/SS[0]                       |                1 |              4 |
+|  clk_sys     | u_soc/u_uart/tx_bit_idx[3]_i_1_n_0                                | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                1 |              4 |
+|  clk_sys     | u_soc/u_uart/rx_bit_idx[3]_i_1_n_0                                | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                2 |              4 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr_reg[2]_rep__2_0[0]                      | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                1 |              4 |
+|  clk_sys     | u_soc/u_pcmac/pipe_cnt[3]_i_1_n_0                                 | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                2 |              4 |
+|  clk_sys     | u_soc/u_picorv32/is_lui_auipc_jal_jalr_addi_add_sub0              | u_soc/u_picorv32/instr_lhu_i_1_n_0                    |                1 |              4 |
+|  clk_sys     | u_soc/u_picorv32/latched_rd[4]_i_1_n_0                            | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                1 |              5 |
+|  clk_sys     | u_soc/u_pcmac/iter_limit                                          | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                1 |              5 |
+|  clk_sys     | u_soc/u_pcmac/iter_idx[4]_i_1_n_0                                 | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                1 |              5 |
+|  clk_sys     | u_soc/u_pcmac/u_fma_lane2/u_enc/FSM_sequential_state_reg[1]       | u_soc/u_pcmac/fma2_a[4]_i_1_n_0                       |                3 |              5 |
+|  clk_sys     | u_soc/u_pcmac/u_fma_lane1/u_enc/FSM_sequential_state_reg[1]       | u_soc/u_pcmac/u_fma_lane1/s3_shift_amt[8]_i_1_n_0     |                2 |              6 |
+|  clk_sys     | u_soc/u_picorv32/pcpi_mul/E[0]                                    | u_soc/u_picorv32/cpu_state[7]_i_1_n_0                 |                3 |              6 |
+|  clk_sys     | u_soc/u_pcmac/u_fma_lane2/u_enc/FSM_sequential_state_reg[1]       | u_soc/u_pcmac/u_fma_lane2/s3_shift_amt[8]_i_1__0_n_0  |                2 |              6 |
+|  clk_sys     | u_soc/u_pcmac/u_quire/s4b_clr                                     | u_soc/u_pcmac/u_quire/s1a_clr_i_1_n_0                 |                2 |              6 |
+|  clk_sys     | u_soc/u_pcmac/u_angle_adder/u_enc/FSM_sequential_state_reg[0]_rep | u_soc/u_pcmac/u_angle_adder/s2_shift_amt[8]_i_1_n_0   |                3 |              6 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr_reg[4]_rep__1_3[0]                      | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                2 |              8 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr_reg[6]_9[2]                             | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                2 |              8 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr_reg[6]_4[0]                             | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                1 |              8 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr_reg[6]_4[2]                             | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                2 |              8 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr_reg[6]_7[0]                             | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                1 |              8 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr_reg[6]_7[3]                             | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                3 |              8 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr_reg[6]_5[2]                             | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                2 |              8 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr_reg[6]_7[1]                             | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                1 |              8 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr_reg[6]_7[2]                             | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                1 |              8 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr_reg[6]_6[2]                             | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                2 |              8 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr_reg[6]_5[3]                             | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                1 |              8 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr_reg[6]_4[3]                             | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                2 |              8 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr_reg[6]_5[1]                             | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                3 |              8 |
+|  clk_sys     | u_soc/u_picorv32/mem_wstrb_reg[0]_1[0]                            | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                2 |              8 |
+|  clk_sys     | u_soc/u_picorv32/mem_wstrb_reg[1]_0[1]                            | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                1 |              8 |
+|  clk_sys     | u_soc/u_picorv32/mem_wstrb_reg[2]_1[0]                            | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                4 |              8 |
+|  clk_sys     | u_soc/u_picorv32/mem_wstrb_reg[0]_0[0]                            | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                1 |              8 |
+|  clk_sys     | u_soc/u_picorv32/mem_wstrb_reg[1]_0[0]                            | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                1 |              8 |
+|  clk_sys     | u_soc/u_timer/timer_en                                            | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                2 |              8 |
+|  clk_sys     | u_soc/u_uart/rx_bit_idx_reg[0]_0[0]                               | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                2 |              8 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr_reg[2]_rep__1_2[2]                      | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                2 |              8 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr_reg[4]_rep__1_1[1]                      | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                2 |              8 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr_reg[4]_rep__1_4[1]                      | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                3 |              8 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr_reg[4]_rep__1_5[1]                      | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                2 |              8 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr_reg[2]_rep__3_1[0]                      | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                4 |              8 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr_reg[3]_rep__1_2[3]                      | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                2 |              8 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr_reg[4]_rep__1_2[1]                      | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                2 |              8 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr_reg[2]_rep__1_1[1]                      | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                2 |              8 |
+|  clk_sys     | u_soc/u_uart/rx_shift_reg                                         | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                2 |              8 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr_reg[3]_rep__1_1[1]                      | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                3 |              8 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr_reg[3]_rep__1_1[3]                      | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                5 |              8 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr_reg[3]_rep__1_2[0]                      | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                3 |              8 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr_reg[4]_rep__1_2[3]                      | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                2 |              8 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr_reg[4]_rep__1_5[2]                      | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                2 |              8 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr_reg[2]_rep__1_2[3]                      | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                3 |              8 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr_reg[2]_rep__1_3[3]                      | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                3 |              8 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr_reg[4]_rep__1_1[2]                      | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                2 |              8 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr_reg[4]_rep__1_4[0]                      | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                2 |              8 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr_reg[2]_rep__1_1[3]                      | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                3 |              8 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr_reg[2]_rep__1_3[0]                      | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                4 |              8 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr_reg[3]_rep__1_2[2]                      | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                1 |              8 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr_reg[4]_rep__1_1[0]                      | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                3 |              8 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr_reg[2]_rep__1_2[1]                      | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                3 |              8 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr_reg[2]_rep__1_3[2]                      | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                4 |              8 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr_reg[2]_rep__1_2[0]                      | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                2 |              8 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr_reg[2]_rep__1_3[1]                      | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                2 |              8 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr_reg[3]_rep__1_1[0]                      | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                2 |              8 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr_reg[3]_rep__1_1[2]                      | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                4 |              8 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr_reg[4]_rep__1_2[0]                      | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                1 |              8 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr_reg[4]_rep__1_2[2]                      | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                3 |              8 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr_reg[4]_rep__1_3[1]                      | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                2 |              8 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr_reg[4]_rep__1_3[2]                      | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                1 |              8 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr_reg[4]_rep__1_4[2]                      | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                1 |              8 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr_reg[3]_rep__1_2[1]                      | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                2 |              8 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr_reg[4]_rep__1_4[3]                      | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                3 |              8 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr_reg[4]_rep__1_1[3]                      | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                3 |              8 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr_reg[4]_rep__1_3[3]                      | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                3 |              8 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr_reg[4]_rep__1_5[3]                      | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                2 |              8 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr_reg[4]_rep__1_5[0]                      | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                1 |              8 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr_reg[2]_rep__1_1[0]                      | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                2 |              8 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr_reg[2]_rep__1_1[2]                      | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                2 |              8 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr_reg[5]_11[0]                            | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                2 |              8 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr_reg[5]_3[0]                             | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                2 |              8 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr_reg[5]_4[0]                             | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                2 |              8 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr_reg[5]_11[2]                            | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                2 |              8 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr_reg[5]_5[3]                             | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                3 |              8 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr_reg[5]_6[0]                             | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                5 |              8 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr_reg[5]_12[1]                            | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                2 |              8 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr_reg[5]_11[3]                            | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                3 |              8 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr_reg[5]_12[0]                            | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                1 |              8 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr_reg[5]_10[1]                            | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                4 |              8 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr_reg[5]_10[3]                            | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                3 |              8 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr_reg[5]_2[0]                             | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                1 |              8 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr_reg[5]_2[1]                             | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                1 |              8 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr_reg[5]_10[0]                            | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                3 |              8 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr_reg[5]_4[3]                             | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                3 |              8 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr_reg[5]_6[1]                             | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                4 |              8 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr_reg[5]_6[2]                             | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                2 |              8 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr_reg[5]_12[2]                            | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                1 |              8 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr_reg[5]_11[1]                            | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                2 |              8 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr_reg[5]_5[2]                             | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                5 |              8 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr_reg[5]_6[3]                             | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                2 |              8 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr_reg[5]_2[2]                             | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                2 |              8 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr_reg[5]_3[2]                             | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                1 |              8 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr_reg[5]_4[2]                             | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                2 |              8 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr_reg[5]_5[0]                             | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                4 |              8 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr_reg[5]_2[3]                             | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                2 |              8 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr_reg[5]_5[1]                             | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                3 |              8 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr_reg[5]_10[2]                            | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                2 |              8 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr_reg[5]_3[1]                             | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                2 |              8 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr_reg[5]_4[1]                             | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                3 |              8 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr_reg[5]_3[3]                             | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                3 |              8 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr_reg[5]_12[3]                            | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                5 |              8 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr_reg[5]_9[1]                             | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                4 |              8 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr_reg[5]_9[0]                             | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                5 |              8 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr_reg[5]_9[2]                             | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                3 |              8 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr_reg[5]_9[3]                             | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                4 |              8 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr_reg[6]_13[1]                            | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                1 |              8 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr_reg[6]_13[0]                            | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                1 |              8 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr_reg[6]_10[1]                            | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                2 |              8 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr_reg[6]_2[0]                             | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                2 |              8 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr_reg[6]_15[3]                            | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                3 |              8 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr_reg[6]_10[3]                            | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                3 |              8 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr_reg[6]_10[2]                            | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                2 |              8 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr_reg[6]_11[1]                            | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                2 |              8 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr_reg[6]_2[1]                             | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                3 |              8 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr_reg[6]_13[2]                            | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                4 |              8 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr_reg[6]_14[0]                            | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                4 |              8 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr_reg[6]_12[1]                            | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                2 |              8 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr_reg[6]_10[0]                            | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                4 |              8 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr_reg[6]_12[0]                            | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                2 |              8 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr_reg[6]_14[3]                            | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                3 |              8 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr_reg[6]_11[3]                            | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                1 |              8 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr_reg[6]_12[3]                            | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                3 |              8 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr_reg[6]_11[2]                            | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                2 |              8 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr_reg[6]_14[1]                            | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                3 |              8 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr_reg[6]_13[3]                            | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                3 |              8 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr_reg[6]_15[0]                            | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                3 |              8 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr_reg[6]_2[2]                             | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                2 |              8 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr_reg[6]_14[2]                            | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                4 |              8 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr_reg[6]_11[0]                            | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                2 |              8 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr_reg[6]_12[2]                            | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                1 |              8 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr_reg[6]_15[1]                            | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                3 |              8 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr_reg[6]_15[2]                            | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                4 |              8 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr_reg[6]_2[3]                             | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                2 |              8 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr_reg[6]_6[1]                             | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                2 |              8 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr_reg[6]_8[3]                             | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                2 |              8 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr_reg[6]_8[2]                             | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                2 |              8 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr_reg[6]_8[1]                             | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                2 |              8 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr_reg[6]_9[0]                             | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                4 |              8 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr_reg[6]_9[3]                             | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                2 |              8 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr_reg[6]_5[0]                             | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                2 |              8 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr_reg[6]_4[1]                             | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                2 |              8 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr_reg[6]_9[1]                             | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                2 |              8 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr_reg[6]_6[3]                             | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                1 |              8 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr_reg[6]_8[0]                             | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                2 |              8 |
+|  clk_sys     | u_soc/u_uart/tx_shift_reg[8]_i_1_n_0                              | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                2 |              9 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr_reg[2]_rep__3_4[0]                      | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                4 |              9 |
+|  clk_sys     | u_soc/u_pcmac/u_fma_lane2/u_enc/FSM_sequential_state_reg[1]       | u_soc/u_pcmac/fma2_c[12]_i_1_n_0                      |                4 |              9 |
+|  clk_sys     | u_soc/u_pcmac/u_angle_adder/u_enc/FSM_sequential_state_reg[0]_rep | u_soc/u_pcmac/ang_b[13]_i_1_n_0                       |                4 |             10 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr_reg[2]_rep__2_2[0]                      | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                2 |             10 |
+|  clk_sys     | u_soc/u_pcmac/u_fma_lane2/u_enc/FSM_sequential_state_reg[1]       | u_soc/u_pcmac/u_fma_lane2/s3_sig_oth[19]_i_1__0_n_0   |                5 |             12 |
+|  clk_sys     | u_soc/u_pcmac/u_fma_lane1/u_enc/FSM_sequential_state_reg[1]       | u_soc/u_pcmac/u_fma_lane1/s3_sig_oth[19]_i_1_n_0      |                3 |             12 |
+|  clk_sys     | u_soc/u_pcmac/u_quire/u_enc/quire_en                              | u_soc/u_pcmac/u_quire/s1a_load                        |                3 |             13 |
+|  clk_sys     | u_soc/u_pcmac/u_quire/u_enc/quire_en                              | u_soc/u_pcmac/u_quire/s1_load                         |                5 |             13 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr_reg[6]_6[0]                             | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                7 |             14 |
+|  clk_sys     | u_soc/u_pcmac/u_fma_lane1/u_enc/FSM_sequential_state_reg[1]       | u_soc/u_pcmac/u_fma_lane1/u_enc/bits[14]_i_1_n_0      |                4 |             15 |
+|  clk_sys     | u_soc/u_pcmac/u_quire/u_enc/quire_en                              | u_soc/u_pcmac/u_quire/u_enc/bits[14]_i_1__2_n_0       |                5 |             15 |
+|  clk_sys     | u_soc/u_pcmac/u_fma_lane2/s3_sig_dom[38]_i_1__0_n_0               | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                6 |             15 |
+|  clk_sys     | u_soc/u_pcmac/u_angle_adder/u_enc/FSM_sequential_state_reg[0]_rep | u_soc/u_pcmac/u_angle_adder/u_enc/bits[14]_i_1__1_n_0 |                6 |             15 |
+|  clk_sys     | u_soc/u_pcmac/u_fma_lane2/u_enc/FSM_sequential_state_reg[1]       | u_soc/u_pcmac/u_fma_lane2/u_enc/bits[14]_i_1__0_n_0   |                6 |             15 |
+|  clk_sys     | u_soc/u_pcmac/reg_result[15]_i_1_n_0                              | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                6 |             16 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr_reg[3]_rep__3_1[0]                      | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                8 |             16 |
+|  clk_sys     | u_soc/u_pcmac/cyc_cnt[15]_i_1_n_0                                 | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                3 |             16 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr_reg[2]_rep__2_1[0]                      | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                5 |             16 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr_reg[2]_rep__2_3[0]                      | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                6 |             16 |
+|  clk_sys     | u_soc/u_picorv32/mem_wstrb_reg[2]_0[0]                            | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                6 |             16 |
+|  clk_sys     | u_soc/u_picorv32/mem_wstrb_reg[0]_2[0]                            | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                8 |             16 |
+|  clk_sys     | u_soc/u_pcmac/u_fma_lane2/s3_sig_dom[38]_i_1__0_n_0               | u_soc/u_pcmac/u_fma_lane2/s3_sig_dom[23]_i_1__0_n_0   |                4 |             16 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr_reg[5]_7[0]                             | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                6 |             16 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr_reg[4]_rep__2_1[0]                      | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                6 |             16 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr_reg[3]_rep__2_2[0]                      | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                5 |             16 |
+|  clk_sys     | u_soc/u_uart/tx_clk_cnt[15]_i_1_n_0                               | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                4 |             16 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr_reg[5]_8[0]                             | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |               10 |             16 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr_reg[3]_rep__2_1[0]                      | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                7 |             16 |
+|  clk_sys     | u_soc/u_pcmac/u_fma_lane1/u_enc/FSM_sequential_state_reg[1]       | u_soc/u_pcmac/u_fma_lane1/s3_sig_dom[23]_i_1_n_0      |                7 |             16 |
+|  clk_sys     | u_soc/u_uart/rx_clk_cnt[15]_i_1_n_0                               | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                6 |             16 |
+|  clk_sys     | u_soc/u_pcmac/reg_perf_cycles[15]_i_1_n_0                         | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                4 |             16 |
+|  clk_sys     | u_soc/u_picorv32/is_lui_auipc_jal_jalr_addi_add_sub0              | u_soc/u_picorv32/decoded_imm[31]_i_1_n_0              |                6 |             20 |
+|  clk_sys     | u_soc/u_picorv32/mem_rdata_q[31]_i_1_n_0                          |                                                       |                5 |             22 |
+|  clk_sys     | u_soc/u_picorv32/is_lui_auipc_jal_jalr_addi_add_sub0              | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |               10 |             23 |
+|  clk_sys     | u_soc/u_pcmac/u_fma_lane1/u_enc/FSM_sequential_state_reg[1]       | u_soc/u_pcmac/u_fma_lane1/s6_fin_exp[8]_i_1__0_n_0    |               11 |             28 |
+|  clk_sys     | u_soc/u_pcmac/u_angle_adder/u_enc/FSM_sequential_state_reg[0]_rep | u_soc/u_pcmac/u_angle_adder/s6_fin_exp[8]_i_1_n_0     |                9 |             28 |
+|  clk_sys     | u_soc/u_pcmac/u_fma_lane2/u_enc/FSM_sequential_state_reg[1]       | u_soc/u_pcmac/u_fma_lane2/s6_fin_exp[8]_i_1__1_n_0    |               16 |             28 |
+|  clk_sys     | u_soc/u_pcmac/u_quire/u_enc/quire_en                              |                                                       |               17 |             30 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr[31]_i_1_n_0                             |                                                       |               12 |             30 |
+|  clk_sys     | u_soc/u_picorv32/pcpi_div/divisor                                 | u_soc/u_picorv32/pcpi_div/divisor[30]_i_1_n_0         |               10 |             31 |
+|  clk_sys     | u_soc/u_picorv32/mem_wstrb_reg[2]_3[0]                            | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |               14 |             32 |
+|  clk_sys     | u_soc/u_picorv32/mem_wdata[31]_i_1_n_0                            |                                                       |                9 |             32 |
+|  clk_sys     | u_soc/u_timer/mtime[31]_i_1_n_0                                   | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |                9 |             32 |
+|  clk_sys     | u_soc/u_timer/mtime[63]_i_1_n_0                                   | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |               10 |             32 |
+|  clk_sys     | u_soc/u_picorv32/mem_wstrb_reg[3]_0[0]                            | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |               14 |             32 |
+|  clk_sys     | u_soc/u_picorv32/pcpi_div/dividend                                |                                                       |                8 |             32 |
+|  clk_sys     | u_soc/u_picorv32/pcpi_div/divisor                                 |                                                       |               11 |             32 |
+|  clk_sys     | u_soc/u_picorv32/pcpi_div/quotient                                | u_soc/u_picorv32/pcpi_div/quotient_msk[31]_i_1_n_0    |               11 |             32 |
+|  clk_sys     | u_soc/u_picorv32/mem_wstrb_reg[2]_2[0]                            | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |               18 |             32 |
+|  clk_sys     | u_soc/u_picorv32/reg_op2[31]_i_1_n_0                              |                                                       |               12 |             32 |
+|  clk_sys     | u_soc/u_picorv32/pcpi_div/quotient_msk                            | u_soc/u_picorv32/pcpi_div/quotient_msk[31]_i_1_n_0    |                9 |             32 |
+|  clk_sys     | u_soc/u_picorv32/pcpi_mul/pcpi_wr0                                |                                                       |               11 |             32 |
+|  clk_sys     | u_soc/u_picorv32/reg_op1[31]_i_1_n_0                              |                                                       |               18 |             32 |
+|  clk_sys     | u_soc/u_picorv32/mem_addr_reg[2]_rep__3_2[0]                      | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |               14 |             32 |
+|  clk_sys     | u_soc/u_picorv32/is_lui_auipc_jal_jalr_addi_add_sub0              |                                                       |               13 |             43 |
+|  clk_sys     | u_soc/u_picorv32/instr_lui0                                       |                                                       |               12 |             43 |
+|  clk_sys     | rst_n                                                             | u_soc/u_picorv32/pcpi_mul/mul_counter[6]              |               17 |             47 |
+|  clk_sys     | u_soc/u_pcmac/y_reg[15]_i_1_n_0                                   | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |               24 |             48 |
+|  clk_sys     | u_soc/u_pcmac/reg_x_out[15]_i_1_n_0                               | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |               25 |             48 |
+|  clk_sys     | u_soc/u_picorv32/cpu_state_reg_n_0_[6]                            | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |               20 |             62 |
+|  clk_sys     | u_soc/u_picorv32/count_instr                                      | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |               16 |             64 |
+|  clk_sys     | u_soc/u_pcmac/u_angle_adder/u_enc/FSM_sequential_state_reg[0]_rep |                                                       |               17 |             72 |
+|  clk_sys     | u_soc/u_pcmac/u_fma_lane2/u_enc/FSM_sequential_state_reg[1]       |                                                       |               43 |             92 |
+|  clk_sys     | u_soc/u_picorv32/cpuregs_reg_r1_0_31_0_5_i_1_n_0                  |                                                       |               12 |             96 |
+|  clk_sys     | u_soc/u_pcmac/u_fma_lane1/u_enc/FSM_sequential_state_reg[1]       |                                                       |               52 |            106 |
+|  clk_sys     | u_soc/u_pcmac/u_quire/q_hi                                        | u_soc/u_pcmac/u_quire/q_hi[126]_i_1_n_0               |               32 |            127 |
+|  clk_sys     | u_soc/u_pcmac/u_quire/u_enc/quire_en                              | u_soc/u_pcmac/u_quire/q_lo_d0                         |               51 |            128 |
+|  clk_sys     | u_soc/u_pcmac/u_quire/q_lo                                        | u_soc/u_pcmac/u_quire/s4b_nar                         |               32 |            128 |
+|  clk_sys     | u_soc/u_pcmac/u_quire/u_enc/quire_en                              | u_soc/u_pcmac/u_quire/s4b_nar                         |               42 |            130 |
+|  clk_sys     | rst_n                                                             |                                                       |               42 |            166 |
+|  clk_sys     |                                                                   | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |               88 |            211 |
+|  clk_sys     |                                                                   |                                                       |              106 |            217 |
+|  clk_sys     | u_soc/u_pcmac/u_quire/u_enc/quire_en                              | u_soc/u_pcmac/u_quire/s2_aligned_r[255]_i_1_n_0       |               72 |            256 |
+|  clk_sys     | u_soc/u_pcmac/u_quire/u_enc/quire_en                              | u_soc/u_pcmac/u_quire/s3_nar_r                        |               68 |            258 |
+|  clk_sys     | u_soc/u_pcmac/u_quire/u_enc/quire_en                              | u_soc/u_pcmac/u_quire/s3a_nar_r                       |               56 |            260 |
+|  clk_sys     | u_soc/u_pcmac/u_angle_adder/u_enc/FSM_sequential_state_reg[0]_rep | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |              109 |            325 |
+|  clk_sys     | u_soc/u_pcmac/u_fma_lane2/u_enc/FSM_sequential_state_reg[1]       | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |              146 |            444 |
+|  clk_sys     | u_soc/u_pcmac/u_fma_lane1/u_enc/FSM_sequential_state_reg[1]       | u_soc/u_pcmac/u_fma_lane2/u_enc/rst_sync_reg[2]       |              143 |            459 |
+|  clk_sys     | u_soc/u_pcmac/u_quire/u_enc/quire_en                              | u_soc/u_pcmac/u_quire/u_enc/s0_exp_ab0                |              275 |            870 |
++--------------+-------------------------------------------------------------------+-------------------------------------------------------+------------------+----------------+
+
+

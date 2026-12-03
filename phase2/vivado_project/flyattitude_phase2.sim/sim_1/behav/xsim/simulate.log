@@ -1,0 +1,11 @@
+Vivado Simulator 2018.3
+Time resolution is 1 ps
+============================================================================
+ TB_ONECASE : P(32,2) FMA Single Testcase (2.0 * 3.0 + 1.5)
+   Inputs   : A=0x48000000 (2.0), B=0x4C000000 (3.0), C=0x44000000 (1.5)
+   Expected : 0x57000000 (7.5)
+   Actual   : 0x57000000 | Status=0x00050012 (cycles=5) | Time=1220.0 ns
+   Result   : PASS
+============================================================================
+[INFO] Simulation paused at 1220.0 ns with inputs held constant.
+[INFO] Next in Vivado Tcl Console: type `run 100ns` to continue 100ns.

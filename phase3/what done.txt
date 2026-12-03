@@ -1,0 +1,115 @@
+Analyzed posit_cordic_pcmac.v:L1-175
+Ran compute exact P(16,1) constants
+Ran scaffold phase3 directory without FPU
+Analyzed flyattitude_soc.v:L120-167
+Analyzed posit_cordic_pcmac.v:L580-625
+Edited posit_cordic_pcmac.v
+Edited posit_cordic_pcmac.v
+Edited soc_bus_interconnect.v
+Edited soc_bus_interconnect.v
+Edited soc_bus_interconnect.v
+Edited flyattitude_soc.v
+Edited flyattitude_soc.v
+Edited flyattitude_soc.v
+Edited flyattitude_soc.v
+Edited soc_top_boolean.v
+Edited sensor_mailbox.v
+Analyzed flyattitude_nav.s:L1-200
+Analyzed flyattitude_nav.s:L201-326
+Edited flyattitude_nav.s
+Analyzed gen_vectors_p2.py:L1-180
+Analyzed gen_vectors_p2.py:L181-343
+Created gen_vectors_p3.py
+Ran generate P(16,1) vectors and assemble firmware
+Analyzed tb_pcmac_verif.v:L1-160
+Analyzed tb_pcmac_verif.v:L470-537
+Analyzed tb_pcmac_verif.v:L161-320
+Created tb_pcmac_verif.v
+Created tb_flyattitude_soc.v
+Created tb_onecase.v
+Ran compile and run all Phase-3 P(16,1) testbenches
+
+Created `phase3` (FPU-free `P(16,1)`) RTL, firmware, 250 `P(16,1)` vectors, and testbenches; running `tb_pcmac_verif`, `tb_flyattitude_soc`, and `tb_onecase` in Vivado `xsim`. Waiting for completion.
+
+Analyzed output.txt:L80-175
+Created create_vivado_project.tcl
+Created run_synth_boolean.tcl
+Created analyze_phase3.py
+Created run_all_p3.ps1
+Ran run phase3 sims and Vivado synth
+
+I have started the Phase-3 (`P(16,1)`, FPU-free) full verification and Vivado synthesis/implementation run (`run_all_p3.ps1 -RunSynth`) in the background and am waiting for it to complete before inspecting the utilization, timing, power, and DRC reports.
+
+Analyzed impl_utilization_hier.rpt:L15-47
+Analyzed impl_timing.rpt:L115-175
+Analyzed impl_power.rpt:L25-158
+Analyzed impl_drc.rpt:L1-66
+Analyzed phase3_summary_report.txt:L1-32
+Analyzed impl_timing.rpt:L176-260
+Analyzed impl_utilization.rpt:L1-100
+Ran filter task-722 simulation and Vivado log
+Analyzed impl_timing.rpt:L295-390
+Ran verify no Vivado errors or DRCs in log
+Analyzed impl_utilization.rpt:L101-222
+Analyzed output.txt:L190-265
+Analyzed output.txt:L80-100
+Ran list phase3 scripts directory
+Analyzed create_vivado_project.tcl:L1-45
+Created run_vivado_sim.tcl
+Created README.md
+Edited README.md
+Analyzed README.md:L1-53
+
+The FPU-free **Posit(16,1)** (`P(16,1)`) CubeSat navigation SoC has been created in `C:\Users\santh\OneDrive\Dokumen\EDUCATION IN ECE\VLSI\Projects\CubeSat\phase3`, verified in Vivado `xsim`, and synthesized/implemented in Vivado 2018.3 (`xc7s50csga324-1`). `phase1_test` and `phase2_test` were left untouched.
+
+---
+
+### 1. Architectural Changes Implemented in `phase3`
+- **IEEE-754 FPU Removed**: Excluded `fp64_mmio_accel.v` and `double_multiplier.v`, removed `u_fp64_accel` and all `fpu_*` ports/wires from [flyattitude_soc.v](file:///C:/Users/santh/OneDrive/Dokumen/EDUCATION%20IN%20ECE/VLSI/Projects/CubeSat/phase3/rtl/soc/flyattitude_soc.v), and stripped Slave 2 (`0x2000_xxxx`) from [soc_bus_interconnect.v](file:///C:/Users/santh/OneDrive/Dokumen/EDUCATION%20IN%20ECE/VLSI/Projects/CubeSat/phase3/rtl/soc/soc_bus_interconnect.v) (`0x2000_xxxx` safely resolves to `unmapped_ready` / `32'hDEADBEEF`).
+- **Converted Datapath from `P(32,2)` to `P(16,1)`**:
+  - Updated `N=16, ES=1`, `MAX_ITER=16` CORDIC iterations, and `QUIRE_W=256` (`Q_WORDS=8`) in [posit_cordic_pcmac.v](file:///C:/Users/santh/OneDrive/Dokumen/EDUCATION%20IN%20ECE/VLSI/Projects/CubeSat/phase3/rtl/pcmac/posit_cordic_pcmac.v), [flyattitude_soc.v](file:///C:/Users/santh/OneDrive/Dokumen/EDUCATION%20IN%20ECE/VLSI/Projects/CubeSat/phase3/rtl/soc/flyattitude_soc.v), and [soc_top_boolean.v](file:///C:/Users/santh/OneDrive/Dokumen/EDUCATION%20IN%20ECE/VLSI/Projects/CubeSat/phase3/rtl/soc/soc_top_boolean.v).
+  - Updated default reset telemetry constants in [sensor_mailbox.v](file:///C:/Users/santh/OneDrive/Dokumen/EDUCATION%20IN%20ECE/VLSI/Projects/CubeSat/phase3/rtl/soc/sensor_mailbox.v) and re-targeted the RV32IM flight firmware in [flyattitude_nav.s](file:///C:/Users/santh/OneDrive/Dokumen/EDUCATION%20IN%20ECE/VLSI/Projects/CubeSat/phase3/firmware/flyattitude_nav.s) (assembled to `354` instructions / `1416` bytes in [firmware.hex](file:///C:/Users/santh/OneDrive/Dokumen/EDUCATION%20IN%20ECE/VLSI/Projects/CubeSat/phase3/rtl/soc/firmware.hex)).
+  - Added [gen_vectors_p3.py](file:///C:/Users/santh/OneDrive/Dokumen/EDUCATION%20IN%20ECE/VLSI/Projects/CubeSat/phase3/ref/gen_vectors_p3.py) (`250` `P(16,1)` vectors) and GUI/batch automation ([run_all_p3.ps1](file:///C:/Users/santh/OneDrive/Dokumen/EDUCATION%20IN%20ECE/VLSI/Projects/CubeSat/phase3/run_all_p3.ps1), [create_vivado_project.tcl](file:///C:/Users/santh/OneDrive/Dokumen/EDUCATION%20IN%20ECE/VLSI/Projects/CubeSat/phase3/scripts/create_vivado_project.tcl), [run_synth_boolean.tcl](file:///C:/Users/santh/OneDrive/Dokumen/EDUCATION%20IN%20ECE/VLSI/Projects/CubeSat/phase3/scripts/run_synth_boolean.tcl), [run_vivado_sim.tcl](file:///C:/Users/santh/OneDrive/Dokumen/EDUCATION%20IN%20ECE/VLSI/Projects/CubeSat/phase3/scripts/run_vivado_sim.tcl)).
+
+---
+
+### 2. Simulation Verification Results (Vivado `xsim` 2018.3)
+Executed via [run_all_p3.ps1](file:///C:/Users/santh/OneDrive/Dokumen/EDUCATION%20IN%20ECE/VLSI/Projects/CubeSat/phase3/run_all_p3.ps1) `-RunSynth`:
+- [tb_pcmac_verif.v](file:///C:/Users/santh/OneDrive/Dokumen/EDUCATION%20IN%20ECE/VLSI/Projects/CubeSat/phase3/tb/tb_pcmac_verif.v): **254 / 254 PASS** (`0` fail)
+  - `posar_fma P(16,1)`: `70/70 PASS`
+  - `posar_quire_param (256b)`: `40/40 PASS`
+  - `P-CMAC MMIO Arith/Faults`: `44/44 PASS` (`40` Arith + `1` Quire + `3` Protocol)
+  - `P-CMAC CORDIC Rotation`: `50/50 PASS` (`max=5.8600e-03`, `mean=1.2454e-03`)
+  - `P-CMAC CORDIC Vectoring`: `50/50 PASS` (angle `max=9.7700e-04 rad`, `mean=3.2737e-04 rad`; mag `max=3.1200e-02`, `mean=5.6770e-03`)
+- [tb_flyattitude_soc.v](file:///C:/Users/santh/OneDrive/Dokumen/EDUCATION%20IN%20ECE/VLSI/Projects/CubeSat/phase3/tb/tb_flyattitude_soc.v): **3 / 3 PASS** (`trap=0`)
+  - Boot + Cycle 1 nav update (`EST_RX=0x4000, YAW=0x3920`), Cycle 2 correction (`EST_RX=0x5400 [2.5], YAW=0x4922 [pi/2]`), Cycle 3 stale-frame rejection (`rej_cnt=1, degraded=1, EST_RX=0x5400`).
+- [tb_onecase.v](file:///C:/Users/santh/OneDrive/Dokumen/EDUCATION%20IN%20ECE/VLSI/Projects/CubeSat/phase3/tb/tb_onecase.v): **PASS** (`trap=0`, `50` P-CMAC MMIO handshakes)
+  - Total end-to-end CubeSat navigation pass @ `25 MHz` (`40 ns` clock): **`987` cycles (`39,480 ns` = `39.48 us`)** (`Boot=202`, `GNSS=133 [EST_RX=0x5000]`, `IMU/Pitch=219 [PITCH_QY=0x2000]`, `MagNorm=127 [MAG_NORM=0x4000]`, `YawVec=72 [YAW_RAD=0x4922]`, `SunRot=158 [SUN_ROT_Y=0x4000]`).
+
+---
+
+### 3. Implemented FPGA Comparison: `phase2_test` (`P(32,2)` + FPU) vs. `phase3` (`P(16,1)`, No FPU)
+Target device: `xc7s50csga324-1` (`25 MHz` / `40.000 ns` system clock).
+
+| Metric | `phase2_test` (`P(32,2)` + FPU) | `phase3` (`P(16,1)`, No FPU) | Delta |
+| :--- | :---: | :---: | :---: |
+| **Total Slice LUTs** (`32,600` avail) | `18,461` (`56.63%`) | `9,963` (`30.56%`) | **`-46.0%`** (`-8,498` LUTs) |
+| **Total Slice Registers / FFs** (`65,200` avail) | `6,322` (`9.70%`) | `4,100` (`6.29%`) | **`-35.1%`** (`-2,222` FFs) |
+| **DSP48 Blocks** (`120` avail) | `25` (`20.83%`) | `7` (`5.83%`) | **`-72.0%`** (`-18` DSP48s) |
+| **Block RAM (`RAMB36`)** (`75` avail) | `4` (`5.33%`) | `4` (`5.33%`) | Unchanged |
+| **`u_fp64_accel` (IEEE-754 FPU)** | `585` LUTs / `755` FFs / `9` DSP48 | **Removed (`0`)** | **`-100%`** |
+| **`u_pcmac` Coprocessor** | `15,163` LUTs / `3,262` FFs / `12` DSP48 | `7,513` LUTs / `1,807` FFs / `3` DSP48 | **`-50.5%`** LUTs |
+| — `u_quire` | `8,061` LUTs (`512`-bit) | `3,585` LUTs (`256`-bit) | **`-55.5%`** LUTs |
+| — `u_fma_lane1` / `u_fma_lane2` | `2,543` / `2,492` LUTs | `1,329` / `1,300` LUTs | **`-47.8%`** LUTs |
+| — `u_angle_adder` | `1,466` LUTs | `752` LUTs | **`-48.7%`** LUTs |
+| **`clk_sys` Setup Slack (`WNS`, `40 ns`)** | `+1.372 ns` | **`+12.894 ns`** (`WHS = +0.031 ns`) | **`+11.522 ns`** margin |
+| **Estimated `Fmax` (`clk_sys`)** | `~25.89 MHz` | **`~36.89 MHz`** | **`+42.5%`** |
+| **Total / Dynamic Power** | `0.114 W` / `0.040 W` | **`0.106 W` / `0.034 W`** | **`-15.0%`** dynamic |
+| **DRC Status** | Clean | **0 Errors / 0 Critical Warnings** (`6` benign `DPIP-1` warnings) | Clean |
+
+---
+
+### 4. Key Reports & Deliverables
+- Overview & Commands: [README.md](file:///C:/Users/santh/OneDrive/Dokumen/EDUCATION%20IN%20ECE/VLSI/Projects/CubeSat/phase3/README.md)
+- Verification & Error Plot: [phase3_summary_report.txt](file:///C:/Users/santh/OneDrive/Dokumen/EDUCATION%20IN%20ECE/VLSI/Projects/CubeSat/phase3/results/phase3_summary_report.txt), [pcmac_error_analysis.png](file:///C:/Users/santh/OneDrive/Dokumen/EDUCATION%20IN%20ECE/VLSI/Projects/CubeSat/phase3/plots/pcmac_error_analysis.png)
+- Vivado Implementation Reports: [impl_utilization_hier.rpt](file:///C:/Users/santh/OneDrive/Dokumen/EDUCATION%20IN%20ECE/VLSI/Projects/CubeSat/phase3/reports/impl_utilization_hier.rpt), [impl_timing.rpt](file:///C:/Users/santh/OneDrive/Dokumen/EDUCATION%20IN%20ECE/VLSI/Projects/CubeSat/phase3/reports/impl_timing.rpt), [impl_power.rpt](file:///C:/Users/santh/OneDrive/Dokumen/EDUCATION%20IN%20ECE/VLSI/Projects/CubeSat/phase3/reports/impl_power.rpt), [impl_drc.rpt](file:///C:/Users/santh/OneDrive/Dokumen/EDUCATION%20IN%20ECE/VLSI/Projects/CubeSat/phase3/reports/impl_drc.rpt)

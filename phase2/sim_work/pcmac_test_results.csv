@@ -1,0 +1,255 @@
+test_id,module,category,expected,actual,error_metric,status,detail
+FMA32_001,posar_fma,FMA_P32,0x00000000,0x00000000,0,PASS,a=0x00000000 b=0x00000000 c=0x00000000
+FMA32_002,posar_fma,FMA_P32,0x40000000,0x40000000,0,PASS,a=0x40000000 b=0x40000000 c=0x00000000
+FMA32_003,posar_fma,FMA_P32,0x57000000,0x57000000,0,PASS,a=0x48000000 b=0x4c000000 c=0x44000000
+FMA32_004,posar_fma,FMA_P32,0x00000000,0x00000000,0,PASS,a=0x40000000 b=0x40000000 c=0xc0000000
+FMA32_005,posar_fma,FMA_P32,0xff800000,0xff800000,0,PASS,a=0x40002000 b=0x3fffc000 c=0xc0000000
+FMA32_006,posar_fma,FMA_P32,0x7d220000,0x7d220000,0,PASS,a=0x7df42400 b=0x7df42400 c=0x8010b95b
+FMA32_007,posar_fma,FMA_P32,0x7d220000,0x7d220000,0,PASS,a=0x7df42400 b=0x7df42400 c=0x8010b95b
+FMA32_008,posar_fma,FMA_P32,0x00e00000,0x00e00000,0,PASS,a=0x00000000 b=0x48000000 c=0x00e00000
+FMA32_009,posar_fma,FMA_P32,0xc0000000,0xc0000000,0,PASS,a=0x48000000 b=0x00000000 c=0xc0000000
+FMA32_010,posar_fma,FMA_P32,0x80000000,0x80000000,0,PASS,a=0x80000000 b=0x40000000 c=0x40000000
+FMA32_011,posar_fma,FMA_P32,0x80000000,0x80000000,0,PASS,a=0x40000000 b=0x80000000 c=0x40000000
+FMA32_012,posar_fma,FMA_P32,0x80000000,0x80000000,0,PASS,a=0x40000000 b=0x40000000 c=0x80000000
+FMA32_013,posar_fma,FMA_P32,0x7fffffff,0x7fffffff,0,PASS,a=0x7fffffff b=0x48000000 c=0x40000000
+FMA32_014,posar_fma,FMA_P32,0x80000001,0x80000001,0,PASS,a=0x80000001 b=0x48000000 c=0xc0000000
+FMA32_015,posar_fma,FMA_P32,0x00000001,0x00000001,0,PASS,a=0x00000001 b=0x38000000 c=0x00000000
+FMA32_016,posar_fma,FMA_P32,0x40000000,0x40000000,0,PASS,a=0x3b504f33 b=0x3b504f33 c=0x38000000
+FMA32_017,posar_fma,FMA_P32,0x00000000,0x00000000,0,PASS,a=0xb6000000 b=0x50000000 c=0x5a000000
+FMA32_018,posar_fma,FMA_P32,0x3921fb54,0x3921fb54,0,PASS,a=0x4c90fdaa b=0x38000000 c=0xc0000000
+FMA32_019,posar_fma,FMA_P32,0x40000000,0x40000000,0,PASS,a=0x0035be70 b=0x0035be70 c=0x40000000
+FMA32_020,posar_fma,FMA_P32,0x79c4bc00,0x79c4bc00,0,PASS,a=0x7ea8d7d8 b=0x0c0c49ba c=0x78dc0800
+FMA32_021,posar_fma,FMA_P32,0x7ccdfcd4,0x7ccdfcd4,0,PASS,a=0x8eae7384 b=0x8e212abb c=0x71d61d5e
+FMA32_022,posar_fma,FMA_P32,0x85675889,0x85675889,0,PASS,a=0x6db87c09 b=0x938de925 c=0x9508aa56
+FMA32_023,posar_fma,FMA_P32,0x7c9fc9a0,0x7c9fc9a0,0,PASS,a=0x71ad1dee b=0x70b89075 c=0x8feec5ca
+FMA32_024,posar_fma,FMA_P32,0x85028e2c,0x85028e2c,0,PASS,a=0x9467ad6e b=0x70144b3f c=0x8ff3877d
+FMA32_025,posar_fma,FMA_P32,0x83b78c47,0x83b78c47,0,PASS,a=0x712301a8 b=0x8ffef896 c=0x70cfe75b
+FMA32_026,posar_fma,FMA_P32,0x78ba5eb0,0x78ba5eb0,0,PASS,a=0x6bd3c658 b=0x66c6810c c=0x7043726e
+FMA32_027,posar_fma,FMA_P32,0x7be29a7c,0x7be29a7c,0,PASS,a=0x71b68958 b=0x6c13b98f c=0x90b8aa33
+FMA32_028,posar_fma,FMA_P32,0x7a847934,0x7a847934,0,PASS,a=0x981c9d33 b=0x8edf52f2 c=0x8edd4b5b
+FMA32_029,posar_fma,FMA_P32,0x83640e10,0x83640e10,0,PASS,a=0x8e431a32 b=0x709b3bbf c=0x97ac2bec
+FMA32_030,posar_fma,FMA_P32,0x83771029,0x83771029,0,PASS,a=0x8ea3dcf5 b=0x708d8a8b c=0x706cb48f
+FMA32_031,posar_fma,FMA_P32,0x7b9980b3,0x7b9980b3,0,PASS,a=0x6c662e61 b=0x70e39529 c=0x70cfb14b
+FMA32_032,posar_fma,FMA_P32,0x83afcf3c,0x83afcf3c,0,PASS,a=0x8f7dc854 b=0x70969d7d c=0x9181e007
+FMA32_033,posar_fma,FMA_P32,0x8499cb77,0x8499cb77,0,PASS,a=0x8ffb1421 b=0x6d9914ad c=0x718238ef
+FMA32_034,posar_fma,FMA_P32,0x7a56fa0f,0x7a56fa0f,0,PASS,a=0x8f120926 b=0x98d19f1d c=0x7130160c
+FMA32_035,posar_fma,FMA_P32,0x7ccf78cc,0x7ccf78cc,0,PASS,a=0x7183f8f6 b=0x71b13bdf c=0x91207926
+FMA32_036,posar_fma,FMA_P32,0x7c19ca6b,0x7c19ca6b,0,PASS,a=0x70b7e23b b=0x6f164d01 c=0x92bf8219
+FMA32_037,posar_fma,FMA_P32,0x7c5c0d26,0x7c5c0d26,0,PASS,a=0x7174e2c4 b=0x6ff72cd3 c=0x950fa4cb
+FMA32_038,posar_fma,FMA_P32,0x87ce30b1,0x87ce30b1,0,PASS,a=0x61353cd4 b=0x90089b77 c=0x71432928
+FMA32_039,posar_fma,FMA_P32,0x7ae8d7b2,0x7ae8d7b2,0,PASS,a=0x90e8553a b=0x93a34b7d c=0x8eea7318
+FMA32_040,posar_fma,FMA_P32,0x7acc80b3,0x7acc80b3,0,PASS,a=0x96c0dc58 b=0x8f3db0dc c=0x9291819a
+FMA32_041,posar_fma,FMA_P32,0x92faedb7,0x92faedb7,0,PASS,a=0x924ce64b b=0x3e3ee72f c=0x460c936a
+FMA32_042,posar_fma,FMA_P32,0x8440d76c,0x8440d76c,0,PASS,a=0x9250cba5 b=0x70786446 c=0x702fd45c
+FMA32_043,posar_fma,FMA_P32,0x7c533ad8,0x7c533ad8,0,PASS,a=0x704b5439 b=0x70df4738 c=0x6dd91872
+FMA32_044,posar_fma,FMA_P32,0x7a3af0b5,0x7a3af0b5,0,PASS,a=0x6881eb6d b=0x7024ac49 c=0x70e611e2
+FMA32_045,posar_fma,FMA_P32,0x834c99db,0x834c99db,0,PASS,a=0x70fc7234 b=0x8e3ef62c c=0x9b1dc440
+FMA32_046,posar_fma,FMA_P32,0x7812d749,0x7812d749,0,PASS,a=0xa4c1d7c9 b=0x8f20b1c6 c=0x70100426
+FMA32_047,posar_fma,FMA_P32,0x7ca5793b,0x7ca5793b,0,PASS,a=0x8e7bcf87 b=0x8f0ffbd9 c=0x6e6d55b3
+FMA32_048,posar_fma,FMA_P32,0x835cbed5,0x835cbed5,0,PASS,a=0x8f23cbf5 b=0x718e8a4c c=0x8e1cee03
+FMA32_049,posar_fma,FMA_P32,0x8712117f,0x8712117f,0,PASS,a=0x9768d0a2 b=0x6a687bac c=0x8f17ae29
+FMA32_050,posar_fma,FMA_P32,0x787aea6f,0x787aea6f,0,PASS,a=0x644d712c b=0x6d35df5a c=0x70874f5b
+FMA32_051,posar_fma,FMA_P32,0x4a252e79,0x4a252e79,0,PASS,a=0x39acd2bf b=0x0b269fdf c=0x4a24b488
+FMA32_052,posar_fma,FMA_P32,0x5c5d97ab,0x5c5d97ab,0,PASS,a=0x4d7fc883 b=0xcfd67d51 c=0x5d39f4ea
+FMA32_053,posar_fma,FMA_P32,0x733d87a3,0x733d87a3,0,PASS,a=0x44ecb547 b=0x4eca68eb c=0x73378e53
+FMA32_054,posar_fma,FMA_P32,0xe444f653,0xe444f653,0,PASS,a=0xe567c572 b=0x3edc5b60 c=0xed93f177
+FMA32_055,posar_fma,FMA_P32,0xa6c2ce24,0xa6c2ce24,0,PASS,a=0x03bcbc32 b=0x9b499d29 c=0xa6c2e9ef
+FMA32_056,posar_fma,FMA_P32,0x88aaddf8,0x88aaddf8,0,PASS,a=0x3e61d897 b=0xbce7650d c=0x88ab2dc3
+FMA32_057,posar_fma,FMA_P32,0x84f0764e,0x84f0764e,0,PASS,a=0xfba2c482 b=0xa1cc1ed3 c=0x84f0764e
+FMA32_058,posar_fma,FMA_P32,0x556809f9,0x556809f9,0,PASS,a=0xc9f47ba3 b=0xa0b64cef c=0xed184d12
+FMA32_059,posar_fma,FMA_P32,0xe56bbb14,0xe56bbb14,0,PASS,a=0x1b88ae98 b=0xeb6058ba c=0xe57d25da
+FMA32_060,posar_fma,FMA_P32,0xce59df83,0xce59df83,0,PASS,a=0x174f072b b=0xe8180060 c=0xce5badc9
+FMA32_061,posar_fma,FMA_P32,0x816bfd19,0x816bfd19,0,PASS,a=0xaa41aa93 b=0x7dc39c21 c=0xe8813f15
+FMA32_062,posar_fma,FMA_P32,0xf22b63a6,0xf22b63a6,0,PASS,a=0xf6f6dec4 b=0x5a2e0d2b c=0x0de529b9
+FMA32_063,posar_fma,FMA_P32,0x7863c08e,0x7863c08e,0,PASS,a=0x72fd1e83 b=0xede238f9 c=0x786409ad
+FMA32_064,posar_fma,FMA_P32,0x5a34c04d,0x5a34c04d,0,PASS,a=0x73da6660 b=0x16451614 c=0xb9039ebe
+FMA32_065,posar_fma,FMA_P32,0x6fda75cb,0x6fda75cb,0,PASS,a=0x7a16e711 b=0x17352ccb c=0x1ab6047c
+FMA32_066,posar_fma,FMA_P32,0xcd3c54f1,0xcd3c54f1,0,PASS,a=0x4f646093 b=0xdcd03748 c=0xf99e91f6
+FMA32_067,posar_fma,FMA_P32,0x8b8b21a0,0x8b8b21a0,0,PASS,a=0x539ee7c3 b=0x4f157145 c=0x8b802d14
+FMA32_068,posar_fma,FMA_P32,0xa5b45732,0xa5b45732,0,PASS,a=0x9438b9d5 b=0x1ef1a0e2 c=0xb1d2ed84
+FMA32_069,posar_fma,FMA_P32,0x9ee45602,0x9ee45602,0,PASS,a=0x19b56f4a b=0x9213fb1c c=0x9ff2ca5a
+FMA32_070,posar_fma,FMA_P32,0x0cd64b4c,0x0cd64b4c,0,PASS,a=0x0472df03 b=0xa3ff7ef2 c=0x0d6164c5
+Q512_001,posar_quire_param,QUIRE512,0x00000000,0x00000000,0,PASS,4-tap 512b exact quire
+Q512_002,posar_quire_param,QUIRE512,0x52000000,0x52000000,0,PASS,4-tap 512b exact quire
+Q512_003,posar_quire_param,QUIRE512,0x00000001,0x00000001,0,PASS,4-tap 512b exact quire
+Q512_004,posar_quire_param,QUIRE512,0x50000000,0x50000000,0,PASS,4-tap 512b exact quire
+Q512_005,posar_quire_param,QUIRE512,0x40000000,0x40000000,0,PASS,4-tap 512b exact quire
+Q512_006,posar_quire_param,QUIRE512,0x80000000,0x80000000,0,PASS,4-tap 512b exact quire
+Q512_007,posar_quire_param,QUIRE512,0x80000000,0x80000000,0,PASS,4-tap 512b exact quire
+Q512_008,posar_quire_param,QUIRE512,0x00000000,0x00000000,0,PASS,4-tap 512b exact quire
+Q512_009,posar_quire_param,QUIRE512,0x4c000000,0x4c000000,0,PASS,4-tap 512b exact quire
+Q512_010,posar_quire_param,QUIRE512,0x7fffffff,0x7fffffff,0,PASS,4-tap 512b exact quire
+Q512_011,posar_quire_param,QUIRE512,0x40000000,0x40000000,0,PASS,4-tap 512b exact quire
+Q512_012,posar_quire_param,QUIRE512,0xaa000000,0xaa000000,0,PASS,4-tap 512b exact quire
+Q512_013,posar_quire_param,QUIRE512,0x30000000,0x30000000,0,PASS,4-tap 512b exact quire
+Q512_014,posar_quire_param,QUIRE512,0x38000000,0x38000000,0,PASS,4-tap 512b exact quire
+Q512_015,posar_quire_param,QUIRE512,0x52e51eb4,0x52e51eb4,0,PASS,4-tap 512b exact quire
+Q512_016,posar_quire_param,QUIRE512,0x873d1c95,0x873d1c95,0,PASS,4-tap 512b exact quire
+Q512_017,posar_quire_param,QUIRE512,0x87a4a507,0x87a4a507,0,PASS,4-tap 512b exact quire
+Q512_018,posar_quire_param,QUIRE512,0x8682764b,0x8682764b,0,PASS,4-tap 512b exact quire
+Q512_019,posar_quire_param,QUIRE512,0x754fd845,0x754fd845,0,PASS,4-tap 512b exact quire
+Q512_020,posar_quire_param,QUIRE512,0x8ef1ca17,0x8ef1ca17,0,PASS,4-tap 512b exact quire
+Q512_021,posar_quire_param,QUIRE512,0x79827c6e,0x79827c6e,0,PASS,4-tap 512b exact quire
+Q512_022,posar_quire_param,QUIRE512,0x7902e078,0x7902e078,0,PASS,4-tap 512b exact quire
+Q512_023,posar_quire_param,QUIRE512,0x78009537,0x78009537,0,PASS,4-tap 512b exact quire
+Q512_024,posar_quire_param,QUIRE512,0x8ab739b5,0x8ab739b5,0,PASS,4-tap 512b exact quire
+Q512_025,posar_quire_param,QUIRE512,0x86ceb03e,0x86ceb03e,0,PASS,4-tap 512b exact quire
+Q512_026,posar_quire_param,QUIRE512,0x88dc2b69,0x88dc2b69,0,PASS,4-tap 512b exact quire
+Q512_027,posar_quire_param,QUIRE512,0x76c189f8,0x76c189f8,0,PASS,4-tap 512b exact quire
+Q512_028,posar_quire_param,QUIRE512,0x79c7ea9f,0x79c7ea9f,0,PASS,4-tap 512b exact quire
+Q512_029,posar_quire_param,QUIRE512,0x8a264577,0x8a264577,0,PASS,4-tap 512b exact quire
+Q512_030,posar_quire_param,QUIRE512,0x74ff8691,0x74ff8691,0,PASS,4-tap 512b exact quire
+Q512_031,posar_quire_param,QUIRE512,0x78875e29,0x78875e29,0,PASS,4-tap 512b exact quire
+Q512_032,posar_quire_param,QUIRE512,0x86a505e6,0x86a505e6,0,PASS,4-tap 512b exact quire
+Q512_033,posar_quire_param,QUIRE512,0x78a2bb2c,0x78a2bb2c,0,PASS,4-tap 512b exact quire
+Q512_034,posar_quire_param,QUIRE512,0x87ad04a6,0x87ad04a6,0,PASS,4-tap 512b exact quire
+Q512_035,posar_quire_param,QUIRE512,0x8bc035c8,0x8bc035c8,0,PASS,4-tap 512b exact quire
+Q512_036,posar_quire_param,QUIRE512,0x791ed01d,0x791ed01d,0,PASS,4-tap 512b exact quire
+Q512_037,posar_quire_param,QUIRE512,0xac6bd6b3,0xac6bd6b3,0,PASS,4-tap 512b exact quire
+Q512_038,posar_quire_param,QUIRE512,0x86ee12ed,0x86ee12ed,0,PASS,4-tap 512b exact quire
+Q512_039,posar_quire_param,QUIRE512,0x8d4cf712,0x8d4cf712,0,PASS,4-tap 512b exact quire
+Q512_040,posar_quire_param,QUIRE512,0x78f0d0c1,0x78f0d0c1,0,PASS,4-tap 512b exact quire
+PCMAC_ARITH_001,posit_cordic_pcmac,PCMAC_ARITH,0x52000000,0x52000000,0,PASS,mode=0
+PCMAC_ARITH_002,posit_cordic_pcmac,PCMAC_ARITH,0x52000000,0x52000000,0,PASS,mode=1
+PCMAC_ARITH_003,posit_cordic_pcmac,PCMAC_ARITH,0xad000000,0xad000000,0,PASS,mode=2
+PCMAC_ARITH_004,posit_cordic_pcmac,PCMAC_ARITH,0x30000000,0x30000000,0,PASS,mode=3
+PCMAC_ARITH_005,posit_cordic_pcmac,PCMAC_ARITH,0x52000000,0x52000000,0,PASS,mode=0
+PCMAC_ARITH_006,posit_cordic_pcmac,PCMAC_ARITH,0x52000000,0x52000000,0,PASS,mode=1
+PCMAC_ARITH_007,posit_cordic_pcmac,PCMAC_ARITH,0xad000000,0xad000000,0,PASS,mode=2
+PCMAC_ARITH_008,posit_cordic_pcmac,PCMAC_ARITH,0x30000000,0x30000000,0,PASS,mode=3
+PCMAC_ARITH_009,posit_cordic_pcmac,PCMAC_ARITH,0x52000000,0x52000000,0,PASS,mode=0
+PCMAC_ARITH_010,posit_cordic_pcmac,PCMAC_ARITH,0x52000000,0x52000000,0,PASS,mode=1
+PCMAC_ARITH_011,posit_cordic_pcmac,PCMAC_ARITH,0xad000000,0xad000000,0,PASS,mode=2
+PCMAC_ARITH_012,posit_cordic_pcmac,PCMAC_ARITH,0x30000000,0x30000000,0,PASS,mode=3
+PCMAC_ARITH_013,posit_cordic_pcmac,PCMAC_ARITH,0x8fcf56dc,0x8fcf56dc,0,PASS,mode=0
+PCMAC_ARITH_014,posit_cordic_pcmac,PCMAC_ARITH,0x664df9f1,0x664df9f1,0,PASS,mode=1
+PCMAC_ARITH_015,posit_cordic_pcmac,PCMAC_ARITH,0xaee91890,0xaee91890,0,PASS,mode=2
+PCMAC_ARITH_016,posit_cordic_pcmac,PCMAC_ARITH,0x8fdf1844,0x8fdf1844,0,PASS,mode=3
+PCMAC_ARITH_017,posit_cordic_pcmac,PCMAC_ARITH,0x8d098068,0x8d098068,0,PASS,mode=0
+PCMAC_ARITH_018,posit_cordic_pcmac,PCMAC_ARITH,0x4c6f5f9b,0x4c6f5f9b,0,PASS,mode=1
+PCMAC_ARITH_019,posit_cordic_pcmac,PCMAC_ARITH,0x9b24f778,0x9b24f778,0,PASS,mode=2
+PCMAC_ARITH_020,posit_cordic_pcmac,PCMAC_ARITH,0x687128f5,0x687128f5,0,PASS,mode=3
+PCMAC_ARITH_021,posit_cordic_pcmac,PCMAC_ARITH,0x9a3eb1eb,0x9a3eb1eb,0,PASS,mode=0
+PCMAC_ARITH_022,posit_cordic_pcmac,PCMAC_ARITH,0xa77e9770,0xa77e9770,0,PASS,mode=1
+PCMAC_ARITH_023,posit_cordic_pcmac,PCMAC_ARITH,0x640e3583,0x640e3583,0,PASS,mode=2
+PCMAC_ARITH_024,posit_cordic_pcmac,PCMAC_ARITH,0x8d649110,0x8d649110,0,PASS,mode=3
+PCMAC_ARITH_025,posit_cordic_pcmac,PCMAC_ARITH,0x6bcab590,0x6bcab590,0,PASS,mode=0
+PCMAC_ARITH_026,posit_cordic_pcmac,PCMAC_ARITH,0x65e613f7,0x65e613f7,0,PASS,mode=1
+PCMAC_ARITH_027,posit_cordic_pcmac,PCMAC_ARITH,0x683f42ec,0x683f42ec,0,PASS,mode=2
+PCMAC_ARITH_028,posit_cordic_pcmac,PCMAC_ARITH,0x8dcfdd39,0x8dcfdd39,0,PASS,mode=3
+PCMAC_ARITH_029,posit_cordic_pcmac,PCMAC_ARITH,0x7621f29d,0x7621f29d,0,PASS,mode=0
+PCMAC_ARITH_030,posit_cordic_pcmac,PCMAC_ARITH,0x41a5e760,0x41a5e760,0,PASS,mode=1
+PCMAC_ARITH_031,posit_cordic_pcmac,PCMAC_ARITH,0x65c758cf,0x65c758cf,0,PASS,mode=2
+PCMAC_ARITH_032,posit_cordic_pcmac,PCMAC_ARITH,0x89fce9dc,0x89fce9dc,0,PASS,mode=3
+PCMAC_ARITH_033,posit_cordic_pcmac,PCMAC_ARITH,0x8fce15a2,0x8fce15a2,0,PASS,mode=0
+PCMAC_ARITH_034,posit_cordic_pcmac,PCMAC_ARITH,0x9bf97000,0x9bf97000,0,PASS,mode=1
+PCMAC_ARITH_035,posit_cordic_pcmac,PCMAC_ARITH,0x982f9236,0x982f9236,0,PASS,mode=2
+PCMAC_ARITH_036,posit_cordic_pcmac,PCMAC_ARITH,0x742d6fba,0x742d6fba,0,PASS,mode=3
+PCMAC_ARITH_037,posit_cordic_pcmac,PCMAC_ARITH,0x8bafa82d,0x8bafa82d,0,PASS,mode=0
+PCMAC_ARITH_038,posit_cordic_pcmac,PCMAC_ARITH,0x66287fa7,0x66287fa7,0,PASS,mode=1
+PCMAC_ARITH_039,posit_cordic_pcmac,PCMAC_ARITH,0x98646d20,0x98646d20,0,PASS,mode=2
+PCMAC_ARITH_040,posit_cordic_pcmac,PCMAC_ARITH,0x69d697b8,0x69d697b8,0,PASS,mode=3
+PCMAC_QUIRE_MMIO,posit_cordic_pcmac,PCMAC_QUIRE,0x52000000,0x52000000,0,PASS,quire_slice7=0x00050000
+PCMAC_ILLEGAL_CMD,posit_cordic_pcmac,PROTOCOL,err_illegal=1,st=0x00010006,0,PASS,Illegal mode rejected
+PCMAC_NAR_FAULT,posit_cordic_pcmac,PROTOCOL,err_nar=1,st=0x0001000a,0,PASS,NaR input flagged
+PCMAC_RST_ACTIVE,posit_cordic_pcmac,PROTOCOL,busy=0_done=0,st=0x00000010,0,PASS,Reset clears active CORDIC
+PCMAC_ROT_001,posit_cordic_pcmac,CORDIC_ROT,0x40000000_0x00000000,0x40000000_0xfef39e9a,ex=0.00e+00_ey=7.11e-08,PASS,cyc=102
+PCMAC_ROT_002,posit_cordic_pcmac,CORDIC_ROT,0x3fff604c_0x1877c2cb,0x3fff604a_0x1877c2ca,ex=7.45e-09_ey=2.33e-10,PASS,cyc=102
+PCMAC_ROT_003,posit_cordic_pcmac,CORDIC_ROT,0x3fff604c_0xe7883d35,0x3fff604a_0xe7883d36,ex=7.45e-09_ey=2.33e-10,PASS,cyc=102
+PCMAC_ROT_004,posit_cordic_pcmac,CORDIC_ROT,0x3ddb3d74_0x38000000,0x3ddb3d80_0x37ffffd6,ex=4.47e-08_ey=7.82e-08,PASS,cyc=102
+PCMAC_ROT_005,posit_cordic_pcmac,CORDIC_ROT,0x3b504f33_0x3b504f33,0x3b504f44_0x3b504f23,ex=6.33e-08_ey=5.96e-08,PASS,cyc=102
+PCMAC_ROT_006,posit_cordic_pcmac,CORDIC_ROT,0x00610b46_0x40000000,0xfef39e9a_0x40000000,ex=7.21e-08_ey=0.00e+00,PASS,cyc=102
+PCMAC_ROT_007,posit_cordic_pcmac,CORDIC_ROT,0x00610b46_0xc0000000,0xfef39e9a_0xc0000000,ex=7.21e-08_ey=0.00e+00,PASS,cyc=102
+PCMAC_ROT_008,posit_cordic_pcmac,CORDIC_ROT,0xc4afb0cc_0x3b504f32,0xc4afb0dd_0x3b504f44,ex=6.33e-08_ey=6.71e-08,PASS,cyc=105
+PCMAC_ROT_009,posit_cordic_pcmac,CORDIC_ROT,0xc4afb0cc_0xc4afb0ce,0xc4afb0dd_0xc4afb0bc,ex=6.33e-08_ey=6.71e-08,PASS,cyc=105
+PCMAC_ROT_010,posit_cordic_pcmac,CORDIC_ROT,0xc0009fb4_0x1877c2eb,0xc0009fb6_0x1877c2ca,ex=7.45e-09_ey=7.68e-09,PASS,cyc=105
+PCMAC_ROT_011,posit_cordic_pcmac,CORDIC_ROT,0xc0009fb4_0xe7883d15,0xc0009fb6_0xe7883d36,ex=7.45e-09_ey=7.68e-09,PASS,cyc=105
+PCMAC_ROT_012,posit_cordic_pcmac,CORDIC_ROT,0xc0000000_0x00710b46,0xc0000000_0xfef39e9a,ex=0.00e+00_ey=7.31e-08,PASS,cyc=105
+PCMAC_ROT_013,posit_cordic_pcmac,CORDIC_ROT,0x4a9b4a40_0x3e246300,0x4a9b4a44_0x3e2462c4,ex=5.96e-08_ey=2.24e-07,PASS,cyc=102
+PCMAC_ROT_014,posit_cordic_pcmac,CORDIC_ROT,0x47b67ae8_0x5132370c,0x47b67b24_0x51323706,ex=4.47e-07_ey=1.79e-07,PASS,cyc=102
+PCMAC_ROT_015,posit_cordic_pcmac,CORDIC_ROT,0x00000000_0x00000000,0x00000000_0x00000000,ex=0.00e+00_ey=0.00e+00,PASS,cyc=102
+PCMAC_ROT_016,posit_cordic_pcmac,CORDIC_ROT,0xc0000000_0x00610b46,0xc0000000_0xfef39e9a,ex=0.00e+00_ey=7.21e-08,PASS,cyc=102
+PCMAC_ROT_017,posit_cordic_pcmac,CORDIC_ROT,0x09f65ed5_0x0cb8bd6f,0x09f65ed9_0x0cb8bd6e,ex=2.91e-11_ey=2.91e-11,PASS,cyc=102
+PCMAC_ROT_018,posit_cordic_pcmac,CORDIC_ROT,0x42ed9eba_0xcc498517,0x42ed9eb6_0xcc4984d4,ex=2.98e-08_ey=1.25e-07,PASS,cyc=105
+PCMAC_ROT_019,posit_cordic_pcmac,CORDIC_ROT,0xaf56f998_0xb6000000,0xaf56f98f_0xb600001b,ex=2.68e-07_ey=4.02e-07,PASS,cyc=105
+PCMAC_ROT_020,posit_cordic_pcmac,CORDIC_ROT,0x3fffffff_0x0075999c,0x3ffffffd_0x0125803c,ex=7.45e-09_ey=9.20e-08,PASS,cyc=102
+PCMAC_ROT_021,posit_cordic_pcmac,CORDIC_ROT,0x537f5510_0x5904a3ca,0x537f551b_0x5904a3c6,ex=3.28e-07_ey=2.38e-07,PASS,cyc=102
+PCMAC_ROT_022,posit_cordic_pcmac,CORDIC_ROT,0x4c816cf7_0xa63bbe2c,0x4c816d38_0xa63bbe2b,ex=9.69e-07_ey=5.96e-08,PASS,cyc=105
+PCMAC_ROT_023,posit_cordic_pcmac,CORDIC_ROT,0xa7c81557_0x559a00fe,0xa7c81552_0x559a00f5,ex=2.98e-07_ey=2.68e-07,PASS,cyc=102
+PCMAC_ROT_024,posit_cordic_pcmac,CORDIC_ROT,0xd25897ee_0xaf39c834,0xd2589670_0xaf39c835,ex=3.56e-07_ey=2.98e-08,PASS,cyc=105
+PCMAC_ROT_025,posit_cordic_pcmac,CORDIC_ROT,0x554f6071_0x311df589,0x554f6073_0x311df3e3,ex=5.96e-08_ey=7.86e-07,PASS,cyc=105
+PCMAC_ROT_026,posit_cordic_pcmac,CORDIC_ROT,0xb8dcf99f_0xbc053ed8,0xb8dcf9a0_0xbc053ed2,ex=7.45e-09_ey=4.47e-08,PASS,cyc=102
+PCMAC_ROT_027,posit_cordic_pcmac,CORDIC_ROT,0x4d782695_0x41d5f570,0x4d78269f_0x41d5f543,ex=1.49e-07_ey=3.35e-07,PASS,cyc=102
+PCMAC_ROT_028,posit_cordic_pcmac,CORDIC_ROT,0xa5ab356d_0x47e19bdf,0xa5ab356c_0x47e19b7d,ex=5.96e-08_ey=7.30e-07,PASS,cyc=105
+PCMAC_ROT_029,posit_cordic_pcmac,CORDIC_ROT,0x2c6a6fcb_0x3c2fbd6c,0x2c6a7013_0x3c2fbd68,ex=6.71e-08_ey=1.49e-08,PASS,cyc=102
+PCMAC_ROT_030,posit_cordic_pcmac,CORDIC_ROT,0xae36fc6c_0x58088612,0xae36fc53_0x5808860b,ex=7.45e-07_ey=4.17e-07,PASS,cyc=105
+PCMAC_ROT_031,posit_cordic_pcmac,CORDIC_ROT,0x5477f6af_0xa9f0350a,0x5477f6ba_0xa9f03513,ex=3.28e-07_ey=2.68e-07,PASS,cyc=105
+PCMAC_ROT_032,posit_cordic_pcmac,CORDIC_ROT,0x4e7f6bff_0xa6706f8b,0x4e7f6bea_0xa6706f89,ex=3.13e-07_ey=1.19e-07,PASS,cyc=102
+PCMAC_ROT_033,posit_cordic_pcmac,CORDIC_ROT,0xcb5a4c10_0x4919f0c3,0xcb5a4c05_0x4919f0c3,ex=2.05e-08_ey=0.00e+00,PASS,cyc=105
+PCMAC_ROT_034,posit_cordic_pcmac,CORDIC_ROT,0x53144dc2_0xb72e435e,0x53144dbe_0xb72e4340,ex=1.19e-07_ey=4.47e-07,PASS,cyc=102
+PCMAC_ROT_035,posit_cordic_pcmac,CORDIC_ROT,0xa5ce2a29_0x517e2f26,0xa5ce2a29_0x517e2f33,ex=0.00e+00_ey=3.87e-07,PASS,cyc=105
+PCMAC_ROT_036,posit_cordic_pcmac,CORDIC_ROT,0xadb06192_0x4fa7d86c,0xadb06185_0x4fa7d84a,ex=3.87e-07_ey=5.07e-07,PASS,cyc=105
+PCMAC_ROT_037,posit_cordic_pcmac,CORDIC_ROT,0x443fc31c_0xd49ce9ab,0x443fc31d_0xd49ce9fd,ex=7.45e-09_ey=7.64e-08,PASS,cyc=102
+PCMAC_ROT_038,posit_cordic_pcmac,CORDIC_ROT,0xb202ccbf_0xc64c71ec,0xb202ccbd_0xc64c7210,ex=2.98e-08_ey=1.34e-07,PASS,cyc=105
+PCMAC_ROT_039,posit_cordic_pcmac,CORDIC_ROT,0x54f1d7ba_0xacdcc50c,0x54f1d7a8_0xacdcc4f4,ex=5.36e-07_ey=7.15e-07,PASS,cyc=102
+PCMAC_ROT_040,posit_cordic_pcmac,CORDIC_ROT,0x456bfe72_0x59521b70,0x456bfeca_0x59521b6e,ex=6.56e-07_ey=1.19e-07,PASS,cyc=105
+PCMAC_ROT_041,posit_cordic_pcmac,CORDIC_ROT,0xac6026ef_0xad9d4a6c,0xac6026e4_0xad9d4a78,ex=3.28e-07_ey=3.58e-07,PASS,cyc=102
+PCMAC_ROT_042,posit_cordic_pcmac,CORDIC_ROT,0x48425cd3_0x2e59f71d,0x48425cd2_0x2e59f7e3,ex=1.49e-08_ey=1.84e-07,PASS,cyc=105
+PCMAC_ROT_043,posit_cordic_pcmac,CORDIC_ROT,0x50f81f9d_0xaed9cfe2,0x50f81f98_0xaed9cfdf,ex=1.49e-07_ey=8.94e-08,PASS,cyc=105
+PCMAC_ROT_044,posit_cordic_pcmac,CORDIC_ROT,0x456e7c48_0x4d5ea767,0x456e7c53_0x4d5ea765,ex=8.20e-08_ey=2.98e-08,PASS,cyc=102
+PCMAC_ROT_045,posit_cordic_pcmac,CORDIC_ROT,0xc83ba69f_0xa5871fcf,0xc83ba83b_0xa5871fce,ex=7.67e-07_ey=5.96e-08,PASS,cyc=102
+PCMAC_ROT_046,posit_cordic_pcmac,CORDIC_ROT,0xb08c4256_0x1846cced,0xb08c4254_0x1846d1c1,ex=2.98e-08_ey=2.88e-07,PASS,cyc=102
+PCMAC_ROT_047,posit_cordic_pcmac,CORDIC_ROT,0x17f3fb2b_0xaa05022d,0x17f3ebdc_0xaa05022c,ex=4.56e-07_ey=2.98e-08,PASS,cyc=102
+PCMAC_ROT_048,posit_cordic_pcmac,CORDIC_ROT,0x4f4207c2_0xb7fd1a07,0x4f4207b9_0xb7fd19f4,ex=1.34e-07_ey=2.83e-07,PASS,cyc=105
+PCMAC_ROT_049,posit_cordic_pcmac,CORDIC_ROT,0x4a9f19e1_0xb91349e0,0x4a9f19df_0xb91349d9,ex=2.98e-08_ey=5.22e-08,PASS,cyc=105
+PCMAC_ROT_050,posit_cordic_pcmac,CORDIC_ROT,0x54143715_0xabca5013,0x54143704_0xabca4fff,ex=5.07e-07_ey=5.96e-07,PASS,cyc=102
+PCMAC_VEC_001,posit_cordic_pcmac,CORDIC_VEC,0x00000000_0x00000000,0x00000000_0x00000000,ang=0.00e+00_mag=0.00e+00,PASS,cyc=2
+PCMAC_VEC_002,posit_cordic_pcmac,CORDIC_VEC,0x40000000_0x00000000,0x40000000_0xfef24400,ang=7.24e-08_mag=0.00e+00,PASS,cyc=102
+PCMAC_VEC_003,posit_cordic_pcmac,CORDIC_VEC,0x40004fdd_0x1877d092,0x40004fdd_0x1877d1a2,ang=6.33e-08_mag=0.00e+00,PASS,cyc=102
+PCMAC_VEC_004,posit_cordic_pcmac,CORDIC_VEC,0x40004fdd_0xe7882f6e,0x40004fdd_0xe7882e5e,ang=6.33e-08_mag=0.00e+00,PASS,cyc=102
+PCMAC_VEC_005,posit_cordic_pcmac,CORDIC_VEC,0x43504f33_0x3c90fdaa,0x43504f32_0x3c90fd91,ang=9.31e-08_mag=7.45e-09,PASS,cyc=102
+PCMAC_VEC_006,posit_cordic_pcmac,CORDIC_VEC,0x40000000_0x4490fdaa,0x40000000_0x4490fdaa,ang=0.00e+00_mag=0.00e+00,PASS,cyc=2
+PCMAC_VEC_007,posit_cordic_pcmac,CORDIC_VEC,0x43504f33_0x496cbe40,0x43504f32_0x496cbe3a,ang=8.94e-08_mag=7.45e-09,PASS,cyc=102
+PCMAC_VEC_008,posit_cordic_pcmac,CORDIC_VEC,0x40000000_0x4c90fdaa,0x40000000_0x4c90fda4,ang=8.94e-08_mag=0.00e+00,PASS,cyc=102
+PCMAC_VEC_009,posit_cordic_pcmac,CORDIC_VEC,0x43504f33_0xb69341c0,0x43504f32_0xb69341bb,ang=7.45e-08_mag=7.45e-09,PASS,cyc=102
+PCMAC_VEC_010,posit_cordic_pcmac,CORDIC_VEC,0x40000000_0xbb6f0256,0x40000000_0xbb6f0256,ang=0.00e+00_mag=0.00e+00,PASS,cyc=2
+PCMAC_VEC_011,posit_cordic_pcmac,CORDIC_VEC,0x43504f33_0xc36f0256,0x43504f32_0xc36f023d,ang=9.31e-08_mag=7.45e-09,PASS,cyc=102
+PCMAC_VEC_012,posit_cordic_pcmac,CORDIC_VEC,0x52000000_0x3ed63383,0x52000000_0x3ed6336f,ang=7.45e-08_mag=0.00e+00,PASS,cyc=102
+PCMAC_VEC_013,posit_cordic_pcmac,CORDIC_VEC,0x52000000_0x48db70c9,0x52000000_0x48db70cf,ang=8.94e-08_mag=0.00e+00,PASS,cyc=102
+PCMAC_VEC_014,posit_cordic_pcmac,CORDIC_VEC,0x52000000_0xb7248f37,0x52000000_0xb7248f31,ang=8.94e-08_mag=0.00e+00,PASS,cyc=102
+PCMAC_VEC_015,posit_cordic_pcmac,CORDIC_VEC,0x52000000_0xc129cc7d,0x52000000_0xc129cc91,ang=7.45e-08_mag=0.00e+00,PASS,cyc=102
+PCMAC_VEC_016,posit_cordic_pcmac,CORDIC_VEC,0x07289503_0x3c90fdaa,0x07289504_0x3c90fd91,ang=9.31e-08_mag=7.28e-12,PASS,cyc=102
+PCMAC_VEC_017,posit_cordic_pcmac,CORDIC_VEC,0x73e80021_0x0c0c49af,0x73e80020_0x0c0c5646,ang=9.38e-08_mag=1.53e-05,PASS,cyc=102
+PCMAC_VEC_018,posit_cordic_pcmac,CORDIC_VEC,0x73e80021_0x4c8ff785,0x73e80020_0x4c8ff780,ang=7.45e-08_mag=1.53e-05,PASS,cyc=102
+PCMAC_VEC_019,posit_cordic_pcmac,CORDIC_VEC,0x73e80021_0xb370087b,0x73e80020_0xb3700880,ang=7.45e-08_mag=1.53e-05,PASS,cyc=102
+PCMAC_VEC_020,posit_cordic_pcmac,CORDIC_VEC,0x73e80021_0xf3f3b651,0x73e80020_0xf3f3a9ba,ang=9.38e-08_mag=1.53e-05,PASS,cyc=102
+PCMAC_VEC_021,posit_cordic_pcmac,CORDIC_VEC,0x61514998_0x4a2d3be7,0x6151499b_0x4a2d3be2,ang=7.45e-08_mag=7.15e-07,PASS,cyc=102
+PCMAC_VEC_022,posit_cordic_pcmac,CORDIC_VEC,0x6241e8cf_0xe1914638,0x6241e8ce_0xe191468c,ang=3.91e-08_mag=2.38e-07,PASS,cyc=102
+PCMAC_VEC_023,posit_cordic_pcmac,CORDIC_VEC,0x61181fcc_0x47e3f5db,0x61181fcb_0x47e3f5e3,ang=5.96e-08_mag=2.38e-07,PASS,cyc=102
+PCMAC_VEC_024,posit_cordic_pcmac,CORDIC_VEC,0x6090bc96_0x348612c9,0x6090bc98_0x348612a6,ang=6.52e-08_mag=4.77e-07,PASS,cyc=102
+PCMAC_VEC_025,posit_cordic_pcmac,CORDIC_VEC,0x629137fc_0x49dde387,0x629137fb_0x49dde38a,ang=4.47e-08_mag=2.38e-07,PASS,cyc=102
+PCMAC_VEC_026,posit_cordic_pcmac,CORDIC_VEC,0x631d6bd7_0xc6fe5705,0x631d6bd6_0xc6fe56f1,ang=7.45e-08_mag=2.38e-07,PASS,cyc=102
+PCMAC_VEC_027,posit_cordic_pcmac,CORDIC_VEC,0x6375b963_0xb6963ab0,0x6375b963_0xb6963aa9,ang=1.04e-07_mag=0.00e+00,PASS,cyc=102
+PCMAC_VEC_028,posit_cordic_pcmac,CORDIC_VEC,0x60765f66_0xbb41418c,0x60765f67_0xbb414189,ang=2.24e-08_mag=2.38e-07,PASS,cyc=102
+PCMAC_VEC_029,posit_cordic_pcmac,CORDIC_VEC,0x59a5b8ca_0xceae4da2,0x59a5b8c9_0xceae4d66,ang=1.12e-07_mag=5.96e-08,PASS,cyc=102
+PCMAC_VEC_030,posit_cordic_pcmac,CORDIC_VEC,0x628702d7_0x4a5e5819,0x628702d7_0x4a5e5810,ang=1.34e-07_mag=0.00e+00,PASS,cyc=102
+PCMAC_VEC_031,posit_cordic_pcmac,CORDIC_VEC,0x5a12c933_0x48e21402,0x5a12c937_0x48e213fb,ang=1.04e-07_mag=2.38e-07,PASS,cyc=102
+PCMAC_VEC_032,posit_cordic_pcmac,CORDIC_VEC,0x6461d064_0xc35283bd,0x6461d064_0xc35283b9,ang=1.49e-08_mag=0.00e+00,PASS,cyc=102
+PCMAC_VEC_033,posit_cordic_pcmac,CORDIC_VEC,0x4e18ac99_0xba9e2be4,0x4e18ac99_0xba9e2be3,ang=7.45e-09_mag=0.00e+00,PASS,cyc=102
+PCMAC_VEC_034,posit_cordic_pcmac,CORDIC_VEC,0x603c9f43_0xc3b8df09,0x603c9f43_0xc3b8df1f,ang=8.20e-08_mag=0.00e+00,PASS,cyc=102
+PCMAC_VEC_035,posit_cordic_pcmac,CORDIC_VEC,0x6237c1d4_0x4a0e0597,0x6237c1d1_0x4a0e059c,ang=7.45e-08_mag=7.15e-07,PASS,cyc=102
+PCMAC_VEC_036,posit_cordic_pcmac,CORDIC_VEC,0x5c17a157_0xb4a26290,0x5c17a15b_0xb4a26296,ang=8.94e-08_mag=2.38e-07,PASS,cyc=102
+PCMAC_VEC_037,posit_cordic_pcmac,CORDIC_VEC,0x59765174_0xb6058fe0,0x59765176_0xb6058fdc,ang=5.96e-08_mag=1.19e-07,PASS,cyc=102
+PCMAC_VEC_038,posit_cordic_pcmac,CORDIC_VEC,0x60c7fc86_0x40904e54,0x60c7fc86_0x40904e5a,ang=4.47e-08_mag=0.00e+00,PASS,cyc=102
+PCMAC_VEC_039,posit_cordic_pcmac,CORDIC_VEC,0x5c034889_0x48806a6d,0x5c034887_0x48806a6b,ang=2.98e-08_mag=1.19e-07,PASS,cyc=102
+PCMAC_VEC_040,posit_cordic_pcmac,CORDIC_VEC,0x619f4f75_0x4895e042,0x619f4f75_0x4895e043,ang=1.49e-08_mag=0.00e+00,PASS,cyc=102
+PCMAC_VEC_041,posit_cordic_pcmac,CORDIC_VEC,0x5c0215d3_0x33f842ac,0x5c0215d4_0x33f842ca,ang=5.59e-08_mag=5.96e-08,PASS,cyc=102
+PCMAC_VEC_042,posit_cordic_pcmac,CORDIC_VEC,0x5fb2f96b_0xb4cfaa75,0x5fb2f96d_0xb4cfaa7a,ang=7.45e-08_mag=1.19e-07,PASS,cyc=102
+PCMAC_VEC_043,posit_cordic_pcmac,CORDIC_VEC,0x60fbfa67_0xb4d19813,0x60fbfa68_0xb4d1981a,ang=1.04e-07_mag=2.38e-07,PASS,cyc=102
+PCMAC_VEC_044,posit_cordic_pcmac,CORDIC_VEC,0x6252a498_0xbf0a27ae,0x6252a498_0xbf0a27a6,ang=5.96e-08_mag=0.00e+00,PASS,cyc=102
+PCMAC_VEC_045,posit_cordic_pcmac,CORDIC_VEC,0x621f4b7d_0xbc6d1958,0x621f4b7f_0xbc6d1958,ang=0.00e+00_mag=4.77e-07,PASS,cyc=102
+PCMAC_VEC_046,posit_cordic_pcmac,CORDIC_VEC,0x60291a02_0xcb598e3a,0x60291a02_0xcb598e5c,ang=6.33e-08_mag=0.00e+00,PASS,cyc=102
+PCMAC_VEC_047,posit_cordic_pcmac,CORDIC_VEC,0x61c2cbb3_0x487b5b76,0x61c2cbb2_0x487b5b7f,ang=1.34e-07_mag=2.38e-07,PASS,cyc=102
+PCMAC_VEC_048,posit_cordic_pcmac,CORDIC_VEC,0x61bccbc4_0x3d944dad,0x61bccbc5_0x3d944db7,ang=3.73e-08_mag=2.38e-07,PASS,cyc=102
+PCMAC_VEC_049,posit_cordic_pcmac,CORDIC_VEC,0x5c97045c_0xb8524b36,0x5c970456_0xb8524b2d,ang=6.71e-08_mag=3.58e-07,PASS,cyc=102
+PCMAC_VEC_050,posit_cordic_pcmac,CORDIC_VEC,0x534530d4_0x41821743,0x534530d5_0x4182173c,ang=5.22e-08_mag=2.98e-08,PASS,cyc=102

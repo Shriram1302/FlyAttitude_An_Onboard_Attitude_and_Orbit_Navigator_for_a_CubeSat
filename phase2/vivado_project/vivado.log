@@ -1,0 +1,1130 @@
+#-----------------------------------------------------------
+# Vivado v2018.3 (64-bit)
+# SW Build 2405991 on Thu Dec  6 23:38:27 MST 2018
+# IP Build 2404404 on Fri Dec  7 01:43:56 MST 2018
+# Start of session at: Mon Nov 30 21:18:09 2026
+# Process ID: 7044
+# Current directory: C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/vivado_project
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent39796 C:\Users\santh\OneDrive\Dokumen\EDUCATION IN ECE\VLSI\Projects\CubeSat\phase2_test\vivado_project\flyattitude_phase2.xpr
+# Log file: C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/vivado_project/vivado.log
+# Journal file: C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/vivado_project\vivado.jou
+#-----------------------------------------------------------
+start_gui
+open_project {C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/vivado_project/flyattitude_phase2.xpr}
+INFO: [ProjectBase 1-489] The host OS only allows 260 characters in a normal path. The project is stored in a path with more than 80 characters. If you experience issues with IP, Block Designs, or files not being found, please consider moving the project to a location with a shorter path. Alternately consider using the OS subst command to map part of the path to a drive letter.
+Current project path is 'C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/vivado_project'
+Scanning sources...
+Finished scanning sources
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Xilinx/Vivado/2018.3/data/ip'.
+update_compile_order -fileset sources_1
+launch_simulation
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/vivado_project/flyattitude_phase2.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_pcmac_verif' in fileset 'sim_1'...
+INFO: [SIM-utils-43] Exported 'C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/vivado_project/flyattitude_phase2.sim/sim_1/behav/xsim/fma32_vectors.hex'
+INFO: [SIM-utils-43] Exported 'C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/vivado_project/flyattitude_phase2.sim/sim_1/behav/xsim/pcmac_arith_vectors.hex'
+INFO: [SIM-utils-43] Exported 'C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/vivado_project/flyattitude_phase2.sim/sim_1/behav/xsim/pcmac_cordic_rot_vectors.hex'
+INFO: [SIM-utils-43] Exported 'C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/vivado_project/flyattitude_phase2.sim/sim_1/behav/xsim/pcmac_cordic_vec_vectors.hex'
+INFO: [SIM-utils-43] Exported 'C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/vivado_project/flyattitude_phase2.sim/sim_1/behav/xsim/quire512_vectors.hex'
+INFO: [SIM-utils-43] Exported 'C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/vivado_project/flyattitude_phase2.sim/sim_1/behav/xsim/firmware.hex'
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/vivado_project/flyattitude_phase2.sim/sim_1/behav/xsim'
+"xvlog --incr --relax -prj tb_pcmac_verif_vlog.prj"
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/rtl/posar/posar_add_pipe.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module posar_add_pipe
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/rtl/posar/posar_decoder.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module posar_decoder
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/rtl/posar/posar_encoder.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module posar_encoder
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/rtl/posar/posar_fma.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module posar_fma
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/rtl/posar/posar_fma_pipe.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module posar_fma_pipe
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/rtl/posar/posar_lzc.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module posar_lzc
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/rtl/posar/posar_quire_param.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module posar_quire_param
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/rtl/pcmac/posit_cordic_pcmac.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module posit_cordic_pcmac
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/tb/tb_pcmac_verif.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module tb_pcmac_verif
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/vivado_project/flyattitude_phase2.sim/sim_1/behav/xsim/glbl.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module glbl
+INFO: [USF-XSim-69] 'compile' step finished in '1' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/vivado_project/flyattitude_phase2.sim/sim_1/behav/xsim'
+Vivado Simulator 2018.3
+Copyright 1986-1999, 2001-2018 Xilinx, Inc. All Rights Reserved.
+Running: C:/Xilinx/Vivado/2018.3/bin/unwrapped/win64.o/xelab.exe -wto bcb68e0078354e4494a25b685370d049 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot tb_pcmac_verif_behav xil_defaultlib.tb_pcmac_verif xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module xil_defaultlib.posar_lzc(WIDTH=31,CW=5)
+Compiling module xil_defaultlib.posar_decoder(N=32,ES=2,WORK_W=3...
+Compiling module xil_defaultlib.posar_lzc(WIDTH=72,CW=7)
+Compiling module xil_defaultlib.posar_encoder(N=32,ES=2,WORK_W=3...
+Compiling module xil_defaultlib.posar_fma_default
+Compiling module xil_defaultlib.posar_lzc(WIDTH=512,CW=10)
+Compiling module xil_defaultlib.posar_quire_param_default
+Compiling module xil_defaultlib.posar_fma_pipe_default
+Compiling module xil_defaultlib.posar_lzc(WIDTH=36,CW=6)
+Compiling module xil_defaultlib.posar_add_pipe_default
+Compiling module xil_defaultlib.posit_cordic_pcmac(MAX_ITER=24)
+Compiling module xil_defaultlib.tb_pcmac_verif
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot tb_pcmac_verif_behav
+
+****** Webtalk v2018.3 (64-bit)
+  **** SW Build 2405991 on Thu Dec  6 23:38:27 MST 2018
+  **** IP Build 2404404 on Fri Dec  7 01:43:56 MST 2018
+    ** Copyright 1986-2018 Xilinx, Inc. All Rights Reserved.
+
+source C:/Users/santh/OneDrive/Dokumen/EDUCATION -notrace
+couldn't read file "C:/Users/santh/OneDrive/Dokumen/EDUCATION": permission denied
+INFO: [Common 17-206] Exiting Webtalk at Mon Nov 30 21:18:57 2026...
+run_program: Time (s): cpu = 00:00:00 ; elapsed = 00:00:11 . Memory (MB): peak = 791.277 ; gain = 0.000
+INFO: [USF-XSim-69] 'elaborate' step finished in '11' seconds
+INFO: [USF-XSim-4] XSim::Simulate design
+INFO: [USF-XSim-61] Executing 'SIMULATE' step in 'C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/vivado_project/flyattitude_phase2.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-98] *** Running xsim
+   with args "tb_pcmac_verif_behav -key {Behavioral:sim_1:Functional:tb_pcmac_verif} -tclbatch {tb_pcmac_verif.tcl} -log {simulate.log}"
+INFO: [USF-XSim-8] Loading simulator feature
+Vivado Simulator 2018.3
+Time resolution is 1 ps
+source tb_pcmac_verif.tcl
+# set curr_wave [current_wave_config]
+# if { [string length $curr_wave] == 0 } {
+#   if { [llength [get_objects]] > 0} {
+#     add_wave /
+#     set_property needs_save false [current_wave_config]
+#   } else {
+#      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console."
+#   }
+# }
+# run all
+============================================================================
+ FLYATTITUDE PHASE-2 P(32,2) FMA, 512b QUIRE & P-CMAC VERIFICATION (254 CASES)
+============================================================================
+
+[SUITE 1] posar_fma P(32,2) Fused Multiply-Add (70 cases)...
+[SUITE 2] posar_quire_param P(32,2) 512-bit Quire (40 cases)...
+[SUITE 3] P-CMAC MMIO Arith, 512b Quire, Illegal/NaR Faults & Reset (44 cases)...
+[SUITE 4] P-CMAC Posit-Native CORDIC Rotation Mode (50 cases)...
+[SUITE 5] P-CMAC Posit-Native CORDIC Vectoring Mode (50 cases)...
+
+============================================================================
+ FLYATTITUDE PHASE-2 VERIFICATION SUMMARY (P(32,2) UNIFIED P-CMAC)
+----------------------------------------------------------------------------
+  Suite / Module               | Total | Pass | Fail | Status
+ ------------------------------+-------+------+------+-------
+  1. posar_fma P(32,2)         |   70  |  70  |   0  | PASS
+  2. posar_quire_param (512b)  |   40  |  40  |   0  | PASS
+  3. P-CMAC MMIO Arith/Faults  |   44  |  44  |   0  | PASS
+  4. P-CMAC CORDIC Rotation    |   50  |  50  |   0  | PASS
+  5. P-CMAC CORDIC Vectoring   |   50  |  50  |   0  | PASS
+ ------------------------------+-------+------+------+-------
+  TOTAL                        |  254  | 254  |   0  |
+  Assert Errors : 0 | Max ROT Err: 9.686e-07 | Max VEC Ang: 1.341e-07 rad, Mag: 1.526e-05
+  Results CSV   : pcmac_test_results.csv
+============================================================================
+$finish called at time : 136795 ns : File "C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/tb/tb_pcmac_verif.v" Line 534
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'tb_pcmac_verif_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for all
+launch_simulation: Time (s): cpu = 00:00:10 ; elapsed = 00:00:18 . Memory (MB): peak = 841.461 ; gain = 50.184
+open_run synth_1 -name synth_1
+Design is defaulting to impl run constrset: constrs_1
+Design is defaulting to synth run part: xc7s50csga324-1
+INFO: [Netlist 29-17] Analyzing 1419 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-479] Netlist was created with Vivado 2018.3
+INFO: [Device 21-403] Loading part xc7s50csga324-1
+INFO: [Project 1-570] Preparing netlist for logic optimization
+Parsing XDC File [C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/constrs/boolean_board.xdc]
+CRITICAL WARNING: [Common 17-69] Command failed: 'G4' is not a valid site or package pin name. [C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/constrs/boolean_board.xdc:14]
+CRITICAL WARNING: [Common 17-69] Command failed: 'D3' is not a valid site or package pin name. [C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/constrs/boolean_board.xdc:43]
+CRITICAL WARNING: [Common 17-69] Command failed: 'D4' is not a valid site or package pin name. [C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/constrs/boolean_board.xdc:44]
+Finished Parsing XDC File [C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/constrs/boolean_board.xdc]
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.003 . Memory (MB): peak = 1339.879 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 13 instances were transformed.
+  IOBUF => IOBUF (IBUF, OBUFT): 1 instances
+  RAM32M => RAM32M (RAMD32, RAMD32, RAMD32, RAMD32, RAMD32, RAMD32, RAMS32, RAMS32): 12 instances
+
+open_run: Time (s): cpu = 00:00:10 ; elapsed = 00:00:09 . Memory (MB): peak = 1345.555 ; gain = 5.676
+report_power -name {power_1}
+Command: report_power -name power_1
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+Running Vector-less Activity Propagation...
+
+Finished Running Vector-less Activity Propagation
+1 Infos, 0 Warnings, 0 Critical Warnings and 0 Errors encountered.
+report_power completed successfully
+report_power: Time (s): cpu = 00:00:16 ; elapsed = 00:00:10 . Memory (MB): peak = 1953.918 ; gain = 206.461
+refresh_design
+ERROR: [Common 17-49] Internal Data Exception: Design::refreshDesign : Run checkpoint 'C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/vivado_project/flyattitude_phase2.runs/synth_1/soc_top_boolean.dcp' does not exist. Cannot open run.
+refresh_design
+ERROR: [Common 17-49] Internal Data Exception: Design::refreshDesign : Run checkpoint 'C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/vivado_project/flyattitude_phase2.runs/synth_1/soc_top_boolean.dcp' does not exist. Cannot open run.
+close_design
+close_sim
+INFO: [Simtcl 6-16] Simulation closed
+launch_simulation
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/vivado_project/flyattitude_phase2.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_pcmac_verif' in fileset 'sim_1'...
+INFO: [SIM-utils-43] Exported 'C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/vivado_project/flyattitude_phase2.sim/sim_1/behav/xsim/fma32_vectors.hex'
+INFO: [SIM-utils-43] Exported 'C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/vivado_project/flyattitude_phase2.sim/sim_1/behav/xsim/pcmac_arith_vectors.hex'
+INFO: [SIM-utils-43] Exported 'C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/vivado_project/flyattitude_phase2.sim/sim_1/behav/xsim/pcmac_cordic_rot_vectors.hex'
+INFO: [SIM-utils-43] Exported 'C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/vivado_project/flyattitude_phase2.sim/sim_1/behav/xsim/pcmac_cordic_vec_vectors.hex'
+INFO: [SIM-utils-43] Exported 'C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/vivado_project/flyattitude_phase2.sim/sim_1/behav/xsim/quire512_vectors.hex'
+INFO: [SIM-utils-43] Exported 'C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/vivado_project/flyattitude_phase2.sim/sim_1/behav/xsim/firmware.hex'
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/vivado_project/flyattitude_phase2.sim/sim_1/behav/xsim'
+"xvlog --incr --relax -prj tb_pcmac_verif_vlog.prj"
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/rtl/posar/posar_add_pipe.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module posar_add_pipe
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/rtl/posar/posar_decoder.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module posar_decoder
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/rtl/posar/posar_encoder.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module posar_encoder
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/rtl/posar/posar_fma.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module posar_fma
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/rtl/posar/posar_fma_pipe.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module posar_fma_pipe
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/rtl/posar/posar_lzc.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module posar_lzc
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/rtl/posar/posar_quire_param.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module posar_quire_param
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/rtl/pcmac/posit_cordic_pcmac.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module posit_cordic_pcmac
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/tb/tb_pcmac_verif.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module tb_pcmac_verif
+INFO: [USF-XSim-69] 'compile' step finished in '1' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/vivado_project/flyattitude_phase2.sim/sim_1/behav/xsim'
+Vivado Simulator 2018.3
+Copyright 1986-1999, 2001-2018 Xilinx, Inc. All Rights Reserved.
+Running: C:/Xilinx/Vivado/2018.3/bin/unwrapped/win64.o/xelab.exe -wto bcb68e0078354e4494a25b685370d049 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot tb_pcmac_verif_behav xil_defaultlib.tb_pcmac_verif xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module xil_defaultlib.posar_lzc(WIDTH=31,CW=5)
+Compiling module xil_defaultlib.posar_decoder(N=32,ES=2,WORK_W=3...
+Compiling module xil_defaultlib.posar_lzc(WIDTH=72,CW=7)
+Compiling module xil_defaultlib.posar_encoder(N=32,ES=2,WORK_W=3...
+Compiling module xil_defaultlib.posar_fma_default
+Compiling module xil_defaultlib.posar_lzc(WIDTH=512,CW=10)
+Compiling module xil_defaultlib.posar_quire_param_default
+Compiling module xil_defaultlib.posar_fma_pipe_default
+Compiling module xil_defaultlib.posar_lzc(WIDTH=36,CW=6)
+Compiling module xil_defaultlib.posar_add_pipe_default
+Compiling module xil_defaultlib.posit_cordic_pcmac(MAX_ITER=24)
+Compiling module xil_defaultlib.tb_pcmac_verif
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot tb_pcmac_verif_behav
+INFO: [USF-XSim-69] 'elaborate' step finished in '4' seconds
+INFO: [USF-XSim-4] XSim::Simulate design
+INFO: [USF-XSim-61] Executing 'SIMULATE' step in 'C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/vivado_project/flyattitude_phase2.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-98] *** Running xsim
+   with args "tb_pcmac_verif_behav -key {Behavioral:sim_1:Functional:tb_pcmac_verif} -tclbatch {tb_pcmac_verif.tcl} -log {simulate.log}"
+INFO: [USF-XSim-8] Loading simulator feature
+Vivado Simulator 2018.3
+Time resolution is 1 ps
+source tb_pcmac_verif.tcl
+# set curr_wave [current_wave_config]
+# if { [string length $curr_wave] == 0 } {
+#   if { [llength [get_objects]] > 0} {
+#     add_wave /
+#     set_property needs_save false [current_wave_config]
+#   } else {
+#      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console."
+#   }
+# }
+# run all
+============================================================================
+ FLYATTITUDE PHASE-2 P(32,2) FMA, 512b QUIRE & P-CMAC VERIFICATION (254 CASES)
+============================================================================
+
+[SUITE 1] posar_fma P(32,2) Fused Multiply-Add (70 cases)...
+[SUITE 2] posar_quire_param P(32,2) 512-bit Quire (40 cases)...
+[SUITE 3] P-CMAC MMIO Arith, 512b Quire, Illegal/NaR Faults & Reset (44 cases)...
+[SUITE 4] P-CMAC Posit-Native CORDIC Rotation Mode (50 cases)...
+[SUITE 5] P-CMAC Posit-Native CORDIC Vectoring Mode (50 cases)...
+
+============================================================================
+ FLYATTITUDE PHASE-2 VERIFICATION SUMMARY (P(32,2) UNIFIED P-CMAC)
+----------------------------------------------------------------------------
+  Suite / Module               | Total | Pass | Fail | Status
+ ------------------------------+-------+------+------+-------
+  1. posar_fma P(32,2)         |   70  |  70  |   0  | PASS
+  2. posar_quire_param (512b)  |   40  |  40  |   0  | PASS
+  3. P-CMAC MMIO Arith/Faults  |   44  |  44  |   0  | PASS
+  4. P-CMAC CORDIC Rotation    |   50  |  50  |   0  | PASS
+  5. P-CMAC CORDIC Vectoring   |   50  |  50  |   0  | PASS
+ ------------------------------+-------+------+------+-------
+  TOTAL                        |  254  | 254  |   0  |
+  Assert Errors : 0 | Max ROT Err: 9.686e-07 | Max VEC Ang: 1.341e-07 rad, Mag: 1.526e-05
+  Results CSV   : pcmac_test_results.csv
+============================================================================
+$finish called at time : 136795 ns : File "C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/tb/tb_pcmac_verif.v" Line 534
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'tb_pcmac_verif_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for all
+launch_simulation: Time (s): cpu = 00:00:02 ; elapsed = 00:00:08 . Memory (MB): peak = 1987.812 ; gain = 0.000
+reset_run synth_1
+WARNING: [Vivado 12-1017] Problems encountered:
+1. Failed to delete one or more files in run directory C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/vivado_project/flyattitude_phase2.runs/synth_1
+
+launch_runs synth_1 -jobs 10
+[Mon Nov 30 21:32:47 2026] Launched synth_1...
+Run output will be captured here: C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/vivado_project/flyattitude_phase2.runs/synth_1/runme.log
+launch_runs impl_1 -jobs 10
+[Mon Nov 30 21:37:11 2026] Launched impl_1...
+Run output will be captured here: C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/vivado_project/flyattitude_phase2.runs/impl_1/runme.log
+open_run impl_1
+INFO: [Netlist 29-17] Analyzing 1420 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-479] Netlist was created with Vivado 2018.3
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Constraints 18-4398] Generator version for shapeDB does not match. shapeDB will be regenerated.
+INFO: [Timing 38-478] Restoring timing data from binary archive.
+INFO: [Timing 38-479] Binary timing data restore complete.
+INFO: [Project 1-856] Restoring constraints from binary archive.
+INFO: [Project 1-853] Binary constraint restore complete.
+Reading XDEF placement.
+Reading placer database...
+Reading XDEF routing.
+Read XDEF File: Time (s): cpu = 00:00:01 ; elapsed = 00:00:01 . Memory (MB): peak = 1987.812 ; gain = 0.000
+Restored from archive | CPU: 1.000000 secs | Memory: 0.000000 MB |
+Finished XDEF File Restore: Time (s): cpu = 00:00:01 ; elapsed = 00:00:01 . Memory (MB): peak = 1987.812 ; gain = 0.000
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.003 . Memory (MB): peak = 1987.812 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 14 instances were transformed.
+  IOBUF => IOBUF (IBUF, OBUFT): 2 instances
+  RAM32M => RAM32M (RAMD32, RAMD32, RAMD32, RAMD32, RAMD32, RAMD32, RAMS32, RAMS32): 12 instances
+
+close_design
+close_sim
+INFO: [Simtcl 6-16] Simulation closed
+set_property SOURCE_SET sources_1 [get_filesets sim_1]
+add_files -fileset sim_1 -norecurse {{C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/tb/tb_onecase.v}}
+update_compile_order -fileset sim_1
+set_property top tb_onecase [get_filesets sim_1]
+set_property top_lib xil_defaultlib [get_filesets sim_1]
+update_compile_order -fileset sim_1
+launch_simulation
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/vivado_project/flyattitude_phase2.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_onecase' in fileset 'sim_1'...
+INFO: [SIM-utils-43] Exported 'C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/vivado_project/flyattitude_phase2.sim/sim_1/behav/xsim/fma32_vectors.hex'
+INFO: [SIM-utils-43] Exported 'C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/vivado_project/flyattitude_phase2.sim/sim_1/behav/xsim/pcmac_arith_vectors.hex'
+INFO: [SIM-utils-43] Exported 'C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/vivado_project/flyattitude_phase2.sim/sim_1/behav/xsim/pcmac_cordic_rot_vectors.hex'
+INFO: [SIM-utils-43] Exported 'C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/vivado_project/flyattitude_phase2.sim/sim_1/behav/xsim/pcmac_cordic_vec_vectors.hex'
+INFO: [SIM-utils-43] Exported 'C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/vivado_project/flyattitude_phase2.sim/sim_1/behav/xsim/quire512_vectors.hex'
+INFO: [SIM-utils-43] Exported 'C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/vivado_project/flyattitude_phase2.sim/sim_1/behav/xsim/firmware.hex'
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/vivado_project/flyattitude_phase2.sim/sim_1/behav/xsim'
+"xvlog --incr --relax -prj tb_onecase_vlog.prj"
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/tb/tb_onecase.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module tb_onecase
+INFO: [USF-XSim-69] 'compile' step finished in '1' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/vivado_project/flyattitude_phase2.sim/sim_1/behav/xsim'
+Vivado Simulator 2018.3
+Copyright 1986-1999, 2001-2018 Xilinx, Inc. All Rights Reserved.
+Running: C:/Xilinx/Vivado/2018.3/bin/unwrapped/win64.o/xelab.exe -wto bcb68e0078354e4494a25b685370d049 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot tb_onecase_behav xil_defaultlib.tb_onecase xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module xil_defaultlib.posar_lzc(WIDTH=31,CW=5)
+Compiling module xil_defaultlib.posar_decoder(N=32,ES=2,WORK_W=3...
+Compiling module xil_defaultlib.posar_lzc(WIDTH=72,CW=7)
+Compiling module xil_defaultlib.posar_encoder(N=32,ES=2,WORK_W=3...
+Compiling module xil_defaultlib.posar_fma_pipe_default
+Compiling module xil_defaultlib.posar_lzc(WIDTH=36,CW=6)
+Compiling module xil_defaultlib.posar_add_pipe_default
+Compiling module xil_defaultlib.posar_lzc(WIDTH=512,CW=10)
+Compiling module xil_defaultlib.posar_quire_param_default
+Compiling module xil_defaultlib.posit_cordic_pcmac(MAX_ITER=24)
+Compiling module xil_defaultlib.tb_onecase
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot tb_onecase_behav
+
+****** Webtalk v2018.3 (64-bit)
+  **** SW Build 2405991 on Thu Dec  6 23:38:27 MST 2018
+  **** IP Build 2404404 on Fri Dec  7 01:43:56 MST 2018
+    ** Copyright 1986-2018 Xilinx, Inc. All Rights Reserved.
+
+source C:/Users/santh/OneDrive/Dokumen/EDUCATION -notrace
+couldn't read file "C:/Users/santh/OneDrive/Dokumen/EDUCATION": permission denied
+INFO: [Common 17-206] Exiting Webtalk at Mon Nov 30 22:37:45 2026...
+INFO: [USF-XSim-69] 'elaborate' step finished in '5' seconds
+INFO: [USF-XSim-4] XSim::Simulate design
+INFO: [USF-XSim-61] Executing 'SIMULATE' step in 'C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/vivado_project/flyattitude_phase2.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-98] *** Running xsim
+   with args "tb_onecase_behav -key {Behavioral:sim_1:Functional:tb_onecase} -tclbatch {tb_onecase.tcl} -log {simulate.log}"
+INFO: [USF-XSim-8] Loading simulator feature
+Vivado Simulator 2018.3
+Time resolution is 1 ps
+source tb_onecase.tcl
+# set curr_wave [current_wave_config]
+# if { [string length $curr_wave] == 0 } {
+#   if { [llength [get_objects]] > 0} {
+#     add_wave /
+#     set_property needs_save false [current_wave_config]
+#   } else {
+#      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console."
+#   }
+# }
+# run all
+============================================================================
+ TB_ONECASE : P(32,2) FMA Single Testcase (2.0 * 3.0 + 1.5)
+   Inputs   : A=0x48000000 (2.0), B=0x4C000000 (3.0), C=0x44000000 (1.5)
+   Expected : 0x57000000 (7.5)
+   Actual   : 0x57000000 | Status=0x00050012 (cycles=5) | Time=1220.0 ns
+   Result   : PASS
+============================================================================
+[INFO] Simulation paused at 1220.0 ns with inputs held constant.
+[INFO] Next in Vivado Tcl Console: type `run 100ns` to continue 100ns.
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'tb_onecase_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for all
+launch_simulation: Time (s): cpu = 00:00:03 ; elapsed = 00:00:09 . Memory (MB): peak = 2243.922 ; gain = 0.000
+close_sim
+INFO: [Simtcl 6-16] Simulation closed
+launch_simulation
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/vivado_project/flyattitude_phase2.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_onecase' in fileset 'sim_1'...
+INFO: [SIM-utils-43] Exported 'C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/vivado_project/flyattitude_phase2.sim/sim_1/behav/xsim/fma32_vectors.hex'
+INFO: [SIM-utils-43] Exported 'C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/vivado_project/flyattitude_phase2.sim/sim_1/behav/xsim/pcmac_arith_vectors.hex'
+INFO: [SIM-utils-43] Exported 'C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/vivado_project/flyattitude_phase2.sim/sim_1/behav/xsim/pcmac_cordic_rot_vectors.hex'
+INFO: [SIM-utils-43] Exported 'C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/vivado_project/flyattitude_phase2.sim/sim_1/behav/xsim/pcmac_cordic_vec_vectors.hex'
+INFO: [SIM-utils-43] Exported 'C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/vivado_project/flyattitude_phase2.sim/sim_1/behav/xsim/quire512_vectors.hex'
+INFO: [SIM-utils-43] Exported 'C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/vivado_project/flyattitude_phase2.sim/sim_1/behav/xsim/firmware.hex'
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/vivado_project/flyattitude_phase2.sim/sim_1/behav/xsim'
+"xvlog --incr --relax -prj tb_onecase_vlog.prj"
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/rtl/soc/double_multiplier.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module double_multiplier
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/rtl/soc/flyattitude_soc.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module flyattitude_soc
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/rtl/soc/fp64_mmio_accel.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fp64_mmio_accel
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/rtl/soc/gpio.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module gpio
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/rtl/soc/i2c_controller.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module i2c_controller
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/rtl/soc/picorv32.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module picorv32
+INFO: [VRFC 10-311] analyzing module picorv32_regs
+INFO: [VRFC 10-311] analyzing module picorv32_pcpi_mul
+INFO: [VRFC 10-311] analyzing module picorv32_pcpi_fast_mul
+INFO: [VRFC 10-311] analyzing module picorv32_pcpi_div
+INFO: [VRFC 10-311] analyzing module picorv32_axi
+INFO: [VRFC 10-311] analyzing module picorv32_axi_adapter
+INFO: [VRFC 10-311] analyzing module picorv32_wb
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/rtl/posar/posar_add_pipe.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module posar_add_pipe
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/rtl/posar/posar_decoder.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module posar_decoder
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/rtl/posar/posar_encoder.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module posar_encoder
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/rtl/posar/posar_fma_pipe.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module posar_fma_pipe
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/rtl/posar/posar_lzc.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module posar_lzc
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/rtl/posar/posar_quire_param.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module posar_quire_param
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/rtl/pcmac/posit_cordic_pcmac.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module posit_cordic_pcmac
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/rtl/soc/sensor_mailbox.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module sensor_mailbox
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/rtl/soc/soc_bus_interconnect.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module soc_bus_interconnect
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/rtl/soc/soc_ram.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module soc_ram
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/rtl/soc/timer.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module timer
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/rtl/soc/uart_controller.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module uart_controller
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/tb/tb_onecase.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module tb_onecase
+INFO: [USF-XSim-69] 'compile' step finished in '3' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/vivado_project/flyattitude_phase2.sim/sim_1/behav/xsim'
+Vivado Simulator 2018.3
+Copyright 1986-1999, 2001-2018 Xilinx, Inc. All Rights Reserved.
+Running: C:/Xilinx/Vivado/2018.3/bin/unwrapped/win64.o/xelab.exe -wto bcb68e0078354e4494a25b685370d049 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot tb_onecase_behav xil_defaultlib.tb_onecase xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Completed static elaboration
+Starting simulation data flow analysis
+WARNING: [XSIM 43-4099] "C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/rtl/soc/double_multiplier.v" Line 4. Module double_multiplier doesn't have a timescale but at least one module in design has a timescale.
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module xil_defaultlib.picorv32_pcpi_fast_mul
+Compiling module xil_defaultlib.picorv32_pcpi_div
+Compiling module xil_defaultlib.picorv32(ENABLE_COUNTERS=1'b1,EN...
+Compiling module xil_defaultlib.soc_bus_interconnect
+Compiling module xil_defaultlib.soc_ram
+Compiling module xil_defaultlib.uart_controller(DEFAULT_BAUD_DIV...
+Compiling module xil_defaultlib.double_multiplier
+Compiling module xil_defaultlib.fp64_mmio_accel
+Compiling module xil_defaultlib.posar_lzc(WIDTH=31,CW=5)
+Compiling module xil_defaultlib.posar_decoder(N=32,ES=2,WORK_W=3...
+Compiling module xil_defaultlib.posar_lzc(WIDTH=72,CW=7)
+Compiling module xil_defaultlib.posar_encoder(N=32,ES=2,WORK_W=3...
+Compiling module xil_defaultlib.posar_fma_pipe_default
+Compiling module xil_defaultlib.posar_lzc(WIDTH=36,CW=6)
+Compiling module xil_defaultlib.posar_add_pipe_default
+Compiling module xil_defaultlib.posar_lzc(WIDTH=512,CW=10)
+Compiling module xil_defaultlib.posar_quire_param_default
+Compiling module xil_defaultlib.posit_cordic_pcmac_default
+Compiling module xil_defaultlib.timer
+Compiling module xil_defaultlib.gpio
+Compiling module xil_defaultlib.i2c_controller
+Compiling module xil_defaultlib.sensor_mailbox
+Compiling module xil_defaultlib.flyattitude_soc(DEFAULT_BAUD_DIV...
+Compiling module xil_defaultlib.tb_onecase
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot tb_onecase_behav
+INFO: [USF-XSim-69] 'elaborate' step finished in '4' seconds
+INFO: [USF-XSim-4] XSim::Simulate design
+INFO: [USF-XSim-61] Executing 'SIMULATE' step in 'C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/vivado_project/flyattitude_phase2.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-98] *** Running xsim
+   with args "tb_onecase_behav -key {Behavioral:sim_1:Functional:tb_onecase} -tclbatch {tb_onecase.tcl} -log {simulate.log}"
+INFO: [USF-XSim-8] Loading simulator feature
+Vivado Simulator 2018.3
+Time resolution is 1 ps
+source tb_onecase.tcl
+# set curr_wave [current_wave_config]
+# if { [string length $curr_wave] == 0 } {
+#   if { [llength [get_objects]] > 0} {
+#     add_wave /
+#     set_property needs_save false [current_wave_config]
+#   } else {
+#      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console."
+#   }
+# }
+# run all
+============================================================================
+ TB_ONECASE : Full CubeSat SoC Single Navigation Testcase
+============================================================================
+[FLYATTITUDE] PicoRV32 + P-CMAC P(32,2) Boot
+[PCMAC] FMA PASS
+[PCMAC] QUIRE512 PASS
+[PCMAC] CORDIC_ROT PASS
+[PCMAC] ILLEGAL_CMD DETECT PASS
+[NAV] CUBESAT STATE CORRECTION LOCK (0x55)
+
+----------------------------------------------------------------------------
+ CUBESAT SINGLE-TESTCASE TELEMETRY RESULT (@ 873420.0 ns)
+   Prior State   : EST_RX = 0x40000000 (1.0) | YAW = 0x3c90fd91 (45 deg)
+   Sensor Input  : GNSS_RX= 0x50000000 (4.0) | MAG=(0.0, 1.0) [90 deg] | TS=2
+   Updated State : EST_RX = 0x4a000000 (2.5) | YAW = 0x4490fdaa (pi/2 = 90 deg)
+   Status Flags  : nav_status=0x00000021 (valid=1 degraded=0 seq=2) | rej_cnt=0 | gpio=0x55 | trap=0
+   Verdict       : PASS
+----------------------------------------------------------------------------
+[INFO] Simulation paused at 873420.0 ns with all inputs held steady.
+[INFO] Run `run 100ns` in Vivado Tcl Console to advance 100ns.
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'tb_onecase_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for all
+launch_simulation: Time (s): cpu = 00:00:03 ; elapsed = 00:00:11 . Memory (MB): peak = 2243.922 ; gain = 0.000
+close_sim
+INFO: [Simtcl 6-16] Simulation closed
+launch_simulation
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/vivado_project/flyattitude_phase2.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_onecase' in fileset 'sim_1'...
+INFO: [SIM-utils-43] Exported 'C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/vivado_project/flyattitude_phase2.sim/sim_1/behav/xsim/fma32_vectors.hex'
+INFO: [SIM-utils-43] Exported 'C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/vivado_project/flyattitude_phase2.sim/sim_1/behav/xsim/pcmac_arith_vectors.hex'
+INFO: [SIM-utils-43] Exported 'C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/vivado_project/flyattitude_phase2.sim/sim_1/behav/xsim/pcmac_cordic_rot_vectors.hex'
+INFO: [SIM-utils-43] Exported 'C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/vivado_project/flyattitude_phase2.sim/sim_1/behav/xsim/pcmac_cordic_vec_vectors.hex'
+INFO: [SIM-utils-43] Exported 'C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/vivado_project/flyattitude_phase2.sim/sim_1/behav/xsim/quire512_vectors.hex'
+INFO: [SIM-utils-43] Exported 'C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/vivado_project/flyattitude_phase2.sim/sim_1/behav/xsim/firmware.hex'
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/vivado_project/flyattitude_phase2.sim/sim_1/behav/xsim'
+"xvlog --incr --relax -prj tb_onecase_vlog.prj"
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/rtl/soc/double_multiplier.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module double_multiplier
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/rtl/soc/flyattitude_soc.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module flyattitude_soc
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/rtl/soc/fp64_mmio_accel.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fp64_mmio_accel
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/rtl/soc/gpio.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module gpio
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/rtl/soc/i2c_controller.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module i2c_controller
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/rtl/soc/picorv32.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module picorv32
+INFO: [VRFC 10-311] analyzing module picorv32_regs
+INFO: [VRFC 10-311] analyzing module picorv32_pcpi_mul
+INFO: [VRFC 10-311] analyzing module picorv32_pcpi_fast_mul
+INFO: [VRFC 10-311] analyzing module picorv32_pcpi_div
+INFO: [VRFC 10-311] analyzing module picorv32_axi
+INFO: [VRFC 10-311] analyzing module picorv32_axi_adapter
+INFO: [VRFC 10-311] analyzing module picorv32_wb
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/rtl/posar/posar_add_pipe.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module posar_add_pipe
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/rtl/posar/posar_decoder.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module posar_decoder
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/rtl/posar/posar_encoder.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module posar_encoder
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/rtl/posar/posar_fma_pipe.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module posar_fma_pipe
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/rtl/posar/posar_lzc.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module posar_lzc
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/rtl/posar/posar_quire_param.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module posar_quire_param
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/rtl/pcmac/posit_cordic_pcmac.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module posit_cordic_pcmac
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/rtl/soc/sensor_mailbox.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module sensor_mailbox
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/rtl/soc/soc_bus_interconnect.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module soc_bus_interconnect
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/rtl/soc/soc_ram.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module soc_ram
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/rtl/soc/timer.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module timer
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/rtl/soc/uart_controller.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module uart_controller
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/tb/tb_onecase.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module tb_onecase
+INFO: [USF-XSim-69] 'compile' step finished in '4' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/vivado_project/flyattitude_phase2.sim/sim_1/behav/xsim'
+Vivado Simulator 2018.3
+Copyright 1986-1999, 2001-2018 Xilinx, Inc. All Rights Reserved.
+Running: C:/Xilinx/Vivado/2018.3/bin/unwrapped/win64.o/xelab.exe -wto bcb68e0078354e4494a25b685370d049 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot tb_onecase_behav xil_defaultlib.tb_onecase xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Completed static elaboration
+Starting simulation data flow analysis
+WARNING: [XSIM 43-4099] "C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/rtl/soc/double_multiplier.v" Line 4. Module double_multiplier doesn't have a timescale but at least one module in design has a timescale.
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module xil_defaultlib.picorv32_pcpi_fast_mul
+Compiling module xil_defaultlib.picorv32_pcpi_div
+Compiling module xil_defaultlib.picorv32(ENABLE_COUNTERS=1'b1,EN...
+Compiling module xil_defaultlib.soc_bus_interconnect
+Compiling module xil_defaultlib.soc_ram
+Compiling module xil_defaultlib.uart_controller(DEFAULT_BAUD_DIV...
+Compiling module xil_defaultlib.double_multiplier
+Compiling module xil_defaultlib.fp64_mmio_accel
+Compiling module xil_defaultlib.posar_lzc(WIDTH=31,CW=5)
+Compiling module xil_defaultlib.posar_decoder(N=32,ES=2,WORK_W=3...
+Compiling module xil_defaultlib.posar_lzc(WIDTH=72,CW=7)
+Compiling module xil_defaultlib.posar_encoder(N=32,ES=2,WORK_W=3...
+Compiling module xil_defaultlib.posar_fma_pipe_default
+Compiling module xil_defaultlib.posar_lzc(WIDTH=36,CW=6)
+Compiling module xil_defaultlib.posar_add_pipe_default
+Compiling module xil_defaultlib.posar_lzc(WIDTH=512,CW=10)
+Compiling module xil_defaultlib.posar_quire_param_default
+Compiling module xil_defaultlib.posit_cordic_pcmac_default
+Compiling module xil_defaultlib.timer
+Compiling module xil_defaultlib.gpio
+Compiling module xil_defaultlib.i2c_controller
+Compiling module xil_defaultlib.sensor_mailbox
+Compiling module xil_defaultlib.flyattitude_soc(DEFAULT_BAUD_DIV...
+Compiling module xil_defaultlib.tb_onecase
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot tb_onecase_behav
+INFO: [USF-XSim-69] 'elaborate' step finished in '4' seconds
+INFO: [USF-XSim-4] XSim::Simulate design
+INFO: [USF-XSim-61] Executing 'SIMULATE' step in 'C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/vivado_project/flyattitude_phase2.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-98] *** Running xsim
+   with args "tb_onecase_behav -key {Behavioral:sim_1:Functional:tb_onecase} -tclbatch {tb_onecase.tcl} -log {simulate.log}"
+INFO: [USF-XSim-8] Loading simulator feature
+Vivado Simulator 2018.3
+Time resolution is 1 ps
+source tb_onecase.tcl
+# set curr_wave [current_wave_config]
+# if { [string length $curr_wave] == 0 } {
+#   if { [llength [get_objects]] > 0} {
+#     add_wave /
+#     set_property needs_save false [current_wave_config]
+#   } else {
+#      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console."
+#   }
+# }
+# run all
+============================================================================
+ TB_ONECASE : CubeSat Multi-Sensor Processing (GNSS + IMU + Sun + Mag)
+============================================================================
+ Processed Single Sensor Packet (@ 40860.0 ns):
+   1) GNSS_RX=0x50000000 (4.0)             -> FMA        -> EST_RX       = 0x48000000 (exp 0x48000000 = 2.0)
+   2) IMU GYRO_WY=0x38000000 + ATT=0x34000000 -> FMA       -> EST_PITCH_QY = 0x30000000 (exp 0x30000000 = 0.25)
+   3) MAG=(0x00000000,0x40000000)           -> QUIRE512   -> EST_MAG_NORM = 0x40000000 (exp 0x40000000 = 1.0)
+   4) MAG=(0x00000000,0x40000000)           -> CORDIC_VEC -> EST_YAW_RAD  = 0x4490fdaa (exp 0x4490fdaa = pi/2)
+   5) SUN=(0x40000000,0x00000000) @ YAW     -> CORDIC_ROT -> SUN_ROT      = (0xfef39e9a, 0x40000000)
+   Status: nav_status=0x00000011 | rej_cnt=0 | gpio_out=0x55 | trap=0
+   Verdict: PASS
+============================================================================
+[INFO] Simulation paused at 40860.0 ns. Type `run 100ns` in Tcl Console to advance.
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'tb_onecase_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for all
+launch_simulation: Time (s): cpu = 00:00:05 ; elapsed = 00:00:11 . Memory (MB): peak = 2243.922 ; gain = 0.000
+run 100
+run 100
+run 100ns
+run 100
+run 100
+run 1000
+run 10000
+close_sim
+INFO: [Simtcl 6-16] Simulation closed
+launch_simulation
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/vivado_project/flyattitude_phase2.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_onecase' in fileset 'sim_1'...
+INFO: [SIM-utils-43] Exported 'C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/vivado_project/flyattitude_phase2.sim/sim_1/behav/xsim/fma32_vectors.hex'
+INFO: [SIM-utils-43] Exported 'C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/vivado_project/flyattitude_phase2.sim/sim_1/behav/xsim/pcmac_arith_vectors.hex'
+INFO: [SIM-utils-43] Exported 'C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/vivado_project/flyattitude_phase2.sim/sim_1/behav/xsim/pcmac_cordic_rot_vectors.hex'
+INFO: [SIM-utils-43] Exported 'C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/vivado_project/flyattitude_phase2.sim/sim_1/behav/xsim/pcmac_cordic_vec_vectors.hex'
+INFO: [SIM-utils-43] Exported 'C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/vivado_project/flyattitude_phase2.sim/sim_1/behav/xsim/quire512_vectors.hex'
+INFO: [SIM-utils-43] Exported 'C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/vivado_project/flyattitude_phase2.sim/sim_1/behav/xsim/firmware.hex'
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/vivado_project/flyattitude_phase2.sim/sim_1/behav/xsim'
+"xvlog --incr --relax -prj tb_onecase_vlog.prj"
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/rtl/soc/double_multiplier.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module double_multiplier
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/rtl/soc/flyattitude_soc.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module flyattitude_soc
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/rtl/soc/fp64_mmio_accel.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fp64_mmio_accel
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/rtl/soc/gpio.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module gpio
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/rtl/soc/i2c_controller.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module i2c_controller
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/rtl/soc/picorv32.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module picorv32
+INFO: [VRFC 10-311] analyzing module picorv32_regs
+INFO: [VRFC 10-311] analyzing module picorv32_pcpi_mul
+INFO: [VRFC 10-311] analyzing module picorv32_pcpi_fast_mul
+INFO: [VRFC 10-311] analyzing module picorv32_pcpi_div
+INFO: [VRFC 10-311] analyzing module picorv32_axi
+INFO: [VRFC 10-311] analyzing module picorv32_axi_adapter
+INFO: [VRFC 10-311] analyzing module picorv32_wb
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/rtl/posar/posar_add_pipe.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module posar_add_pipe
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/rtl/posar/posar_decoder.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module posar_decoder
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/rtl/posar/posar_encoder.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module posar_encoder
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/rtl/posar/posar_fma_pipe.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module posar_fma_pipe
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/rtl/posar/posar_lzc.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module posar_lzc
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/rtl/posar/posar_quire_param.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module posar_quire_param
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/rtl/pcmac/posit_cordic_pcmac.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module posit_cordic_pcmac
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/rtl/soc/sensor_mailbox.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module sensor_mailbox
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/rtl/soc/soc_bus_interconnect.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module soc_bus_interconnect
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/rtl/soc/soc_ram.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module soc_ram
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/rtl/soc/timer.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module timer
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/rtl/soc/uart_controller.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module uart_controller
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/tb/tb_onecase.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module tb_onecase
+INFO: [USF-XSim-69] 'compile' step finished in '3' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/vivado_project/flyattitude_phase2.sim/sim_1/behav/xsim'
+Vivado Simulator 2018.3
+Copyright 1986-1999, 2001-2018 Xilinx, Inc. All Rights Reserved.
+Running: C:/Xilinx/Vivado/2018.3/bin/unwrapped/win64.o/xelab.exe -wto bcb68e0078354e4494a25b685370d049 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot tb_onecase_behav xil_defaultlib.tb_onecase xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Completed static elaboration
+Starting simulation data flow analysis
+WARNING: [XSIM 43-4099] "C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/rtl/soc/double_multiplier.v" Line 4. Module double_multiplier doesn't have a timescale but at least one module in design has a timescale.
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module xil_defaultlib.picorv32_pcpi_fast_mul
+Compiling module xil_defaultlib.picorv32_pcpi_div
+Compiling module xil_defaultlib.picorv32(ENABLE_COUNTERS=1'b1,EN...
+Compiling module xil_defaultlib.soc_bus_interconnect
+Compiling module xil_defaultlib.soc_ram
+Compiling module xil_defaultlib.uart_controller(DEFAULT_BAUD_DIV...
+Compiling module xil_defaultlib.double_multiplier
+Compiling module xil_defaultlib.fp64_mmio_accel
+Compiling module xil_defaultlib.posar_lzc(WIDTH=31,CW=5)
+Compiling module xil_defaultlib.posar_decoder(N=32,ES=2,WORK_W=3...
+Compiling module xil_defaultlib.posar_lzc(WIDTH=72,CW=7)
+Compiling module xil_defaultlib.posar_encoder(N=32,ES=2,WORK_W=3...
+Compiling module xil_defaultlib.posar_fma_pipe_default
+Compiling module xil_defaultlib.posar_lzc(WIDTH=36,CW=6)
+Compiling module xil_defaultlib.posar_add_pipe_default
+Compiling module xil_defaultlib.posar_lzc(WIDTH=512,CW=10)
+Compiling module xil_defaultlib.posar_quire_param_default
+Compiling module xil_defaultlib.posit_cordic_pcmac_default
+Compiling module xil_defaultlib.timer
+Compiling module xil_defaultlib.gpio
+Compiling module xil_defaultlib.i2c_controller
+Compiling module xil_defaultlib.sensor_mailbox
+Compiling module xil_defaultlib.flyattitude_soc(DEFAULT_BAUD_DIV...
+Compiling module xil_defaultlib.tb_onecase
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot tb_onecase_behav
+INFO: [USF-XSim-69] 'elaborate' step finished in '4' seconds
+INFO: [USF-XSim-4] XSim::Simulate design
+INFO: [USF-XSim-61] Executing 'SIMULATE' step in 'C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/vivado_project/flyattitude_phase2.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-98] *** Running xsim
+   with args "tb_onecase_behav -key {Behavioral:sim_1:Functional:tb_onecase} -tclbatch {tb_onecase.tcl} -log {simulate.log}"
+INFO: [USF-XSim-8] Loading simulator feature
+Vivado Simulator 2018.3
+Time resolution is 1 ps
+source tb_onecase.tcl
+# set curr_wave [current_wave_config]
+# if { [string length $curr_wave] == 0 } {
+#   if { [llength [get_objects]] > 0} {
+#     add_wave /
+#     set_property needs_save false [current_wave_config]
+#   } else {
+#      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console."
+#   }
+# }
+# run all
+============================================================================
+ TB_ONECASE : CUBESAT MULTI-SENSOR TIMING & CYCLE REPORT (25 MHz / 40 ns)
+----------------------------------------------------------------------------
+  Stage                                   | Cycles |  Time (ns)  | Output
+ -----------------------------------------+--------+-------------+--------------
+  1. Boot + Mailbox Init & Poll           |   202  |     8080 ns | nav_loop ready
+  2. GNSS Orbit X Update   (P-CMAC FMA)   |   133  |     5320 ns | EST_RX  =0x48000000
+  3. IMU Gyro + Pitch Blend (P-CMAC FMA)  |   219  |     8760 ns | PITCH_QY=0x30000000
+  4. Mag Norm^2 Check      (512b Quire)   |   127  |     5080 ns | MAG_NORM=0x40000000
+  5. Mag Heading Yaw       (CORDIC VEC)   |    72  |     2880 ns | YAW_RAD =0x4490fdaa
+  6. Sun Vec Rotation      (CORDIC ROT)   |   190  |     7600 ns | SUN_ROT_Y=0x40000000
+ -----------------------------------------+--------+-------------+--------------
+  TOTAL END-TO-END (Reset Release -> Lock)|  1019  |    40760 ns | 40.76 us @ 25MHz
+  P-CMAC MMIO Bus Transfers               : 50 handshakes | trap=0 | Verdict=PASS
+============================================================================
+[INFO] Paused at 40860.0 ns. Type `run 100ns` in Tcl Console to advance 100ns.
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'tb_onecase_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for all
+launch_simulation: Time (s): cpu = 00:00:02 ; elapsed = 00:00:10 . Memory (MB): peak = 2243.922 ; gain = 0.000
+close_sim
+INFO: [Simtcl 6-16] Simulation closed
+launch_simulation
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/vivado_project/flyattitude_phase2.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_onecase' in fileset 'sim_1'...
+INFO: [SIM-utils-43] Exported 'C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/vivado_project/flyattitude_phase2.sim/sim_1/behav/xsim/fma32_vectors.hex'
+INFO: [SIM-utils-43] Exported 'C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/vivado_project/flyattitude_phase2.sim/sim_1/behav/xsim/pcmac_arith_vectors.hex'
+INFO: [SIM-utils-43] Exported 'C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/vivado_project/flyattitude_phase2.sim/sim_1/behav/xsim/pcmac_cordic_rot_vectors.hex'
+INFO: [SIM-utils-43] Exported 'C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/vivado_project/flyattitude_phase2.sim/sim_1/behav/xsim/pcmac_cordic_vec_vectors.hex'
+INFO: [SIM-utils-43] Exported 'C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/vivado_project/flyattitude_phase2.sim/sim_1/behav/xsim/quire512_vectors.hex'
+INFO: [SIM-utils-43] Exported 'C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/vivado_project/flyattitude_phase2.sim/sim_1/behav/xsim/firmware.hex'
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/vivado_project/flyattitude_phase2.sim/sim_1/behav/xsim'
+"xvlog --incr --relax -prj tb_onecase_vlog.prj"
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/rtl/soc/double_multiplier.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module double_multiplier
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/rtl/soc/flyattitude_soc.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module flyattitude_soc
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/rtl/soc/fp64_mmio_accel.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fp64_mmio_accel
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/rtl/soc/gpio.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module gpio
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/rtl/soc/i2c_controller.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module i2c_controller
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/rtl/soc/picorv32.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module picorv32
+INFO: [VRFC 10-311] analyzing module picorv32_regs
+INFO: [VRFC 10-311] analyzing module picorv32_pcpi_mul
+INFO: [VRFC 10-311] analyzing module picorv32_pcpi_fast_mul
+INFO: [VRFC 10-311] analyzing module picorv32_pcpi_div
+INFO: [VRFC 10-311] analyzing module picorv32_axi
+INFO: [VRFC 10-311] analyzing module picorv32_axi_adapter
+INFO: [VRFC 10-311] analyzing module picorv32_wb
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/rtl/posar/posar_add_pipe.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module posar_add_pipe
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/rtl/posar/posar_decoder.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module posar_decoder
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/rtl/posar/posar_encoder.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module posar_encoder
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/rtl/posar/posar_fma_pipe.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module posar_fma_pipe
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/rtl/posar/posar_lzc.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module posar_lzc
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/rtl/posar/posar_quire_param.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module posar_quire_param
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/rtl/pcmac/posit_cordic_pcmac.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module posit_cordic_pcmac
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/rtl/soc/sensor_mailbox.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module sensor_mailbox
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/rtl/soc/soc_bus_interconnect.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module soc_bus_interconnect
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/rtl/soc/soc_ram.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module soc_ram
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/rtl/soc/timer.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module timer
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/rtl/soc/uart_controller.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module uart_controller
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/tb/tb_onecase.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module tb_onecase
+INFO: [USF-XSim-69] 'compile' step finished in '3' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/vivado_project/flyattitude_phase2.sim/sim_1/behav/xsim'
+Vivado Simulator 2018.3
+Copyright 1986-1999, 2001-2018 Xilinx, Inc. All Rights Reserved.
+Running: C:/Xilinx/Vivado/2018.3/bin/unwrapped/win64.o/xelab.exe -wto bcb68e0078354e4494a25b685370d049 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot tb_onecase_behav xil_defaultlib.tb_onecase xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Completed static elaboration
+Starting simulation data flow analysis
+WARNING: [XSIM 43-4099] "C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/rtl/soc/double_multiplier.v" Line 4. Module double_multiplier doesn't have a timescale but at least one module in design has a timescale.
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module xil_defaultlib.picorv32_pcpi_fast_mul
+Compiling module xil_defaultlib.picorv32_pcpi_div
+Compiling module xil_defaultlib.picorv32(ENABLE_COUNTERS=1'b1,EN...
+Compiling module xil_defaultlib.soc_bus_interconnect
+Compiling module xil_defaultlib.soc_ram
+Compiling module xil_defaultlib.uart_controller(DEFAULT_BAUD_DIV...
+Compiling module xil_defaultlib.double_multiplier
+Compiling module xil_defaultlib.fp64_mmio_accel
+Compiling module xil_defaultlib.posar_lzc(WIDTH=31,CW=5)
+Compiling module xil_defaultlib.posar_decoder(N=32,ES=2,WORK_W=3...
+Compiling module xil_defaultlib.posar_lzc(WIDTH=72,CW=7)
+Compiling module xil_defaultlib.posar_encoder(N=32,ES=2,WORK_W=3...
+Compiling module xil_defaultlib.posar_fma_pipe_default
+Compiling module xil_defaultlib.posar_lzc(WIDTH=36,CW=6)
+Compiling module xil_defaultlib.posar_add_pipe_default
+Compiling module xil_defaultlib.posar_lzc(WIDTH=512,CW=10)
+Compiling module xil_defaultlib.posar_quire_param_default
+Compiling module xil_defaultlib.posit_cordic_pcmac_default
+Compiling module xil_defaultlib.timer
+Compiling module xil_defaultlib.gpio
+Compiling module xil_defaultlib.i2c_controller
+Compiling module xil_defaultlib.sensor_mailbox
+Compiling module xil_defaultlib.flyattitude_soc(DEFAULT_BAUD_DIV...
+Compiling module xil_defaultlib.tb_onecase
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot tb_onecase_behav
+INFO: [USF-XSim-69] 'elaborate' step finished in '4' seconds
+INFO: [USF-XSim-4] XSim::Simulate design
+INFO: [USF-XSim-61] Executing 'SIMULATE' step in 'C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/vivado_project/flyattitude_phase2.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-98] *** Running xsim
+   with args "tb_onecase_behav -key {Behavioral:sim_1:Functional:tb_onecase} -tclbatch {tb_onecase.tcl} -log {simulate.log}"
+INFO: [USF-XSim-8] Loading simulator feature
+Vivado Simulator 2018.3
+Time resolution is 1 ps
+source tb_onecase.tcl
+# set curr_wave [current_wave_config]
+# if { [string length $curr_wave] == 0 } {
+#   if { [llength [get_objects]] > 0} {
+#     add_wave /
+#     set_property needs_save false [current_wave_config]
+#   } else {
+#      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console."
+#   }
+# }
+# run all
+============================================================================
+ TB_ONECASE : CUBESAT MULTI-SENSOR TIMING & CYCLE REPORT (25 MHz / 40 ns)
+----------------------------------------------------------------------------
+  Stage                                   | Cycles |  Time (ns)  | Output
+ -----------------------------------------+--------+-------------+--------------
+  1. Boot + Mailbox Init & Poll           |   202  |     8080 ns | nav_loop ready
+  2. GNSS Orbit X Update   (P-CMAC FMA)   |   133  |     5320 ns | EST_RX  =0x48000000
+  3. IMU Gyro + Pitch Blend (P-CMAC FMA)  |   219  |     8760 ns | PITCH_QY=0x30000000
+  4. Mag Norm^2 Check      (512b Quire)   |   127  |     5080 ns | MAG_NORM=0x40000000
+  5. Mag Heading Yaw       (CORDIC VEC)   |    72  |     2880 ns | YAW_RAD =0x4490fdaa
+  6. Sun Vec Rotation      (CORDIC ROT)   |   190  |     7600 ns | SUN_ROT_Y=0x40000000
+ -----------------------------------------+--------+-------------+--------------
+  TOTAL END-TO-END (Reset Release -> Lock)|  1019  |    40760 ns | 40.76 us @ 25MHz
+  P-CMAC MMIO Bus Transfers               : 50 handshakes | trap=0 | Verdict=PASS
+============================================================================
+[INFO] Paused at 40860.0 ns. Type `run 100ns` in Tcl Console to advance 100ns.
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'tb_onecase_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for all
+launch_simulation: Time (s): cpu = 00:00:04 ; elapsed = 00:00:10 . Memory (MB): peak = 2243.922 ; gain = 0.000
+close_sim
+INFO: [Simtcl 6-16] Simulation closed
+launch_simulation
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/vivado_project/flyattitude_phase2.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_onecase' in fileset 'sim_1'...
+INFO: [SIM-utils-43] Exported 'C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/vivado_project/flyattitude_phase2.sim/sim_1/behav/xsim/fma32_vectors.hex'
+INFO: [SIM-utils-43] Exported 'C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/vivado_project/flyattitude_phase2.sim/sim_1/behav/xsim/pcmac_arith_vectors.hex'
+INFO: [SIM-utils-43] Exported 'C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/vivado_project/flyattitude_phase2.sim/sim_1/behav/xsim/pcmac_cordic_rot_vectors.hex'
+INFO: [SIM-utils-43] Exported 'C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/vivado_project/flyattitude_phase2.sim/sim_1/behav/xsim/pcmac_cordic_vec_vectors.hex'
+INFO: [SIM-utils-43] Exported 'C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/vivado_project/flyattitude_phase2.sim/sim_1/behav/xsim/quire512_vectors.hex'
+INFO: [SIM-utils-43] Exported 'C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/vivado_project/flyattitude_phase2.sim/sim_1/behav/xsim/firmware.hex'
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/vivado_project/flyattitude_phase2.sim/sim_1/behav/xsim'
+"xvlog --incr --relax -prj tb_onecase_vlog.prj"
+INFO: [USF-XSim-69] 'compile' step finished in '2' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/vivado_project/flyattitude_phase2.sim/sim_1/behav/xsim'
+Vivado Simulator 2018.3
+Copyright 1986-1999, 2001-2018 Xilinx, Inc. All Rights Reserved.
+Running: C:/Xilinx/Vivado/2018.3/bin/unwrapped/win64.o/xelab.exe -wto bcb68e0078354e4494a25b685370d049 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot tb_onecase_behav xil_defaultlib.tb_onecase xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Completed static elaboration
+INFO: [XSIM 43-4323] No Change in HDL. Linking previously generated obj files to create kernel
+INFO: [USF-XSim-69] 'elaborate' step finished in '2' seconds
+INFO: [USF-XSim-4] XSim::Simulate design
+INFO: [USF-XSim-61] Executing 'SIMULATE' step in 'C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/vivado_project/flyattitude_phase2.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-98] *** Running xsim
+   with args "tb_onecase_behav -key {Behavioral:sim_1:Functional:tb_onecase} -tclbatch {tb_onecase.tcl} -log {simulate.log}"
+INFO: [USF-XSim-8] Loading simulator feature
+Vivado Simulator 2018.3
+Time resolution is 1 ps
+source tb_onecase.tcl
+# set curr_wave [current_wave_config]
+# if { [string length $curr_wave] == 0 } {
+#   if { [llength [get_objects]] > 0} {
+#     add_wave /
+#     set_property needs_save false [current_wave_config]
+#   } else {
+#      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console."
+#   }
+# }
+# run all
+============================================================================
+ TB_ONECASE : CUBESAT MULTI-SENSOR TIMING & CYCLE REPORT (25 MHz / 40 ns)
+----------------------------------------------------------------------------
+  Stage                                   | Cycles |  Time (ns)  | Output
+ -----------------------------------------+--------+-------------+--------------
+  1. Boot + Mailbox Init & Poll           |   202  |     8080 ns | nav_loop ready
+  2. GNSS Orbit X Update   (P-CMAC FMA)   |   133  |     5320 ns | EST_RX  =0x48000000
+  3. IMU Gyro + Pitch Blend (P-CMAC FMA)  |   219  |     8760 ns | PITCH_QY=0x30000000
+  4. Mag Norm^2 Check      (512b Quire)   |   127  |     5080 ns | MAG_NORM=0x40000000
+  5. Mag Heading Yaw       (CORDIC VEC)   |    72  |     2880 ns | YAW_RAD =0x4490fdaa
+  6. Sun Vec Rotation      (CORDIC ROT)   |   190  |     7600 ns | SUN_ROT_Y=0x40000000
+ -----------------------------------------+--------+-------------+--------------
+  TOTAL END-TO-END (Reset Release -> Lock)|  1019  |    40760 ns | 40.76 us @ 25MHz
+  P-CMAC MMIO Bus Transfers               : 50 handshakes | trap=0 | Verdict=PASS
+============================================================================
+[INFO] Paused at 40860.0 ns. Type `run 100ns` in Tcl Console to advance 100ns.
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'tb_onecase_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for all
+launch_simulation: Time (s): cpu = 00:00:02 ; elapsed = 00:00:07 . Memory (MB): peak = 2446.582 ; gain = 0.000
+run 200
+close_sim
+INFO: [Simtcl 6-16] Simulation closed
+launch_simulation
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/vivado_project/flyattitude_phase2.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_onecase' in fileset 'sim_1'...
+INFO: [SIM-utils-43] Exported 'C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/vivado_project/flyattitude_phase2.sim/sim_1/behav/xsim/fma32_vectors.hex'
+INFO: [SIM-utils-43] Exported 'C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/vivado_project/flyattitude_phase2.sim/sim_1/behav/xsim/pcmac_arith_vectors.hex'
+INFO: [SIM-utils-43] Exported 'C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/vivado_project/flyattitude_phase2.sim/sim_1/behav/xsim/pcmac_cordic_rot_vectors.hex'
+INFO: [SIM-utils-43] Exported 'C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/vivado_project/flyattitude_phase2.sim/sim_1/behav/xsim/pcmac_cordic_vec_vectors.hex'
+INFO: [SIM-utils-43] Exported 'C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/vivado_project/flyattitude_phase2.sim/sim_1/behav/xsim/quire512_vectors.hex'
+INFO: [SIM-utils-43] Exported 'C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/vivado_project/flyattitude_phase2.sim/sim_1/behav/xsim/firmware.hex'
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/vivado_project/flyattitude_phase2.sim/sim_1/behav/xsim'
+"xvlog --incr --relax -prj tb_onecase_vlog.prj"
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/rtl/posar/posar_add_pipe.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module posar_add_pipe
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/rtl/posar/posar_decoder.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module posar_decoder
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/rtl/posar/posar_encoder.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module posar_encoder
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/rtl/posar/posar_fma_pipe.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module posar_fma_pipe
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/rtl/posar/posar_lzc.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module posar_lzc
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/rtl/posar/posar_quire_param.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module posar_quire_param
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/rtl/pcmac/posit_cordic_pcmac.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module posit_cordic_pcmac
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/tb/tb_onecase.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module tb_onecase
+INFO: [USF-XSim-69] 'compile' step finished in '2' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/vivado_project/flyattitude_phase2.sim/sim_1/behav/xsim'
+Vivado Simulator 2018.3
+Copyright 1986-1999, 2001-2018 Xilinx, Inc. All Rights Reserved.
+Running: C:/Xilinx/Vivado/2018.3/bin/unwrapped/win64.o/xelab.exe -wto bcb68e0078354e4494a25b685370d049 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot tb_onecase_behav xil_defaultlib.tb_onecase xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module xil_defaultlib.posar_lzc(WIDTH=31,CW=5)
+Compiling module xil_defaultlib.posar_decoder(N=32,ES=2,WORK_W=3...
+Compiling module xil_defaultlib.posar_lzc(WIDTH=72,CW=7)
+Compiling module xil_defaultlib.posar_encoder(N=32,ES=2,WORK_W=3...
+Compiling module xil_defaultlib.posar_fma_pipe_default
+Compiling module xil_defaultlib.posar_lzc(WIDTH=36,CW=6)
+Compiling module xil_defaultlib.posar_add_pipe_default
+Compiling module xil_defaultlib.posar_lzc(WIDTH=512,CW=10)
+Compiling module xil_defaultlib.posar_quire_param_default
+Compiling module xil_defaultlib.posit_cordic_pcmac(MAX_ITER=24)
+Compiling module xil_defaultlib.tb_onecase
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot tb_onecase_behav
+INFO: [USF-XSim-69] 'elaborate' step finished in '2' seconds
+INFO: [USF-XSim-4] XSim::Simulate design
+INFO: [USF-XSim-61] Executing 'SIMULATE' step in 'C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/vivado_project/flyattitude_phase2.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-98] *** Running xsim
+   with args "tb_onecase_behav -key {Behavioral:sim_1:Functional:tb_onecase} -tclbatch {tb_onecase.tcl} -log {simulate.log}"
+INFO: [USF-XSim-8] Loading simulator feature
+Vivado Simulator 2018.3
+Time resolution is 1 ps
+source tb_onecase.tcl
+# set curr_wave [current_wave_config]
+# if { [string length $curr_wave] == 0 } {
+#   if { [llength [get_objects]] > 0} {
+#     add_wave /
+#     set_property needs_save false [current_wave_config]
+#   } else {
+#      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console."
+#   }
+# }
+# run all
+============================================================================
+ TB_ONECASE : P(32,2) FMA Single Testcase (2.0 * 3.0 + 1.5)
+   Inputs   : A=0x48000000 (2.0), B=0x4C000000 (3.0), C=0x44000000 (1.5)
+   Expected : 0x57000000 (7.5)
+   Actual   : 0x57000000 | Status=0x00050012 (cycles=5) | Time=1220.0 ns
+   Result   : PASS
+============================================================================
+[INFO] Simulation paused at 1220.0 ns with inputs held constant.
+[INFO] Next in Vivado Tcl Console: type `run 100ns` to continue 100ns.
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'tb_onecase_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for all
+launch_simulation: Time (s): cpu = 00:00:02 ; elapsed = 00:00:06 . Memory (MB): peak = 2446.582 ; gain = 0.000
+close_sim
+INFO: [Simtcl 6-16] Simulation closed
+exit
+INFO: [Common 17-206] Exiting Vivado at Mon Nov 30 23:50:25 2026...

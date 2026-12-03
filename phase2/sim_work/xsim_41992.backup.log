@@ -1,0 +1,35 @@
+#-----------------------------------------------------------
+# xsim v2018.3 (64-bit)
+# SW Build 2405991 on Thu Dec  6 23:38:27 MST 2018
+# IP Build 2404404 on Fri Dec  7 01:43:56 MST 2018
+# Start of session at: Mon Nov 30 22:58:57 2026
+# Process ID: 41992
+# Current directory: C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/sim_work
+# Command line: xsim.exe -mode tcl -source {xsim.dir/sim_soc/xsim_script.tcl}
+# Log file: C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/sim_work/xsim.log
+# Journal file: C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/sim_work\xsim.jou
+#-----------------------------------------------------------
+source xsim.dir/sim_soc/xsim_script.tcl
+# xsim {sim_soc} -autoloadwcfg -runall
+Vivado Simulator 2018.3
+Time resolution is 1 ps
+run -all
+============================================================================
+ FLYATTITUDE PHASE-2 FULL SOC VERIFICATION (PicoRV32 + P-CMAC + NAV FW)
+============================================================================
+[FLYATTITUDE] PicoRV32 + P-CMAC P(32,2) Boot
+[PCMAC] FMA PASS
+[PCMAC] QUIRE512 PASS
+[PCMAC] CORDIC_ROT PASS
+[PCMAC] ILLEGAL_CMD DETECT PASS
+[NAV] CUBESAT STATE CORRECTION LOCK (0x55)
+
+[SOC-CHECK 1 PASS] Boot self-tests + Cycle 1 Nav Update OK (EST_RX=0x40000000, YAW=0x3c90fd91)
+[SOC-CHECK 2 PASS] Cycle 2 State Correction OK (EST_RX=0x4a000000 [2.5], YAW=0x4490fdaa [pi/2])
+[SOC-CHECK 3 PASS] Cycle 3 Fault Rejection OK (rej_cnt=1, degraded=1, EST_RX preserved=0x4a000000)
+============================================================================
+ PHASE-2 SOC VERIFICATION SUMMARY: 3 PASS / 0 FAIL (trap=0)
+============================================================================
+$finish called at time : 463470 ns : File "C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/tb/tb_flyattitude_soc.v" Line 171
+exit
+INFO: [Common 17-206] Exiting xsim at Mon Nov 30 22:59:00 2026...

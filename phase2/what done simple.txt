@@ -1,0 +1,52 @@
+we have design cubesat using P(32,2) but it consumes more lut's so we are switching to P(16,1) to reduce the luts.
+we used fpu 64 bit, I think so multiplier .
+
+Ran check original RISV-SOC FPU usage
+
+In simple terms, here is why the **FPU (`fp64_mmio_accel` at `0x2000_0000`)** exists in the SoC:
+
+1. **PicoRV32 Can Only Do Integer Math (`RV32IM`)**:
+   - The RISC-V core in your SoC only has integer instructions (`add`, `mul`, `div`)—it has **no built-in floating-point (`RV32F/D`) hardware**, so it cannot natively calculate decimal/fractional equations like `0.5 * x`, `a * dt`, or trigonometry.
+
+2. **Original Role in the Baseline SoC (`RISV-SOC`)**:
+   - Before you added Posit arithmetic (`P-CMAC`), the original [rocket_nav_soc_architecture.md](file:///C:/Users/santh/OneDrive/Dokumen/EDUCATION%20IN%20ECE/VLSI/Projects/RISV-SOC/projet_final_extracted/first_try/rocket_nav_soc_architecture.md#L60-L61) used the FP64 FPU (`0x2000_0000`) as the **hardware calculator for decimal spacecraft math**—specifically to multiply IEEE-754 64-bit numbers for velocity integration ($\Delta v = a \times \Delta t$) instead of slow software float emulation.
+
+3. **Why It Is Still Here Now (`FlyAttitude`)**:
+   - Now **`P-CMAC` (`0x5000_0000`)** does **all** of that navigation math (and more: FMA, 512-bit Quire dot products, CORDIC sine/cosine/atan2) using **Posit(32,2)** instead of IEEE-754 float.
+   - So the old FPU (`u_fp64_accel`) is simply left over from the original baseline SoC (useful only if you want a side-by-side IEEE-754 vs. Posit LUT/DSP/power comparison, and safe to delete whenever you want to save `585 LUTs`, `755 FFs`, and `9 DSP48` blocks).
+
+
+
+----
+
+
+Analyzed fp64_mmio_accel.v:L90-169
+Analyzed double_multiplier.v:L1-65
+Analyzed impl_power.rpt:L76-159
+
+Here is the direct comparison between the **IEEE-754 FP64 FPU (`u_fp64_accel`)** and the **Posit(32,2) PAU / `P-CMAC` (`u_pcmac`)** measured from your routed implementation on the **Boolean Board (`xc7s50csga324-1` @ 25 MHz)** ([impl_utilization_hier.rpt](file:///C:/Users/santh/OneDrive/Dokumen/EDUCATION%20IN%20ECE/VLSI/Projects/CubeSat/phase2_test/reports/impl_utilization_hier.rpt#L27-L38), [impl_power.rpt](file:///C:/Users/santh/OneDrive/Dokumen/EDUCATION%20IN%20ECE/VLSI/Projects/CubeSat/phase2_test/reports/impl_power.rpt#L143-L157)):
+
+---
+
+### 1. Side-by-Side Hardware & Capability Comparison
+
+| Metric | **FPU** (`u_fp64_accel`: `fp64_mmio_accel` + `double_multiplier`) | **Single Posit FMA Lane** (`u_fma_lane1`: `posar_fma_pipe`) | **Full `P-CMAC` Coprocessor** (`u_pcmac`: 2× FMA + Adder + 512b Quire + CORDIC) |
+|---|---:|---:|---:|
+| **Number Format** | IEEE-754 FP64 (64-bit) | Posit(32,2) (32-bit) | Posit(32,2) (32-bit) + 512-bit Quire |
+| **Supported Operations** | **Multiply only** ($a \times b$) | **FMA, ADD, SUB, MUL** | **FMA, ADD, SUB, MUL, 512b Quire MAC, CORDIC Rot & Vec** |
+| **Rounding / Accuracy** | 53-bit mantissa; intermediate rounding in chains | Exact 72-bit product before single RNE rounding | Exact **512-bit Quire** accumulation (zero intermediate rounding) + 24-iter CORDIC ($\le 9.69\times 10^{-7}$) |
+| **Slice LUTs** | **585** (`1.79%`) | **2,543** (`7.80%`) | **15,163** (`46.51%`) *(8,061 in 512b Quire)* |
+| **Slice Registers (FFs)** | **755** (`1.16%`) | **396** (`0.61%`) | **3,262** (`5.00%`) |
+| **DSP48 Blocks** | **9** (`7.50%`) | **4** (`3.33%`) | **12** (`10.00%`) |
+| **Est. Dynamic Power** *(vectorless)* | **0.002 W** (`2 mW`) | **0.010 W** (`10 mW`) | **0.031 W** (`31 mW`) |
+| **MMIO Word Width** | 64-bit split (4 writes + 2 reads/op) | — | 32-bit native (single write/read per operand) |
+| **Hardware Fault / IRQ** | IEEE Inf/NaN only (no IRQ) | `zero`, `nar` flags | `err_illegal`, `err_nar`, `err_timeout`, `irq` |
+| **Core Compute Latency** | 13 FSM states (`double_multiplier`) + MMIO handshake | 3 pipeline stages (5 cycles via MMIO) | FMA/Arith: **5 cyc** · Quire: **7 cyc** · CORDIC(24): **~103 cyc** |
+
+---
+
+### 2. Key Engineering Takeaways
+1. **DSP Efficiency**: A **32-bit Posit FMA** lane uses **4 DSP48 blocks** (less than half of the **9 DSP48s** required just to multiply two IEEE-754 64-bit floats), while supporting addition, subtraction, multiplication, and fused multiply-add in one datapath.
+2. **Where LUT Area Goes in `P-CMAC`**: Posit decoding/encoding uses variable-length regime barrel shifters instead of fixed-field IEEE exponents, and the **512-bit Quire (`u_quire`) accounts for `8,061` of the `15,163` LUTs** (~53% of `P-CMAC`) in exchange for exact dot-product accumulation with zero cancellation error.
+3. **Functional Completeness for CubeSat Navigation**: The FP64 FPU here is only a 64-bit multiplier—it **cannot** perform additions, FMA, vector dot products, or CORDIC heading/rotation (`atan2`, `sin/cos`) on its own, whereas **`P-CMAC` handles the entire GNSS + IMU + Magnetometer + Sun-sensor math pipeline** inside `0.031 W` dynamic power (`0.114 W` total chip power).
+

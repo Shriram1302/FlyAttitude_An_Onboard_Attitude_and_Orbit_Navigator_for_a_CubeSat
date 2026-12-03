@@ -1,0 +1,49 @@
+#-----------------------------------------------------------
+# xsim v2018.3 (64-bit)
+# SW Build 2405991 on Thu Dec  6 23:38:27 MST 2018
+# IP Build 2404404 on Fri Dec  7 01:43:56 MST 2018
+# Start of session at: Mon Nov 30 18:03:21 2026
+# Process ID: 27584
+# Current directory: C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase1_test/sim_work
+# Command line: xsim.exe -mode tcl -source {xsim.dir/sim_verif/xsim_script.tcl}
+# Log file: C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase1_test/sim_work/xsim.log
+# Journal file: C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase1_test/sim_work\xsim.jou
+#-----------------------------------------------------------
+source xsim.dir/sim_verif/xsim_script.tcl
+# xsim {sim_verif} -autoloadwcfg -runall
+Vivado Simulator 2018.3
+Time resolution is 1 ps
+run -all
+============================================================================
+ FLYATTITUDE VERILOG-2001 VERIFICATION SUITE (337 AUTOMATED TEST CASES)
+============================================================================
+
+[SUITE 1] Posit(16,1) Combinational PAU (70 cases)...
+[SUITE 2] Posit(16,1) Pipelined posar_pau_top (70 + 1 reset cases)...
+[SUITE 3] Posit(32,2) Combinational PAU (60 cases)...
+[SUITE 4] Posit(8,0) Quire8 / FMA (40 cases)...
+[SUITE 5] Posit MAC MMIO Accelerator (30 cases)...
+[SUITE 6] CORDIC Vectoring Core (60 cases)...
+[SUITE 7] CubeSat Navigation HIL & Fault-Gating Checks (6 cases)...
+
+============================================================================
+ FLYATTITUDE VERILOG-2001 RTL VERIFICATION SUMMARY (DPR TABLE III MATRIX)
+----------------------------------------------------------------------------
+  Configuration / Module      | Total | Pass | Fail | Status
+ -----------------------------+-------+------+------+---------
+  P(16,1) posar_pau           |   70  |  70  |   0  | PASS
+  P(16,1) posar_pau_top (Pipe)|   71  |  71  |   0  | PASS
+  P(32,2) posar_pau           |   60  |  60  |   0  | PASS
+  P(8,0)  posar_quire (FMA)   |   40  |  40  |   0  | PASS
+  P(32,2) posit_mac_mmio      |   30  |  30  |   0  | PASS
+  CORDIC  Vectoring (16-bit)  |   60  |  60  |   0  | PASS
+  CubeSat Navigation HIL      |    6  |   6  |   0  | PASS
+ -----------------------------+-------+------+------+---------
+  TOTAL                       |  337  | 337  |   0  |
+  Assert Errors : 0 | Max CORDIC Err: ang=0.0096 deg, mag=132.0
+  Failure Breakdown: Arith=0 | CORDIC=0 | Proto=0 | NavHIL=0
+  Results CSV      : rtl_test_results.csv
+============================================================================
+$finish called at time : 40136 ns : File "C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase1_test/tb/tb_flyattitude_verif.v" Line 702
+exit
+INFO: [Common 17-206] Exiting xsim at Mon Nov 30 18:03:23 2026...

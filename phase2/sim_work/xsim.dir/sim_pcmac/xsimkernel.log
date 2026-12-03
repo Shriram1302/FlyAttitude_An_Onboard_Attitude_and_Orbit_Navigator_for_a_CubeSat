@@ -1,0 +1,7 @@
+Running: xsim.dir/sim_pcmac/xsimk.exe -runall -simmode gui -wdb sim_pcmac.wdb -simrunnum 0 -socket 51850
+Design successfully loaded
+Design Loading Memory Usage: 8516 KB (Peak: 8516 KB)
+Design Loading CPU Usage: 30 ms
+Simulation completed
+Simulation Memory Usage: 9672 KB (Peak: 9672 KB)
+Simulation CPU Usage: 437 ms

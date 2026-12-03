@@ -1,0 +1,1 @@
+-debug "typical" "tb_soc_smoke" -s "sim_soc" 

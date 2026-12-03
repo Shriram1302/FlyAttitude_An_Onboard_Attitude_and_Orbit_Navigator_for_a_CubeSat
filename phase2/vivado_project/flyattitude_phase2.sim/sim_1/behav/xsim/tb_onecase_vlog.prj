@@ -1,0 +1,16 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  -i "../../../../../rtl/posar" --include "../../../../../rtl/posar" \
+"../../../../../rtl/posar/posar_add_pipe.v" \
+"../../../../../rtl/posar/posar_decoder.v" \
+"../../../../../rtl/posar/posar_encoder.v" \
+"../../../../../rtl/posar/posar_fma_pipe.v" \
+"../../../../../rtl/posar/posar_lzc.v" \
+"../../../../../rtl/posar/posar_quire_param.v" \
+"../../../../../rtl/pcmac/posit_cordic_pcmac.v" \
+"../../../../../tb/tb_onecase.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

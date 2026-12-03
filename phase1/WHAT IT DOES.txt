@@ -1,0 +1,21 @@
+What the Project Currently Does (Implemented & Verified)
+
+Posit Arithmetic Cores (rtl/posar/)
+
+Computes parameterized Posit ADD, SUB, MUL, and DIV in both combinational (posar_pau.v) and 5-stage pipelined (posar_pau_top.v, with sequential divider for N > 8) configurations for P(16,1) and P(32,2).
+Performs exact dot-product / FMA accumulation in P(8,0) (posar_quire.v, 32-bit exact Quire).
+Verified 100% bit-exact against an independent rational (fractions.Fraction) reference.
+
+RISC-V SoC & MMIO Accelerators (rtl/soc/)
+
+Runs a PicoRV32 (RV32IM) CPU with 16 KB SRAM, MMIO crossbar, UART, 64-bit mission timer, GPIO, I²C master, an IEEE-754 FP64 multiplier (fp64_mmio_accel.v), and a P(32,2) Posit MAC accelerator (posit_mac_mmio_accel.v, now backed by posar_pau).
+Boots firmware.hex in Vivado xsim (tb_soc_smoke.v) and transmits UART telemetry with no CPU traps. (Its preloaded firmware is still the earlier ADXL345/BMP180/LCD sensor demo.)
+
+Fixed-Point Vectoring CORDIC (CORDIC.v)
+
+Computes atan2(y, x) (32-bit BAM theta) and vector magnitude from 16-bit signed (x_in, y_in) inputs across all 4 quadrants (verified 61 / 61 PASS).
+
+Automated Vivado Testbench & CubeSat Simulation Suite
+
+Vivado Verilog-2001 Testbench (tb_flyattitude_verif.v): Runs 337 automated test cases (337 / 337 PASS), logs rtl_test_results.csv, and checks reset/handshake assertions.
+Python Navigation & Fault Simulator (nav_sim.py): Simulates LEO CubeSat orbit + quaternion attitude propagation and state correction across Scenarios A–H (nominal, initial errors, noise sweeps, GNSS outage, sensor faults, coprocessor fault fallback — 10 / 10 PASS) with convergence/error plots in plots/.

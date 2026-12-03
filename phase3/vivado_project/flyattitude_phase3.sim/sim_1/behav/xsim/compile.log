@@ -1,0 +1,22 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase3/rtl/posar/posar_add_pipe.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module posar_add_pipe
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase3/rtl/posar/posar_decoder.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module posar_decoder
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase3/rtl/posar/posar_encoder.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module posar_encoder
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase3/rtl/posar/posar_encoder_pipe.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module posar_encoder_pipe
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase3/rtl/posar/posar_fma.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module posar_fma
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase3/rtl/posar/posar_fma_pipe.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module posar_fma_pipe
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase3/rtl/posar/posar_lzc.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module posar_lzc
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase3/rtl/posar/posar_quire_param.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module posar_quire_param
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase3/rtl/pcmac/posit_cordic_pcmac.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module posit_cordic_pcmac
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase3/tb/tb_pcmac_verif.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module tb_pcmac_verif
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase3/vivado_project/flyattitude_phase3.sim/sim_1/behav/xsim/glbl.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module glbl

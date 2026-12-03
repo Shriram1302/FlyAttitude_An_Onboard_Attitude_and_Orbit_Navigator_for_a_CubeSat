@@ -1,0 +1,14 @@
+#-----------------------------------------------------------
+# Webtalk v2018.3 (64-bit)
+# SW Build 2405991 on Thu Dec  6 23:38:27 MST 2018
+# IP Build 2404404 on Fri Dec  7 01:43:56 MST 2018
+# Start of session at: Tue Dec  1 00:17:41 2026
+# Process ID: 41656
+# Current directory: C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase3/sim_work
+# Command line: wbtcv.exe -mode batch -source C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase3/sim_work/xsim.dir/sim_p3_pcmac/webtalk/xsim_webtalk.tcl -notrace
+# Log file: C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase3/sim_work/webtalk.log
+# Journal file: C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase3/sim_work\webtalk.jou
+#-----------------------------------------------------------
+source C:/Users/santh/OneDrive/Dokumen/EDUCATION -notrace
+couldn't read file "C:/Users/santh/OneDrive/Dokumen/EDUCATION": permission denied
+INFO: [Common 17-206] Exiting Webtalk at Tue Dec  1 00:17:41 2026...

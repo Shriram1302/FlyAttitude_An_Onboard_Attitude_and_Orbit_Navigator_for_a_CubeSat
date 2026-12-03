@@ -1,0 +1,1 @@
+-debug "typical" "tb_pcmac_verif" -s "sim_p3_pcmac" 

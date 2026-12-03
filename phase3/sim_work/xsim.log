@@ -1,0 +1,35 @@
+#-----------------------------------------------------------
+# xsim v2018.3 (64-bit)
+# SW Build 2405991 on Thu Dec  6 23:38:27 MST 2018
+# IP Build 2404404 on Fri Dec  7 01:43:56 MST 2018
+# Start of session at: Tue Dec  1 21:41:48 2026
+# Process ID: 23216
+# Current directory: C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase3/sim_work
+# Command line: xsim.exe -mode tcl -source {xsim.dir/sim_p3_onecase/xsim_script.tcl}
+# Log file: C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase3/sim_work/xsim.log
+# Journal file: C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase3/sim_work\xsim.jou
+#-----------------------------------------------------------
+source xsim.dir/sim_p3_onecase/xsim_script.tcl
+# xsim {sim_p3_onecase} -autoloadwcfg -tclbatch {run_one.tcl}
+Vivado Simulator 2018.3
+Time resolution is 1 ps
+source run_one.tcl
+## run all
+============================================================================
+ TB_ONECASE P(16,1) NO-FPU : CUBESAT TIMING & CYCLE REPORT (100.0 MHz / 10 ns)
+----------------------------------------------------------------------------
+  Stage                                   | Cycles |  Time (ns)  | Output
+ -----------------------------------------+--------+-------------+--------------
+  1. Boot + Mailbox Init & Poll           |   207  |     2070 ns | nav_loop ready
+  2. GNSS Orbit X Update   (P-CMAC FMA)   |   147  |     1470 ns | EST_RX  =0x5000
+  3. IMU Gyro + Pitch Blend (P-CMAC FMA)  |   240  |     2400 ns | PITCH_QY=0x2000
+  4. Mag Norm^2 Check      (256b Quire)   |   145  |     1450 ns | MAG_NORM=0x4000
+  5. Mag Heading Yaw       (CORDIC VEC)   |    72  |      720 ns | YAW_RAD =0x4922
+  6. Sun Vec Rotation      (CORDIC ROT)   |   277  |     2770 ns | SUN_ROT_Y=0x4000
+ -----------------------------------------+--------+-------------+--------------
+  TOTAL END-TO-END (Reset Release -> Lock)|  1166  |    11660 ns | 11.66 us @ 100.0MHz
+  P-CMAC MMIO Bus Transfers               : 50 handshakes | trap=0 | Verdict=PASS
+============================================================================
+[INFO] Paused at 11745.0 ns. Type `run 100ns` in Tcl Console to advance 100ns.
+## quit
+INFO: [Common 17-206] Exiting xsim at Tue Dec  1 21:41:51 2026...

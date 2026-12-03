@@ -1,0 +1,3680 @@
+{
+  "summary": {
+    "p16_1_count": 70,
+    "p32_2_count": 60,
+    "quire8_count": 40,
+    "mac_mmio_count": 30,
+    "cordic_count": 60,
+    "total_rtl_test_cases": 260
+  },
+  "p16_1": [
+    {
+      "test_id": "P16_001_zero_plus_zero",
+      "a": 0,
+      "b": 0,
+      "op": 0,
+      "op_name": "add",
+      "expected": 0,
+      "exp_zero": 1,
+      "exp_nar": 0,
+      "seed": null
+    },
+    {
+      "test_id": "P16_002_zero_plus_one",
+      "a": 0,
+      "b": 16384,
+      "op": 0,
+      "op_name": "add",
+      "expected": 16384,
+      "exp_zero": 0,
+      "exp_nar": 0,
+      "seed": null
+    },
+    {
+      "test_id": "P16_003_one_minus_zero",
+      "a": 16384,
+      "b": 0,
+      "op": 1,
+      "op_name": "sub",
+      "expected": 16384,
+      "exp_zero": 0,
+      "exp_nar": 0,
+      "seed": null
+    },
+    {
+      "test_id": "P16_004_zero_minus_one",
+      "a": 0,
+      "b": 16384,
+      "op": 1,
+      "op_name": "sub",
+      "expected": 49152,
+      "exp_zero": 0,
+      "exp_nar": 0,
+      "seed": null
+    },
+    {
+      "test_id": "P16_005_exact_cancel",
+      "a": 16384,
+      "b": 16384,
+      "op": 1,
+      "op_name": "sub",
+      "expected": 0,
+      "exp_zero": 1,
+      "exp_nar": 0,
+      "seed": null
+    },
+    {
+      "test_id": "P16_006_neg1_plus_1_cancel",
+      "a": 49152,
+      "b": 16384,
+      "op": 0,
+      "op_name": "add",
+      "expected": 0,
+      "exp_zero": 1,
+      "exp_nar": 0,
+      "seed": null
+    },
+    {
+      "test_id": "P16_007_1_plus_1",
+      "a": 16384,
+      "b": 16384,
+      "op": 0,
+      "op_name": "add",
+      "expected": 20480,
+      "exp_zero": 0,
+      "exp_nar": 0,
+      "seed": null
+    },
+    {
+      "test_id": "P16_008_2_plus_1",
+      "a": 20480,
+      "b": 16384,
+      "op": 0,
+      "op_name": "add",
+      "expected": 22528,
+      "exp_zero": 0,
+      "exp_nar": 0,
+      "seed": null
+    },
+    {
+      "test_id": "P16_009_3_minus_1",
+      "a": 22528,
+      "b": 16384,
+      "op": 1,
+      "op_name": "sub",
+      "expected": 20480,
+      "exp_zero": 0,
+      "exp_nar": 0,
+      "seed": null
+    },
+    {
+      "test_id": "P16_010_2_mul_2",
+      "a": 20480,
+      "b": 20480,
+      "op": 2,
+      "op_name": "mul",
+      "expected": 24576,
+      "exp_zero": 0,
+      "exp_nar": 0,
+      "seed": null
+    },
+    {
+      "test_id": "P16_011_4_div_2",
+      "a": 24576,
+      "b": 20480,
+      "op": 3,
+      "op_name": "div",
+      "expected": 20480,
+      "exp_zero": 0,
+      "exp_nar": 0,
+      "seed": null
+    },
+    {
+      "test_id": "P16_012_1_div_2",
+      "a": 16384,
+      "b": 20480,
+      "op": 3,
+      "op_name": "div",
+      "expected": 12288,
+      "exp_zero": 0,
+      "exp_nar": 0,
+      "seed": null
+    },
+    {
+      "test_id": "P16_013_neg1_mul_neg1",
+      "a": 49152,
+      "b": 49152,
+      "op": 2,
+      "op_name": "mul",
+      "expected": 16384,
+      "exp_zero": 0,
+      "exp_nar": 0,
+      "seed": null
+    },
+    {
+      "test_id": "P16_014_minpos_plus_minpos",
+      "a": 1,
+      "b": 1,
+      "op": 0,
+      "op_name": "add",
+      "expected": 2,
+      "exp_zero": 0,
+      "exp_nar": 0,
+      "seed": null
+    },
+    {
+      "test_id": "P16_015_minpos_underflow_sat",
+      "a": 1,
+      "b": 12288,
+      "op": 2,
+      "op_name": "mul",
+      "expected": 1,
+      "exp_zero": 0,
+      "exp_nar": 0,
+      "seed": null
+    },
+    {
+      "test_id": "P16_016_maxpos_overflow_sat",
+      "a": 32767,
+      "b": 20480,
+      "op": 2,
+      "op_name": "mul",
+      "expected": 32767,
+      "exp_zero": 0,
+      "exp_nar": 0,
+      "seed": null
+    },
+    {
+      "test_id": "P16_017_negmaxpos_overflow_sat",
+      "a": 32769,
+      "b": 20480,
+      "op": 2,
+      "op_name": "mul",
+      "expected": 32769,
+      "exp_zero": 0,
+      "exp_nar": 0,
+      "seed": null
+    },
+    {
+      "test_id": "P16_018_nar_prop_add",
+      "a": 32768,
+      "b": 16384,
+      "op": 0,
+      "op_name": "add",
+      "expected": 32768,
+      "exp_zero": 0,
+      "exp_nar": 1,
+      "seed": null
+    },
+    {
+      "test_id": "P16_019_div_by_zero_nar",
+      "a": 16384,
+      "b": 0,
+      "op": 3,
+      "op_name": "div",
+      "expected": 32768,
+      "exp_zero": 0,
+      "exp_nar": 1,
+      "seed": null
+    },
+    {
+      "test_id": "P16_020_zero_div_one",
+      "a": 0,
+      "b": 16384,
+      "op": 3,
+      "op_name": "div",
+      "expected": 0,
+      "exp_zero": 1,
+      "exp_nar": 0,
+      "seed": null
+    },
+    {
+      "test_id": "P16_RND_001",
+      "a": 9746,
+      "b": 6001,
+      "op": 0,
+      "op_name": "add",
+      "expected": 11722,
+      "exp_zero": 0,
+      "exp_nar": 0,
+      "seed": 202616
+    },
+    {
+      "test_id": "P16_RND_002",
+      "a": 47423,
+      "b": 29265,
+      "op": 1,
+      "op_name": "sub",
+      "expected": 36180,
+      "exp_zero": 0,
+      "exp_nar": 0,
+      "seed": 202616
+    },
+    {
+      "test_id": "P16_RND_003",
+      "a": 35499,
+      "b": 39757,
+      "op": 2,
+      "op_name": "mul",
+      "expected": 31759,
+      "exp_zero": 0,
+      "exp_nar": 0,
+      "seed": 202616
+    },
+    {
+      "test_id": "P16_RND_004",
+      "a": 42100,
+      "b": 38736,
+      "op": 3,
+      "op_name": "div",
+      "expected": 10590,
+      "exp_zero": 0,
+      "exp_nar": 0,
+      "seed": 202616
+    },
+    {
+      "test_id": "P16_RND_005",
+      "a": 11175,
+      "b": 6981,
+      "op": 0,
+      "op_name": "add",
+      "expected": 13174,
+      "exp_zero": 0,
+      "exp_nar": 0,
+      "seed": 202616
+    },
+    {
+      "test_id": "P16_RND_006",
+      "a": 10414,
+      "b": 15288,
+      "op": 1,
+      "op_name": "sub",
+      "expected": 53566,
+      "exp_zero": 0,
+      "exp_nar": 0,
+      "seed": 202616
+    },
+    {
+      "test_id": "P16_RND_007",
+      "a": 16729,
+      "b": 35000,
+      "op": 2,
+      "op_name": "mul",
+      "expected": 34843,
+      "exp_zero": 0,
+      "exp_nar": 0,
+      "seed": 202616
+    },
+    {
+      "test_id": "P16_RND_008",
+      "a": 65297,
+      "b": 1189,
+      "op": 3,
+      "op_name": "div",
+      "expected": 62145,
+      "exp_zero": 0,
+      "exp_nar": 0,
+      "seed": 202616
+    },
+    {
+      "test_id": "P16_RND_009",
+      "a": 49382,
+      "b": 10113,
+      "op": 0,
+      "op_name": "add",
+      "expected": 52390,
+      "exp_zero": 0,
+      "exp_nar": 0,
+      "seed": 202616
+    },
+    {
+      "test_id": "P16_RND_010",
+      "a": 21686,
+      "b": 47659,
+      "op": 1,
+      "op_name": "sub",
+      "expected": 24480,
+      "exp_zero": 0,
+      "exp_nar": 0,
+      "seed": 202616
+    },
+    {
+      "test_id": "P16_RND_011",
+      "a": 36659,
+      "b": 45969,
+      "op": 2,
+      "op_name": "mul",
+      "expected": 29764,
+      "exp_zero": 0,
+      "exp_nar": 0,
+      "seed": 202616
+    },
+    {
+      "test_id": "P16_RND_012",
+      "a": 21315,
+      "b": 20509,
+      "op": 3,
+      "op_name": "div",
+      "expected": 17184,
+      "exp_zero": 0,
+      "exp_nar": 0,
+      "seed": 202616
+    },
+    {
+      "test_id": "P16_RND_013",
+      "a": 16609,
+      "b": 56280,
+      "op": 0,
+      "op_name": "add",
+      "expected": 14254,
+      "exp_zero": 0,
+      "exp_nar": 0,
+      "seed": 202616
+    },
+    {
+      "test_id": "P16_RND_014",
+      "a": 58266,
+      "b": 27326,
+      "op": 1,
+      "op_name": "sub",
+      "expected": 38160,
+      "exp_zero": 0,
+      "exp_nar": 0,
+      "seed": 202616
+    },
+    {
+      "test_id": "P16_RND_015",
+      "a": 53844,
+      "b": 3308,
+      "op": 2,
+      "op_name": "mul",
+      "expected": 63344,
+      "exp_zero": 0,
+      "exp_nar": 0,
+      "seed": 202616
+    },
+    {
+      "test_id": "P16_RND_016",
+      "a": 54415,
+      "b": 37168,
+      "op": 3,
+      "op_name": "div",
+      "expected": 2921,
+      "exp_zero": 0,
+      "exp_nar": 0,
+      "seed": 202616
+    },
+    {
+      "test_id": "P16_RND_017",
+      "a": 25833,
+      "b": 4549,
+      "op": 0,
+      "op_name": "add",
+      "expected": 25872,
+      "exp_zero": 0,
+      "exp_nar": 0,
+      "seed": 202616
+    },
+    {
+      "test_id": "P16_RND_018",
+      "a": 7535,
+      "b": 61826,
+      "op": 1,
+      "op_name": "sub",
+      "expected": 8366,
+      "exp_zero": 0,
+      "exp_nar": 0,
+      "seed": 202616
+    },
+    {
+      "test_id": "P16_RND_019",
+      "a": 31989,
+      "b": 46871,
+      "op": 2,
+      "op_name": "mul",
+      "expected": 33402,
+      "exp_zero": 0,
+      "exp_nar": 0,
+      "seed": 202616
+    },
+    {
+      "test_id": "P16_RND_020",
+      "a": 41504,
+      "b": 1679,
+      "op": 3,
+      "op_name": "div",
+      "expected": 33674,
+      "exp_zero": 0,
+      "exp_nar": 0,
+      "seed": 202616
+    },
+    {
+      "test_id": "P16_RND_021",
+      "a": 43637,
+      "b": 19463,
+      "op": 0,
+      "op_name": "add",
+      "expected": 49634,
+      "exp_zero": 0,
+      "exp_nar": 0,
+      "seed": 202616
+    },
+    {
+      "test_id": "P16_RND_022",
+      "a": 4584,
+      "b": 7240,
+      "op": 1,
+      "op_name": "sub",
+      "expected": 59736,
+      "exp_zero": 0,
+      "exp_nar": 0,
+      "seed": 202616
+    },
+    {
+      "test_id": "P16_RND_023",
+      "a": 59144,
+      "b": 63873,
+      "op": 2,
+      "op_name": "mul",
+      "expected": 614,
+      "exp_zero": 0,
+      "exp_nar": 0,
+      "seed": 202616
+    },
+    {
+      "test_id": "P16_RND_024",
+      "a": 9523,
+      "b": 8875,
+      "op": 3,
+      "op_name": "div",
+      "expected": 16939,
+      "exp_zero": 0,
+      "exp_nar": 0,
+      "seed": 202616
+    },
+    {
+      "test_id": "P16_RND_025",
+      "a": 23114,
+      "b": 5851,
+      "op": 0,
+      "op_name": "add",
+      "expected": 23352,
+      "exp_zero": 0,
+      "exp_nar": 0,
+      "seed": 202616
+    },
+    {
+      "test_id": "P16_RND_026",
+      "a": 8782,
+      "b": 5649,
+      "op": 1,
+      "op_name": "sub",
+      "expected": 6982,
+      "exp_zero": 0,
+      "exp_nar": 0,
+      "seed": 202616
+    },
+    {
+      "test_id": "P16_RND_027",
+      "a": 34134,
+      "b": 48814,
+      "op": 2,
+      "op_name": "mul",
+      "expected": 31458,
+      "exp_zero": 0,
+      "exp_nar": 0,
+      "seed": 202616
+    },
+    {
+      "test_id": "P16_RND_028",
+      "a": 49534,
+      "b": 31410,
+      "op": 3,
+      "op_name": "div",
+      "expected": 64300,
+      "exp_zero": 0,
+      "exp_nar": 0,
+      "seed": 202616
+    },
+    {
+      "test_id": "P16_RND_029",
+      "a": 19060,
+      "b": 36947,
+      "op": 0,
+      "op_name": "add",
+      "expected": 37370,
+      "exp_zero": 0,
+      "exp_nar": 0,
+      "seed": 202616
+    },
+    {
+      "test_id": "P16_RND_030",
+      "a": 28677,
+      "b": 47079,
+      "op": 1,
+      "op_name": "sub",
+      "expected": 28773,
+      "exp_zero": 0,
+      "exp_nar": 0,
+      "seed": 202616
+    },
+    {
+      "test_id": "P16_RND_031",
+      "a": 11551,
+      "b": 41029,
+      "op": 2,
+      "op_name": "mul",
+      "expected": 45856,
+      "exp_zero": 0,
+      "exp_nar": 0,
+      "seed": 202616
+    },
+    {
+      "test_id": "P16_RND_032",
+      "a": 48331,
+      "b": 23674,
+      "op": 3,
+      "op_name": "div",
+      "expected": 55915,
+      "exp_zero": 0,
+      "exp_nar": 0,
+      "seed": 202616
+    },
+    {
+      "test_id": "P16_RND_033",
+      "a": 4424,
+      "b": 42826,
+      "op": 0,
+      "op_name": "add",
+      "expected": 42974,
+      "exp_zero": 0,
+      "exp_nar": 0,
+      "seed": 202616
+    },
+    {
+      "test_id": "P16_RND_034",
+      "a": 53047,
+      "b": 2339,
+      "op": 1,
+      "op_name": "sub",
+      "expected": 52883,
+      "exp_zero": 0,
+      "exp_nar": 0,
+      "seed": 202616
+    },
+    {
+      "test_id": "P16_RND_035",
+      "a": 17157,
+      "b": 2080,
+      "op": 2,
+      "op_name": "mul",
+      "expected": 2279,
+      "exp_zero": 0,
+      "exp_nar": 0,
+      "seed": 202616
+    },
+    {
+      "test_id": "P16_RND_036",
+      "a": 12915,
+      "b": 50243,
+      "op": 3,
+      "op_name": "div",
+      "expected": 51895,
+      "exp_zero": 0,
+      "exp_nar": 0,
+      "seed": 202616
+    },
+    {
+      "test_id": "P16_RND_037",
+      "a": 26493,
+      "b": 31439,
+      "op": 0,
+      "op_name": "add",
+      "expected": 31470,
+      "exp_zero": 0,
+      "exp_nar": 0,
+      "seed": 202616
+    },
+    {
+      "test_id": "P16_RND_038",
+      "a": 59426,
+      "b": 26573,
+      "op": 1,
+      "op_name": "sub",
+      "expected": 38906,
+      "exp_zero": 0,
+      "exp_nar": 0,
+      "seed": 202616
+    },
+    {
+      "test_id": "P16_RND_039",
+      "a": 14807,
+      "b": 2581,
+      "op": 2,
+      "op_name": "mul",
+      "expected": 2281,
+      "exp_zero": 0,
+      "exp_nar": 0,
+      "seed": 202616
+    },
+    {
+      "test_id": "P16_RND_040",
+      "a": 19862,
+      "b": 50648,
+      "op": 3,
+      "op_name": "div",
+      "expected": 44519,
+      "exp_zero": 0,
+      "exp_nar": 0,
+      "seed": 202616
+    },
+    {
+      "test_id": "P16_RND_041",
+      "a": 36602,
+      "b": 34432,
+      "op": 0,
+      "op_name": "add",
+      "expected": 34288,
+      "exp_zero": 0,
+      "exp_nar": 0,
+      "seed": 202616
+    },
+    {
+      "test_id": "P16_RND_042",
+      "a": 51270,
+      "b": 30947,
+      "op": 1,
+      "op_name": "sub",
+      "expected": 34583,
+      "exp_zero": 0,
+      "exp_nar": 0,
+      "seed": 202616
+    },
+    {
+      "test_id": "P16_RND_043",
+      "a": 30771,
+      "b": 5038,
+      "op": 2,
+      "op_name": "mul",
+      "expected": 25816,
+      "exp_zero": 0,
+      "exp_nar": 0,
+      "seed": 202616
+    },
+    {
+      "test_id": "P16_RND_044",
+      "a": 38580,
+      "b": 11716,
+      "op": 3,
+      "op_name": "div",
+      "expected": 36609,
+      "exp_zero": 0,
+      "exp_nar": 0,
+      "seed": 202616
+    },
+    {
+      "test_id": "P16_RND_045",
+      "a": 49719,
+      "b": 56415,
+      "op": 0,
+      "op_name": "add",
+      "expected": 48179,
+      "exp_zero": 0,
+      "exp_nar": 0,
+      "seed": 202616
+    },
+    {
+      "test_id": "P16_RND_046",
+      "a": 5114,
+      "b": 44911,
+      "op": 1,
+      "op_name": "sub",
+      "expected": 20817,
+      "exp_zero": 0,
+      "exp_nar": 0,
+      "seed": 202616
+    },
+    {
+      "test_id": "P16_RND_047",
+      "a": 40757,
+      "b": 61935,
+      "op": 2,
+      "op_name": "mul",
+      "expected": 7510,
+      "exp_zero": 0,
+      "exp_nar": 0,
+      "seed": 202616
+    },
+    {
+      "test_id": "P16_RND_048",
+      "a": 39108,
+      "b": 50564,
+      "op": 3,
+      "op_name": "div",
+      "expected": 26932,
+      "exp_zero": 0,
+      "exp_nar": 0,
+      "seed": 202616
+    },
+    {
+      "test_id": "P16_RND_049",
+      "a": 16189,
+      "b": 31651,
+      "op": 0,
+      "op_name": "add",
+      "expected": 31655,
+      "exp_zero": 0,
+      "exp_nar": 0,
+      "seed": 202616
+    },
+    {
+      "test_id": "P16_RND_050",
+      "a": 53033,
+      "b": 16069,
+      "op": 1,
+      "op_name": "sub",
+      "expected": 47154,
+      "exp_zero": 0,
+      "exp_nar": 0,
+      "seed": 202616
+    }
+  ],
+  "p32_2": [
+    {
+      "test_id": "P32_001_zero_plus_zero",
+      "a": 0,
+      "b": 0,
+      "op": 0,
+      "op_name": "add",
+      "expected": 0,
+      "exp_zero": 1,
+      "exp_nar": 0,
+      "seed": null
+    },
+    {
+      "test_id": "P32_002_1_plus_1",
+      "a": 1073741824,
+      "b": 1073741824,
+      "op": 0,
+      "op_name": "add",
+      "expected": 1207959552,
+      "exp_zero": 0,
+      "exp_nar": 0,
+      "seed": null
+    },
+    {
+      "test_id": "P32_003_2_mul_2",
+      "a": 1207959552,
+      "b": 1207959552,
+      "op": 2,
+      "op_name": "mul",
+      "expected": 1342177280,
+      "exp_zero": 0,
+      "exp_nar": 0,
+      "seed": null
+    },
+    {
+      "test_id": "P32_004_4_mul_4",
+      "a": 1342177280,
+      "b": 1342177280,
+      "op": 2,
+      "op_name": "mul",
+      "expected": 1610612736,
+      "exp_zero": 0,
+      "exp_nar": 0,
+      "seed": null
+    },
+    {
+      "test_id": "P32_005_16_div_4",
+      "a": 1610612736,
+      "b": 1342177280,
+      "op": 3,
+      "op_name": "div",
+      "expected": 1342177280,
+      "exp_zero": 0,
+      "exp_nar": 0,
+      "seed": null
+    },
+    {
+      "test_id": "P32_006_4_minus_4_cancel",
+      "a": 1342177280,
+      "b": 1342177280,
+      "op": 1,
+      "op_name": "sub",
+      "expected": 0,
+      "exp_zero": 1,
+      "exp_nar": 0,
+      "seed": null
+    },
+    {
+      "test_id": "P32_007_1_div_2",
+      "a": 1073741824,
+      "b": 1207959552,
+      "op": 3,
+      "op_name": "div",
+      "expected": 939524096,
+      "exp_zero": 0,
+      "exp_nar": 0,
+      "seed": null
+    },
+    {
+      "test_id": "P32_008_neg1_plus_1",
+      "a": 3221225472,
+      "b": 1073741824,
+      "op": 0,
+      "op_name": "add",
+      "expected": 0,
+      "exp_zero": 1,
+      "exp_nar": 0,
+      "seed": null
+    },
+    {
+      "test_id": "P32_009_neg1_mul_neg1",
+      "a": 3221225472,
+      "b": 3221225472,
+      "op": 2,
+      "op_name": "mul",
+      "expected": 1073741824,
+      "exp_zero": 0,
+      "exp_nar": 0,
+      "seed": null
+    },
+    {
+      "test_id": "P32_010_minpos_add",
+      "a": 1,
+      "b": 1,
+      "op": 0,
+      "op_name": "add",
+      "expected": 1,
+      "exp_zero": 0,
+      "exp_nar": 0,
+      "seed": null
+    },
+    {
+      "test_id": "P32_011_minpos_underflow_sat",
+      "a": 1,
+      "b": 939524096,
+      "op": 2,
+      "op_name": "mul",
+      "expected": 1,
+      "exp_zero": 0,
+      "exp_nar": 0,
+      "seed": null
+    },
+    {
+      "test_id": "P32_012_maxpos_overflow_sat",
+      "a": 2147483647,
+      "b": 1207959552,
+      "op": 2,
+      "op_name": "mul",
+      "expected": 2147483647,
+      "exp_zero": 0,
+      "exp_nar": 0,
+      "seed": null
+    },
+    {
+      "test_id": "P32_013_negmaxpos_overflow_sat",
+      "a": 2147483649,
+      "b": 1207959552,
+      "op": 2,
+      "op_name": "mul",
+      "expected": 2147483649,
+      "exp_zero": 0,
+      "exp_nar": 0,
+      "seed": null
+    },
+    {
+      "test_id": "P32_014_nar_prop",
+      "a": 2147483648,
+      "b": 1073741824,
+      "op": 0,
+      "op_name": "add",
+      "expected": 2147483648,
+      "exp_zero": 0,
+      "exp_nar": 1,
+      "seed": null
+    },
+    {
+      "test_id": "P32_015_div_by_zero",
+      "a": 1073741824,
+      "b": 0,
+      "op": 3,
+      "op_name": "div",
+      "expected": 2147483648,
+      "exp_zero": 0,
+      "exp_nar": 1,
+      "seed": null
+    },
+    {
+      "test_id": "P32_016_quat_norm_sq_term",
+      "a": 995118899,
+      "b": 995118899,
+      "op": 2,
+      "op_name": "mul",
+      "expected": 939524095,
+      "exp_zero": 0,
+      "exp_nar": 0,
+      "seed": null
+    },
+    {
+      "test_id": "P32_017_cos30_sq",
+      "a": 1037778292,
+      "b": 1037778292,
+      "op": 2,
+      "op_name": "mul",
+      "expected": 1006632960,
+      "exp_zero": 0,
+      "exp_nar": 0,
+      "seed": null
+    },
+    {
+      "test_id": "P32_018_sin30_sq",
+      "a": 939524096,
+      "b": 939524096,
+      "op": 2,
+      "op_name": "mul",
+      "expected": 805306368,
+      "exp_zero": 0,
+      "exp_nar": 0,
+      "seed": null
+    },
+    {
+      "test_id": "P32_019_orbit_r_mul_dt",
+      "a": 2124994520,
+      "b": 1073741824,
+      "op": 2,
+      "op_name": "mul",
+      "expected": 2124994520,
+      "exp_zero": 0,
+      "exp_nar": 0,
+      "seed": null
+    },
+    {
+      "test_id": "P32_020_orbit_v_mul_dt",
+      "a": 2027685888,
+      "b": 1073741824,
+      "op": 2,
+      "op_name": "mul",
+      "expected": 2027685888,
+      "exp_zero": 0,
+      "exp_nar": 0,
+      "seed": null
+    },
+    {
+      "test_id": "P32_RND_001",
+      "a": 2365344685,
+      "b": 2419469304,
+      "op": 0,
+      "op_name": "add",
+      "expected": 2349011244,
+      "exp_zero": 0,
+      "exp_nar": 0,
+      "seed": 202632
+    },
+    {
+      "test_id": "P32_RND_002",
+      "a": 2368643652,
+      "b": 1936180335,
+      "op": 1,
+      "op_name": "sub",
+      "expected": 2330160874,
+      "exp_zero": 0,
+      "exp_nar": 0,
+      "seed": 202632
+    },
+    {
+      "test_id": "P32_RND_003",
+      "a": 1918968653,
+      "b": 2376567848,
+      "op": 2,
+      "op_name": "mul",
+      "expected": 2194499636,
+      "exp_zero": 0,
+      "exp_nar": 0,
+      "seed": 202632
+    },
+    {
+      "test_id": "P32_RND_004",
+      "a": 2371029341,
+      "b": 1906980414,
+      "op": 3,
+      "op_name": "div",
+      "expected": 3159465647,
+      "exp_zero": 0,
+      "exp_nar": 0,
+      "seed": 202632
+    },
+    {
+      "test_id": "P32_RND_005",
+      "a": 1881424659,
+      "b": 1916533360,
+      "op": 0,
+      "op_name": "add",
+      "expected": 1934498810,
+      "exp_zero": 0,
+      "exp_nar": 0,
+      "seed": 202632
+    },
+    {
+      "test_id": "P32_RND_006",
+      "a": 2414127449,
+      "b": 2389962322,
+      "op": 1,
+      "op_name": "sub",
+      "expected": 1841490972,
+      "exp_zero": 0,
+      "exp_nar": 0,
+      "seed": 202632
+    },
+    {
+      "test_id": "P32_RND_007",
+      "a": 1806526288,
+      "b": 2359272022,
+      "op": 2,
+      "op_name": "mul",
+      "expected": 2209390498,
+      "exp_zero": 0,
+      "exp_nar": 0,
+      "seed": 202632
+    },
+    {
+      "test_id": "P32_RND_008",
+      "a": 1852531632,
+      "b": 1939432075,
+      "op": 3,
+      "op_name": "div",
+      "expected": 776262706,
+      "exp_zero": 0,
+      "exp_nar": 0,
+      "seed": 202632
+    },
+    {
+      "test_id": "P32_RND_009",
+      "a": 2414728600,
+      "b": 2411373185,
+      "op": 0,
+      "op_name": "add",
+      "expected": 2379496460,
+      "exp_zero": 0,
+      "exp_nar": 0,
+      "seed": 202632
+    },
+    {
+      "test_id": "P32_RND_010",
+      "a": 2443644372,
+      "b": 2956562311,
+      "op": 1,
+      "op_name": "sub",
+      "expected": 2445712053,
+      "exp_zero": 0,
+      "exp_nar": 0,
+      "seed": 202632
+    },
+    {
+      "test_id": "P32_RND_011",
+      "a": 2354800993,
+      "b": 1933712520,
+      "op": 2,
+      "op_name": "mul",
+      "expected": 2185369174,
+      "exp_zero": 0,
+      "exp_nar": 0,
+      "seed": 202632
+    },
+    {
+      "test_id": "P32_RND_012",
+      "a": 1939305914,
+      "b": 1908133110,
+      "op": 3,
+      "op_name": "div",
+      "expected": 1197753294,
+      "exp_zero": 0,
+      "exp_nar": 0,
+      "seed": 202632
+    },
+    {
+      "test_id": "P32_RND_013",
+      "a": 1892646612,
+      "b": 2608115043,
+      "op": 0,
+      "op_name": "add",
+      "expected": 1887881642,
+      "exp_zero": 0,
+      "exp_nar": 0,
+      "seed": 202632
+    },
+    {
+      "test_id": "P32_RND_014",
+      "a": 2412396669,
+      "b": 1917642115,
+      "op": 1,
+      "op_name": "sub",
+      "expected": 2358786748,
+      "exp_zero": 0,
+      "exp_nar": 0,
+      "seed": 202632
+    },
+    {
+      "test_id": "P32_RND_015",
+      "a": 2376647279,
+      "b": 2401747049,
+      "op": 2,
+      "op_name": "mul",
+      "expected": 2094339454,
+      "exp_zero": 0,
+      "exp_nar": 0,
+      "seed": 202632
+    },
+    {
+      "test_id": "P32_RND_016",
+      "a": 2387709017,
+      "b": 1935967017,
+      "op": 3,
+      "op_name": "div",
+      "expected": 3344016786,
+      "exp_zero": 0,
+      "exp_nar": 0,
+      "seed": 202632
+    },
+    {
+      "test_id": "P32_RND_017",
+      "a": 1944095316,
+      "b": 1922142770,
+      "op": 0,
+      "op_name": "add",
+      "expected": 1966673475,
+      "exp_zero": 0,
+      "exp_nar": 0,
+      "seed": 202632
+    },
+    {
+      "test_id": "P32_RND_018",
+      "a": 1919463110,
+      "b": 2422749521,
+      "op": 1,
+      "op_name": "sub",
+      "expected": 1935386524,
+      "exp_zero": 0,
+      "exp_nar": 0,
+      "seed": 202632
+    },
+    {
+      "test_id": "P32_RND_019",
+      "a": 1901996820,
+      "b": 1822616910,
+      "op": 2,
+      "op_name": "mul",
+      "expected": 2079566937,
+      "exp_zero": 0,
+      "exp_nar": 0,
+      "seed": 202632
+    },
+    {
+      "test_id": "P32_RND_020",
+      "a": 1938122185,
+      "b": 2352983154,
+      "op": 3,
+      "op_name": "div",
+      "expected": 3237697555,
+      "exp_zero": 0,
+      "exp_nar": 0,
+      "seed": 202632
+    },
+    {
+      "test_id": "P32_RND_021",
+      "a": 1568726344,
+      "b": 3043954179,
+      "op": 0,
+      "op_name": "add",
+      "expected": 1524408521,
+      "exp_zero": 0,
+      "exp_nar": 0,
+      "seed": 202632
+    },
+    {
+      "test_id": "P32_RND_022",
+      "a": 2430066480,
+      "b": 3217979969,
+      "op": 1,
+      "op_name": "sub",
+      "expected": 2430603446,
+      "exp_zero": 0,
+      "exp_nar": 0,
+      "seed": 202632
+    },
+    {
+      "test_id": "P32_RND_023",
+      "a": 1517667137,
+      "b": 1565049213,
+      "op": 2,
+      "op_name": "mul",
+      "expected": 1817681801,
+      "exp_zero": 0,
+      "exp_nar": 0,
+      "seed": 202632
+    },
+    {
+      "test_id": "P32_RND_024",
+      "a": 2376853755,
+      "b": 3661733399,
+      "op": 3,
+      "op_name": "div",
+      "expected": 2019228084,
+      "exp_zero": 0,
+      "exp_nar": 0,
+      "seed": 202632
+    },
+    {
+      "test_id": "P32_RND_025",
+      "a": 3131497837,
+      "b": 871923313,
+      "op": 0,
+      "op_name": "add",
+      "expected": 3181706505,
+      "exp_zero": 0,
+      "exp_nar": 0,
+      "seed": 202632
+    },
+    {
+      "test_id": "P32_RND_026",
+      "a": 4208099026,
+      "b": 251250105,
+      "op": 1,
+      "op_name": "sub",
+      "expected": 4043099710,
+      "exp_zero": 0,
+      "exp_nar": 0,
+      "seed": 202632
+    },
+    {
+      "test_id": "P32_RND_027",
+      "a": 756298300,
+      "b": 702330565,
+      "op": 2,
+      "op_name": "mul",
+      "expected": 470279086,
+      "exp_zero": 0,
+      "exp_nar": 0,
+      "seed": 202632
+    },
+    {
+      "test_id": "P32_RND_028",
+      "a": 1041828324,
+      "b": 1477514372,
+      "op": 3,
+      "op_name": "div",
+      "expected": 637218883,
+      "exp_zero": 0,
+      "exp_nar": 0,
+      "seed": 202632
+    },
+    {
+      "test_id": "P32_RND_029",
+      "a": 1670524603,
+      "b": 1226431390,
+      "op": 0,
+      "op_name": "add",
+      "expected": 1678894650,
+      "exp_zero": 0,
+      "exp_nar": 0,
+      "seed": 202632
+    },
+    {
+      "test_id": "P32_RND_030",
+      "a": 1946874406,
+      "b": 2834064707,
+      "op": 1,
+      "op_name": "sub",
+      "expected": 1947121421,
+      "exp_zero": 0,
+      "exp_nar": 0,
+      "seed": 202632
+    },
+    {
+      "test_id": "P32_RND_031",
+      "a": 492393051,
+      "b": 2172560973,
+      "op": 2,
+      "op_name": "mul",
+      "expected": 2203138342,
+      "exp_zero": 0,
+      "exp_nar": 0,
+      "seed": 202632
+    },
+    {
+      "test_id": "P32_RND_032",
+      "a": 1337261321,
+      "b": 3268652041,
+      "op": 3,
+      "op_name": "div",
+      "expected": 2926973509,
+      "exp_zero": 0,
+      "exp_nar": 0,
+      "seed": 202632
+    },
+    {
+      "test_id": "P32_RND_033",
+      "a": 4208648339,
+      "b": 3247893281,
+      "op": 0,
+      "op_name": "add",
+      "expected": 3247883901,
+      "exp_zero": 0,
+      "exp_nar": 0,
+      "seed": 202632
+    },
+    {
+      "test_id": "P32_RND_034",
+      "a": 2479395961,
+      "b": 1903748651,
+      "op": 1,
+      "op_name": "sub",
+      "expected": 2377949050,
+      "exp_zero": 0,
+      "exp_nar": 0,
+      "seed": 202632
+    },
+    {
+      "test_id": "P32_RND_035",
+      "a": 1045721174,
+      "b": 2372895343,
+      "op": 2,
+      "op_name": "mul",
+      "expected": 2377386381,
+      "exp_zero": 0,
+      "exp_nar": 0,
+      "seed": 202632
+    },
+    {
+      "test_id": "P32_RND_036",
+      "a": 761964327,
+      "b": 1819744805,
+      "op": 3,
+      "op_name": "div",
+      "expected": 218182279,
+      "exp_zero": 0,
+      "exp_nar": 0,
+      "seed": 202632
+    },
+    {
+      "test_id": "P32_RND_037",
+      "a": 1408337334,
+      "b": 1329573611,
+      "op": 0,
+      "op_name": "add",
+      "expected": 1506324118,
+      "exp_zero": 0,
+      "exp_nar": 0,
+      "seed": 202632
+    },
+    {
+      "test_id": "P32_RND_038",
+      "a": 3423307010,
+      "b": 3575094804,
+      "op": 1,
+      "op_name": "sub",
+      "expected": 3539954672,
+      "exp_zero": 0,
+      "exp_nar": 0,
+      "seed": 202632
+    },
+    {
+      "test_id": "P32_RND_039",
+      "a": 2778317071,
+      "b": 1591278792,
+      "op": 2,
+      "op_name": "mul",
+      "expected": 2469183528,
+      "exp_zero": 0,
+      "exp_nar": 0,
+      "seed": 202632
+    },
+    {
+      "test_id": "P32_RND_040",
+      "a": 2136483506,
+      "b": 2996924559,
+      "op": 3,
+      "op_name": "div",
+      "expected": 2162058863,
+      "exp_zero": 0,
+      "exp_nar": 0,
+      "seed": 202632
+    }
+  ],
+  "quire8": [
+    {
+      "test_id": "Q8_001_all_zeros",
+      "taps": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "expected_q": 0,
+      "expected_p": 0,
+      "seed": null
+    },
+    {
+      "test_id": "Q8_002_sum_four_ones",
+      "taps": [
+        [
+          64,
+          64,
+          0
+        ],
+        [
+          64,
+          64,
+          0
+        ],
+        [
+          64,
+          64,
+          0
+        ],
+        [
+          64,
+          64,
+          0
+        ]
+      ],
+      "expected_q": 16384,
+      "expected_p": 112,
+      "seed": null
+    },
+    {
+      "test_id": "Q8_003_exact_cancel_to_zero",
+      "taps": [
+        [
+          64,
+          64,
+          0
+        ],
+        [
+          64,
+          64,
+          1
+        ],
+        [
+          32,
+          64,
+          0
+        ],
+        [
+          32,
+          64,
+          1
+        ]
+      ],
+      "expected_q": 0,
+      "expected_p": 0,
+      "seed": null
+    },
+    {
+      "test_id": "Q8_004_catastrophic_cancel_exact",
+      "taps": [
+        [
+          120,
+          120,
+          0
+        ],
+        [
+          120,
+          120,
+          1
+        ],
+        [
+          32,
+          32,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "expected_q": 1024,
+      "expected_p": 16,
+      "seed": null
+    },
+    {
+      "test_id": "Q8_005_mixed_dot_product",
+      "taps": [
+        [
+          64,
+          80,
+          0
+        ],
+        [
+          80,
+          96,
+          0
+        ],
+        [
+          96,
+          64,
+          0
+        ],
+        [
+          192,
+          64,
+          0
+        ]
+      ],
+      "expected_q": 22528,
+      "expected_p": 115,
+      "seed": null
+    },
+    {
+      "test_id": "Q8_006_nar_poison_first",
+      "taps": [
+        [
+          128,
+          64,
+          0
+        ],
+        [
+          64,
+          64,
+          0
+        ],
+        [
+          64,
+          64,
+          0
+        ],
+        [
+          64,
+          64,
+          0
+        ]
+      ],
+      "expected_q": 2147483648,
+      "expected_p": 128,
+      "seed": null
+    },
+    {
+      "test_id": "Q8_007_nar_poison_mid",
+      "taps": [
+        [
+          64,
+          64,
+          0
+        ],
+        [
+          64,
+          64,
+          0
+        ],
+        [
+          64,
+          128,
+          0
+        ],
+        [
+          64,
+          64,
+          0
+        ]
+      ],
+      "expected_q": 2147483648,
+      "expected_p": 128,
+      "seed": null
+    },
+    {
+      "test_id": "Q8_008_tiny_accum",
+      "taps": [
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "expected_q": 4,
+      "expected_p": 1,
+      "seed": null
+    },
+    {
+      "test_id": "Q8_009_large_accum_sat",
+      "taps": [
+        [
+          127,
+          64,
+          0
+        ],
+        [
+          127,
+          64,
+          0
+        ],
+        [
+          127,
+          64,
+          0
+        ],
+        [
+          127,
+          64,
+          0
+        ]
+      ],
+      "expected_q": 1048576,
+      "expected_p": 127,
+      "seed": null
+    },
+    {
+      "test_id": "Q8_010_signed_fma",
+      "taps": [
+        [
+          192,
+          192,
+          0
+        ],
+        [
+          160,
+          64,
+          0
+        ],
+        [
+          64,
+          32,
+          0
+        ],
+        [
+          64,
+          32,
+          1
+        ]
+      ],
+      "expected_q": 4294963200,
+      "expected_p": 192,
+      "seed": null
+    },
+    {
+      "test_id": "Q8_011_frac_accum",
+      "taps": [
+        [
+          48,
+          48,
+          0
+        ],
+        [
+          80,
+          32,
+          0
+        ],
+        [
+          96,
+          16,
+          0
+        ],
+        [
+          64,
+          64,
+          1
+        ]
+      ],
+      "expected_q": 3328,
+      "expected_p": 52,
+      "seed": null
+    },
+    {
+      "test_id": "Q8_012_nonpow2_dot",
+      "taps": [
+        [
+          88,
+          72,
+          0
+        ],
+        [
+          88,
+          72,
+          0
+        ],
+        [
+          192,
+          64,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "expected_q": 13824,
+      "expected_p": 107,
+      "seed": null
+    },
+    {
+      "test_id": "Q8_013_big_cancel_plus_minpos",
+      "taps": [
+        [
+          112,
+          112,
+          0
+        ],
+        [
+          112,
+          112,
+          1
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "expected_q": 1,
+      "expected_p": 1,
+      "seed": null
+    },
+    {
+      "test_id": "Q8_014_neg_half_plus_3",
+      "taps": [
+        [
+          224,
+          64,
+          0
+        ],
+        [
+          64,
+          64,
+          0
+        ],
+        [
+          64,
+          64,
+          0
+        ],
+        [
+          64,
+          64,
+          0
+        ]
+      ],
+      "expected_q": 10240,
+      "expected_p": 100,
+      "seed": null
+    },
+    {
+      "test_id": "Q8_015_repeated_accum_2s",
+      "taps": [
+        [
+          64,
+          96,
+          0
+        ],
+        [
+          64,
+          96,
+          0
+        ],
+        [
+          64,
+          96,
+          0
+        ],
+        [
+          64,
+          96,
+          0
+        ]
+      ],
+      "expected_q": 32768,
+      "expected_p": 120,
+      "seed": null
+    },
+    {
+      "test_id": "Q8_RND_001",
+      "taps": [
+        [
+          151,
+          151,
+          1
+        ],
+        [
+          245,
+          245,
+          1
+        ],
+        [
+          185,
+          148,
+          0
+        ],
+        [
+          176,
+          149,
+          0
+        ]
+      ],
+      "expected_q": 4294965383,
+      "expected_p": 226,
+      "seed": 202608
+    },
+    {
+      "test_id": "Q8_RND_002",
+      "taps": [
+        [
+          111,
+          179,
+          1
+        ],
+        [
+          52,
+          185,
+          0
+        ],
+        [
+          4,
+          155,
+          0
+        ],
+        [
+          13,
+          104,
+          1
+        ]
+      ],
+      "expected_q": 15096,
+      "expected_p": 109,
+      "seed": 202608
+    },
+    {
+      "test_id": "Q8_RND_003",
+      "taps": [
+        [
+          54,
+          141,
+          0
+        ],
+        [
+          126,
+          115,
+          0
+        ],
+        [
+          239,
+          25,
+          1
+        ],
+        [
+          248,
+          145,
+          1
+        ]
+      ],
+      "expected_q": 700329,
+      "expected_p": 127,
+      "seed": 202608
+    },
+    {
+      "test_id": "Q8_RND_004",
+      "taps": [
+        [
+          45,
+          60,
+          1
+        ],
+        [
+          141,
+          199,
+          1
+        ],
+        [
+          70,
+          91,
+          0
+        ],
+        [
+          58,
+          19,
+          0
+        ]
+      ],
+      "expected_q": 4294954602,
+      "expected_p": 151,
+      "seed": 202608
+    },
+    {
+      "test_id": "Q8_RND_005",
+      "taps": [
+        [
+          177,
+          189,
+          1
+        ],
+        [
+          132,
+          247,
+          0
+        ],
+        [
+          225,
+          102,
+          0
+        ],
+        [
+          212,
+          178,
+          1
+        ]
+      ],
+      "expected_q": 4294960428,
+      "expected_p": 170,
+      "seed": 202608
+    },
+    {
+      "test_id": "Q8_RND_006",
+      "taps": [
+        [
+          187,
+          31,
+          1
+        ],
+        [
+          81,
+          48,
+          1
+        ],
+        [
+          14,
+          52,
+          1
+        ],
+        [
+          69,
+          73,
+          1
+        ]
+      ],
+      "expected_q": 4294958090,
+      "expected_p": 158,
+      "seed": 202608
+    },
+    {
+      "test_id": "Q8_RND_007",
+      "taps": [
+        [
+          66,
+          139,
+          0
+        ],
+        [
+          170,
+          49,
+          0
+        ],
+        [
+          27,
+          125,
+          1
+        ],
+        [
+          127,
+          18,
+          0
+        ]
+      ],
+      "expected_q": 4294965972,
+      "expected_p": 235,
+      "seed": 202608
+    },
+    {
+      "test_id": "Q8_RND_008",
+      "taps": [
+        [
+          71,
+          82,
+          1
+        ],
+        [
+          171,
+          210,
+          0
+        ],
+        [
+          67,
+          62,
+          0
+        ],
+        [
+          37,
+          127,
+          1
+        ]
+      ],
+      "expected_q": 4294817160,
+      "expected_p": 130,
+      "seed": 202608
+    },
+    {
+      "test_id": "Q8_RND_009",
+      "taps": [
+        [
+          96,
+          155,
+          1
+        ],
+        [
+          83,
+          125,
+          0
+        ],
+        [
+          181,
+          114,
+          1
+        ],
+        [
+          227,
+          232,
+          1
+        ]
+      ],
+      "expected_q": 205000,
+      "expected_p": 127,
+      "seed": 202608
+    },
+    {
+      "test_id": "Q8_RND_010",
+      "taps": [
+        [
+          92,
+          73,
+          0
+        ],
+        [
+          127,
+          222,
+          1
+        ],
+        [
+          247,
+          95,
+          1
+        ],
+        [
+          108,
+          235,
+          0
+        ]
+      ],
+      "expected_q": 145534,
+      "expected_p": 126,
+      "seed": 202608
+    },
+    {
+      "test_id": "Q8_RND_011",
+      "taps": [
+        [
+          101,
+          12,
+          0
+        ],
+        [
+          37,
+          3,
+          1
+        ],
+        [
+          165,
+          154,
+          1
+        ],
+        [
+          44,
+          240,
+          1
+        ]
+      ],
+      "expected_q": 4294949137,
+      "expected_p": 143,
+      "seed": 202608
+    },
+    {
+      "test_id": "Q8_RND_012",
+      "taps": [
+        [
+          153,
+          12,
+          0
+        ],
+        [
+          118,
+          140,
+          1
+        ],
+        [
+          151,
+          250,
+          0
+        ],
+        [
+          22,
+          147,
+          1
+        ]
+      ],
+      "expected_q": 176128,
+      "expected_p": 126,
+      "seed": 202608
+    },
+    {
+      "test_id": "Q8_RND_013",
+      "taps": [
+        [
+          197,
+          14,
+          1
+        ],
+        [
+          3,
+          3,
+          0
+        ],
+        [
+          254,
+          197,
+          0
+        ],
+        [
+          168,
+          69,
+          0
+        ]
+      ],
+      "expected_q": 4294959961,
+      "expected_p": 167,
+      "seed": 202608
+    },
+    {
+      "test_id": "Q8_RND_014",
+      "taps": [
+        [
+          57,
+          230,
+          0
+        ],
+        [
+          102,
+          119,
+          1
+        ],
+        [
+          141,
+          230,
+          1
+        ],
+        [
+          94,
+          13,
+          1
+        ]
+      ],
+      "expected_q": 4294870570,
+      "expected_p": 131,
+      "seed": 202608
+    },
+    {
+      "test_id": "Q8_RND_015",
+      "taps": [
+        [
+          235,
+          126,
+          1
+        ],
+        [
+          60,
+          34,
+          1
+        ],
+        [
+          195,
+          187,
+          0
+        ],
+        [
+          8,
+          135,
+          0
+        ]
+      ],
+      "expected_q": 40362,
+      "expected_p": 121,
+      "seed": 202608
+    },
+    {
+      "test_id": "Q8_RND_016",
+      "taps": [
+        [
+          96,
+          108,
+          0
+        ],
+        [
+          64,
+          224,
+          0
+        ],
+        [
+          43,
+          60,
+          1
+        ],
+        [
+          73,
+          174,
+          0
+        ]
+      ],
+      "expected_q": 15844,
+      "expected_p": 111,
+      "seed": 202608
+    },
+    {
+      "test_id": "Q8_RND_017",
+      "taps": [
+        [
+          19,
+          251,
+          1
+        ],
+        [
+          233,
+          126,
+          1
+        ],
+        [
+          91,
+          16,
+          1
+        ],
+        [
+          117,
+          0,
+          0
+        ]
+      ],
+      "expected_q": 45311,
+      "expected_p": 122,
+      "seed": 202608
+    },
+    {
+      "test_id": "Q8_RND_018",
+      "taps": [
+        [
+          178,
+          47,
+          0
+        ],
+        [
+          88,
+          249,
+          0
+        ],
+        [
+          48,
+          8,
+          1
+        ],
+        [
+          47,
+          189,
+          0
+        ]
+      ],
+      "expected_q": 4294958514,
+      "expected_p": 159,
+      "seed": 202608
+    },
+    {
+      "test_id": "Q8_RND_019",
+      "taps": [
+        [
+          231,
+          171,
+          1
+        ],
+        [
+          86,
+          61,
+          0
+        ],
+        [
+          29,
+          120,
+          1
+        ],
+        [
+          18,
+          182,
+          1
+        ]
+      ],
+      "expected_q": 4294957898,
+      "expected_p": 158,
+      "seed": 202608
+    },
+    {
+      "test_id": "Q8_RND_020",
+      "taps": [
+        [
+          52,
+          197,
+          0
+        ],
+        [
+          95,
+          40,
+          1
+        ],
+        [
+          40,
+          130,
+          1
+        ],
+        [
+          107,
+          150,
+          0
+        ]
+      ],
+      "expected_q": 28884,
+      "expected_p": 118,
+      "seed": 202608
+    },
+    {
+      "test_id": "Q8_RND_021",
+      "taps": [
+        [
+          171,
+          7,
+          1
+        ],
+        [
+          3,
+          56,
+          1
+        ],
+        [
+          123,
+          228,
+          1
+        ],
+        [
+          193,
+          40,
+          1
+        ]
+      ],
+      "expected_q": 28182,
+      "expected_p": 118,
+      "seed": 202608
+    },
+    {
+      "test_id": "Q8_RND_022",
+      "taps": [
+        [
+          54,
+          53,
+          1
+        ],
+        [
+          30,
+          21,
+          1
+        ],
+        [
+          214,
+          165,
+          1
+        ],
+        [
+          145,
+          230,
+          1
+        ]
+      ],
+      "expected_q": 4294952400,
+      "expected_p": 147,
+      "seed": 202608
+    },
+    {
+      "test_id": "Q8_RND_023",
+      "taps": [
+        [
+          105,
+          86,
+          0
+        ],
+        [
+          158,
+          242,
+          1
+        ],
+        [
+          137,
+          172,
+          0
+        ],
+        [
+          95,
+          136,
+          1
+        ]
+      ],
+      "expected_q": 134016,
+      "expected_p": 126,
+      "seed": 202608
+    },
+    {
+      "test_id": "Q8_RND_024",
+      "taps": [
+        [
+          193,
+          195,
+          1
+        ],
+        [
+          64,
+          198,
+          0
+        ],
+        [
+          102,
+          204,
+          0
+        ],
+        [
+          78,
+          180,
+          0
+        ]
+      ],
+      "expected_q": 4294942493,
+      "expected_p": 140,
+      "seed": 202608
+    },
+    {
+      "test_id": "Q8_RND_025",
+      "taps": [
+        [
+          205,
+          40,
+          1
+        ],
+        [
+          74,
+          106,
+          0
+        ],
+        [
+          199,
+          59,
+          1
+        ],
+        [
+          213,
+          234,
+          0
+        ]
+      ],
+      "expected_q": 23821,
+      "expected_p": 116,
+      "seed": 202608
+    }
+  ],
+  "mac_mmio": [
+    {
+      "test_id": "MAC32_001_all_zero",
+      "taps": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "expected": 0,
+      "seed": null
+    },
+    {
+      "test_id": "MAC32_002_dot_ones_eq_3",
+      "taps": [
+        [
+          1073741824,
+          1073741824
+        ],
+        [
+          1073741824,
+          1073741824
+        ],
+        [
+          1073741824,
+          1073741824
+        ]
+      ],
+      "expected": 1275068416,
+      "seed": null
+    },
+    {
+      "test_id": "MAC32_003_2x2_1x1_05x2",
+      "taps": [
+        [
+          1207959552,
+          1207959552
+        ],
+        [
+          1073741824,
+          1073741824
+        ],
+        [
+          939524096,
+          1207959552
+        ]
+      ],
+      "expected": 1409286144,
+      "seed": null
+    },
+    {
+      "test_id": "MAC32_004_cancel_plus_1",
+      "taps": [
+        [
+          1073741824,
+          1073741824
+        ],
+        [
+          3221225472,
+          1073741824
+        ],
+        [
+          1207959552,
+          939524096
+        ]
+      ],
+      "expected": 1073741824,
+      "seed": null
+    },
+    {
+      "test_id": "MAC32_005_three_ones",
+      "taps": [
+        [
+          1207959552,
+          939524096
+        ],
+        [
+          1207959552,
+          939524096
+        ],
+        [
+          1207959552,
+          939524096
+        ]
+      ],
+      "expected": 1275068416,
+      "seed": null
+    },
+    {
+      "test_id": "MAC32_006_unit_vec_norm_sq",
+      "taps": [
+        [
+          960287579,
+          960287579
+        ],
+        [
+          960287579,
+          960287579
+        ],
+        [
+          960287579,
+          960287579
+        ]
+      ],
+      "expected": 1073741576,
+      "seed": null
+    },
+    {
+      "test_id": "MAC32_007_mixed_3d_fusion",
+      "taps": [
+        [
+          1140850688,
+          1241513984
+        ],
+        [
+          3019898880,
+          1107296256
+        ],
+        [
+          1342177280,
+          805306368
+        ]
+      ],
+      "expected": 1073741824,
+      "seed": null
+    },
+    {
+      "test_id": "MAC32_008_large_plus_small",
+      "taps": [
+        [
+          1509949440,
+          1509949440
+        ],
+        [
+          1375731712,
+          1207959552
+        ],
+        [
+          1073741824,
+          939524096
+        ]
+      ],
+      "expected": 1793589248,
+      "seed": null
+    },
+    {
+      "test_id": "MAC32_009_neg_signs",
+      "taps": [
+        [
+          3221225472,
+          3221225472
+        ],
+        [
+          3221225472,
+          3221225472
+        ],
+        [
+          3221225472,
+          1073741824
+        ]
+      ],
+      "expected": 1073741824,
+      "seed": null
+    },
+    {
+      "test_id": "MAC32_010_quat_partial_norm",
+      "taps": [
+        [
+          805306368,
+          805306368
+        ],
+        [
+          939524096,
+          939524096
+        ],
+        [
+          1006632960,
+          1006632960
+        ]
+      ],
+      "expected": 1040187392,
+      "seed": null
+    },
+    {
+      "test_id": "MAC32_RND_001",
+      "taps": [
+        [
+          2934539749,
+          1347104495
+        ],
+        [
+          3014186082,
+          1593779866
+        ],
+        [
+          1475970678,
+          2849226318
+        ]
+      ],
+      "expected": 2489622034,
+      "seed": 202655
+    },
+    {
+      "test_id": "MAC32_RND_002",
+      "taps": [
+        [
+          1095663997,
+          2713574845
+        ],
+        [
+          1578371668,
+          2738921373
+        ],
+        [
+          1574966858,
+          1303693095
+        ]
+      ],
+      "expected": 2472276612,
+      "seed": 202655
+    },
+    {
+      "test_id": "MAC32_RND_003",
+      "taps": [
+        [
+          2691537825,
+          2760659015
+        ],
+        [
+          1504642985,
+          2989006430
+        ],
+        [
+          1542193089,
+          2840036947
+        ]
+      ],
+      "expected": 1730296668,
+      "seed": 202655
+    },
+    {
+      "test_id": "MAC32_RND_004",
+      "taps": [
+        [
+          1372286780,
+          2864334938
+        ],
+        [
+          2735182910,
+          2923519022
+        ],
+        [
+          1113012513,
+          3270833929
+        ]
+      ],
+      "expected": 1667835575,
+      "seed": 202655
+    },
+    {
+      "test_id": "MAC32_RND_005",
+      "taps": [
+        [
+          1428903337,
+          1483037858
+        ],
+        [
+          1132655140,
+          3467947398
+        ],
+        [
+          1495536643,
+          2685427571
+        ]
+      ],
+      "expected": 2522030862,
+      "seed": 202655
+    },
+    {
+      "test_id": "MAC32_RND_006",
+      "taps": [
+        [
+          3151370062,
+          1327950554
+        ],
+        [
+          1535076050,
+          2801305032
+        ],
+        [
+          1219394816,
+          1511530726
+        ]
+      ],
+      "expected": 2525321476,
+      "seed": 202655
+    },
+    {
+      "test_id": "MAC32_RND_007",
+      "taps": [
+        [
+          1534088833,
+          1430385507
+        ],
+        [
+          2689344901,
+          2769490085
+        ],
+        [
+          2883377038,
+          1170505758
+        ]
+      ],
+      "expected": 1869055562,
+      "seed": 202655
+    },
+    {
+      "test_id": "MAC32_RND_008",
+      "taps": [
+        [
+          2782332438,
+          1587714257
+        ],
+        [
+          958900743,
+          2699758184
+        ],
+        [
+          1518229158,
+          1343871061
+        ]
+      ],
+      "expected": 2496848348,
+      "seed": 202655
+    },
+    {
+      "test_id": "MAC32_RND_009",
+      "taps": [
+        [
+          2778071102,
+          1322985338
+        ],
+        [
+          2811665010,
+          1552092017
+        ],
+        [
+          2749562020,
+          1609235432
+        ]
+      ],
+      "expected": 2405335924,
+      "seed": 202655
+    },
+    {
+      "test_id": "MAC32_RND_010",
+      "taps": [
+        [
+          1074465283,
+          841078828
+        ],
+        [
+          1396597800,
+          2989138132
+        ],
+        [
+          3037988393,
+          1390122841
+        ]
+      ],
+      "expected": 2613161669,
+      "seed": 202655
+    },
+    {
+      "test_id": "MAC32_RND_011",
+      "taps": [
+        [
+          2777398845,
+          2739319977
+        ],
+        [
+          2864483468,
+          1523477444
+        ],
+        [
+          2692598832,
+          3241276048
+        ]
+      ],
+      "expected": 1757100601,
+      "seed": 202655
+    },
+    {
+      "test_id": "MAC32_RND_012",
+      "taps": [
+        [
+          2876483322,
+          1411493416
+        ],
+        [
+          1604855080,
+          3049956400
+        ],
+        [
+          1113186273,
+          1536790168
+        ]
+      ],
+      "expected": 2552220406,
+      "seed": 202655
+    },
+    {
+      "test_id": "MAC32_RND_013",
+      "taps": [
+        [
+          2725809176,
+          1569993719
+        ],
+        [
+          3235198930,
+          3389096002
+        ],
+        [
+          2774691882,
+          2741985853
+        ]
+      ],
+      "expected": 2579677980,
+      "seed": 202655
+    },
+    {
+      "test_id": "MAC32_RND_014",
+      "taps": [
+        [
+          1453228638,
+          2964522102
+        ],
+        [
+          1210662932,
+          3078019590
+        ],
+        [
+          1361621584,
+          2862456873
+        ]
+      ],
+      "expected": 2552316077,
+      "seed": 202655
+    },
+    {
+      "test_id": "MAC32_RND_015",
+      "taps": [
+        [
+          1527876150,
+          2691233655
+        ],
+        [
+          1477770458,
+          3012112927
+        ],
+        [
+          2764052916,
+          2698681915
+        ]
+      ],
+      "expected": 2636729656,
+      "seed": 202655
+    },
+    {
+      "test_id": "MAC32_RND_016",
+      "taps": [
+        [
+          2710778057,
+          2858433495
+        ],
+        [
+          3358512686,
+          2833937689
+        ],
+        [
+          1599686722,
+          1602397644
+        ]
+      ],
+      "expected": 1890065632,
+      "seed": 202655
+    },
+    {
+      "test_id": "MAC32_RND_017",
+      "taps": [
+        [
+          2728605317,
+          1387724200
+        ],
+        [
+          3010759678,
+          2739584081
+        ],
+        [
+          2940047595,
+          2952906664
+        ]
+      ],
+      "expected": 2714187792,
+      "seed": 202655
+    },
+    {
+      "test_id": "MAC32_RND_018",
+      "taps": [
+        [
+          2988383647,
+          2741123527
+        ],
+        [
+          1392819854,
+          2854559343
+        ],
+        [
+          2769295018,
+          2783585301
+        ]
+      ],
+      "expected": 1799265906,
+      "seed": 202655
+    },
+    {
+      "test_id": "MAC32_RND_019",
+      "taps": [
+        [
+          1320959355,
+          2870199944
+        ],
+        [
+          3362708105,
+          1097093138
+        ],
+        [
+          3008434939,
+          1453986070
+        ]
+      ],
+      "expected": 2584482493,
+      "seed": 202655
+    },
+    {
+      "test_id": "MAC32_RND_020",
+      "taps": [
+        [
+          1471561452,
+          3312836713
+        ],
+        [
+          2739724553,
+          1525827082
+        ],
+        [
+          1597699982,
+          1544631782
+        ]
+      ],
+      "expected": 1693654608,
+      "seed": 202655
+    }
+  ],
+  "cordic": [
+    {
+      "test_id": "CORDIC_001_zero_vec",
+      "x": 0,
+      "y": 0,
+      "expected_bam": 0,
+      "expected_deg": 0.0,
+      "expected_mag": 0,
+      "seed": null
+    },
+    {
+      "test_id": "CORDIC_002_0_deg",
+      "x": 1000,
+      "y": 0,
+      "expected_bam": 0,
+      "expected_deg": 0.0,
+      "expected_mag": 1000,
+      "seed": null
+    },
+    {
+      "test_id": "CORDIC_003_small_pos_1deg",
+      "x": 1000,
+      "y": 18,
+      "expected_bam": 12302846,
+      "expected_deg": 1.031213,
+      "expected_mag": 1000,
+      "seed": null
+    },
+    {
+      "test_id": "CORDIC_004_small_neg_1deg",
+      "x": 1000,
+      "y": -18,
+      "expected_bam": 4282664450,
+      "expected_deg": -1.031213,
+      "expected_mag": 1000,
+      "seed": null
+    },
+    {
+      "test_id": "CORDIC_005_45_deg",
+      "x": 1000,
+      "y": 1000,
+      "expected_bam": 536870912,
+      "expected_deg": 45.0,
+      "expected_mag": 1414,
+      "seed": null
+    },
+    {
+      "test_id": "CORDIC_006_90_deg",
+      "x": 0,
+      "y": 1000,
+      "expected_bam": 1073741824,
+      "expected_deg": 90.0,
+      "expected_mag": 1000,
+      "seed": null
+    },
+    {
+      "test_id": "CORDIC_007_135_deg",
+      "x": -1000,
+      "y": 1000,
+      "expected_bam": 1610612736,
+      "expected_deg": 135.0,
+      "expected_mag": 1414,
+      "seed": null
+    },
+    {
+      "test_id": "CORDIC_008_180_deg",
+      "x": -1000,
+      "y": 0,
+      "expected_bam": 2147483648,
+      "expected_deg": 180.0,
+      "expected_mag": 1000,
+      "seed": null
+    },
+    {
+      "test_id": "CORDIC_009_neg_135_deg",
+      "x": -1000,
+      "y": -1000,
+      "expected_bam": 2684354560,
+      "expected_deg": -135.0,
+      "expected_mag": 1414,
+      "seed": null
+    },
+    {
+      "test_id": "CORDIC_010_neg_90_deg",
+      "x": 0,
+      "y": -1000,
+      "expected_bam": 3221225472,
+      "expected_deg": -90.0,
+      "expected_mag": 1000,
+      "seed": null
+    },
+    {
+      "test_id": "CORDIC_011_neg_45_deg",
+      "x": 1000,
+      "y": -1000,
+      "expected_bam": 3758096384,
+      "expected_deg": -45.0,
+      "expected_mag": 1414,
+      "seed": null
+    },
+    {
+      "test_id": "CORDIC_012_quad_bound_q1_q4",
+      "x": 1000,
+      "y": 1,
+      "expected_bam": 683565,
+      "expected_deg": 0.057296,
+      "expected_mag": 1000,
+      "seed": null
+    },
+    {
+      "test_id": "CORDIC_013_quad_bound_q1_q2",
+      "x": 1,
+      "y": 1000,
+      "expected_bam": 1073058259,
+      "expected_deg": 89.942704,
+      "expected_mag": 1000,
+      "seed": null
+    },
+    {
+      "test_id": "CORDIC_014_quad_bound_q2",
+      "x": -1,
+      "y": 1000,
+      "expected_bam": 1074425389,
+      "expected_deg": 90.057296,
+      "expected_mag": 1000,
+      "seed": null
+    },
+    {
+      "test_id": "CORDIC_015_quad_bound_q2_180",
+      "x": -1000,
+      "y": 1,
+      "expected_bam": 2146800083,
+      "expected_deg": 179.942704,
+      "expected_mag": 1000,
+      "seed": null
+    },
+    {
+      "test_id": "CORDIC_016_quad_bound_q3_180",
+      "x": -1000,
+      "y": -1,
+      "expected_bam": 2148167213,
+      "expected_deg": -179.942704,
+      "expected_mag": 1000,
+      "seed": null
+    },
+    {
+      "test_id": "CORDIC_017_quad_bound_q3_neg90",
+      "x": -1,
+      "y": -1000,
+      "expected_bam": 3220541907,
+      "expected_deg": -90.057296,
+      "expected_mag": 1000,
+      "seed": null
+    },
+    {
+      "test_id": "CORDIC_018_quad_bound_q4",
+      "x": 1,
+      "y": -1000,
+      "expected_bam": 3221909037,
+      "expected_deg": -89.942704,
+      "expected_mag": 1000,
+      "seed": null
+    },
+    {
+      "test_id": "CORDIC_019_near_zero_x1",
+      "x": 1,
+      "y": 0,
+      "expected_bam": 0,
+      "expected_deg": 0.0,
+      "expected_mag": 1,
+      "seed": null
+    },
+    {
+      "test_id": "CORDIC_020_near_zero_y1",
+      "x": 0,
+      "y": 1,
+      "expected_bam": 1073741824,
+      "expected_deg": 90.0,
+      "expected_mag": 1,
+      "seed": null
+    },
+    {
+      "test_id": "CORDIC_021_60_deg_mag",
+      "x": 5000,
+      "y": 8660,
+      "expected_bam": 715819200,
+      "expected_deg": 59.999272,
+      "expected_mag": 10000,
+      "seed": null
+    },
+    {
+      "test_id": "CORDIC_022_30_deg_mag",
+      "x": 8660,
+      "y": 5000,
+      "expected_bam": 357922624,
+      "expected_deg": 30.000728,
+      "expected_mag": 10000,
+      "seed": null
+    },
+    {
+      "test_id": "CORDIC_023_mag_saturation",
+      "x": 32767,
+      "y": 32767,
+      "expected_bam": 536870912,
+      "expected_deg": 45.0,
+      "expected_mag": 32767,
+      "seed": null
+    },
+    {
+      "test_id": "CORDIC_024_neg_min_sat",
+      "x": -32768,
+      "y": 0,
+      "expected_bam": 2147483648,
+      "expected_deg": 180.0,
+      "expected_mag": 32767,
+      "seed": null
+    },
+    {
+      "test_id": "CORDIC_RND_001",
+      "x": -8361,
+      "y": 9154,
+      "expected_bam": 1579685112,
+      "expected_deg": 132.407677,
+      "expected_mag": 12398,
+      "seed": 202699
+    },
+    {
+      "test_id": "CORDIC_RND_002",
+      "x": 14005,
+      "y": 17022,
+      "expected_bam": 603131046,
+      "expected_deg": 50.55386,
+      "expected_mag": 22043,
+      "seed": 202699
+    },
+    {
+      "test_id": "CORDIC_RND_003",
+      "x": -1524,
+      "y": -12606,
+      "expected_bam": 3138985090,
+      "expected_deg": -96.893309,
+      "expected_mag": 12698,
+      "seed": 202699
+    },
+    {
+      "test_id": "CORDIC_RND_004",
+      "x": -2450,
+      "y": 19375,
+      "expected_bam": 1159723411,
+      "expected_deg": 97.206893,
+      "expected_mag": 19529,
+      "seed": 202699
+    },
+    {
+      "test_id": "CORDIC_RND_005",
+      "x": 3644,
+      "y": 7118,
+      "expected_bam": 750309392,
+      "expected_deg": 62.890207,
+      "expected_mag": 7997,
+      "seed": 202699
+    },
+    {
+      "test_id": "CORDIC_RND_006",
+      "x": -10884,
+      "y": -8465,
+      "expected_bam": 2599336760,
+      "expected_deg": -142.12611,
+      "expected_mag": 13788,
+      "seed": 202699
+    },
+    {
+      "test_id": "CORDIC_RND_007",
+      "x": 9576,
+      "y": 5189,
+      "expected_bam": 339447727,
+      "expected_deg": 28.45218,
+      "expected_mag": 10892,
+      "seed": 202699
+    },
+    {
+      "test_id": "CORDIC_RND_008",
+      "x": 1689,
+      "y": -16810,
+      "expected_bam": 3289677579,
+      "expected_deg": -84.262411,
+      "expected_mag": 16895,
+      "seed": 202699
+    },
+    {
+      "test_id": "CORDIC_RND_009",
+      "x": -14911,
+      "y": 1902,
+      "expected_bam": 2060758560,
+      "expected_deg": 172.730787,
+      "expected_mag": 15032,
+      "seed": 202699
+    },
+    {
+      "test_id": "CORDIC_RND_010",
+      "x": -6675,
+      "y": -3724,
+      "expected_bam": 2495343338,
+      "expected_deg": -150.842738,
+      "expected_mag": 7644,
+      "seed": 202699
+    },
+    {
+      "test_id": "CORDIC_RND_011",
+      "x": -14932,
+      "y": 19908,
+      "expected_bam": 1513638811,
+      "expected_deg": 126.87174,
+      "expected_mag": 24886,
+      "seed": 202699
+    },
+    {
+      "test_id": "CORDIC_RND_012",
+      "x": 789,
+      "y": 1553,
+      "expected_bam": 752421025,
+      "expected_deg": 63.067202,
+      "expected_mag": 1742,
+      "seed": 202699
+    },
+    {
+      "test_id": "CORDIC_RND_013",
+      "x": -14387,
+      "y": -17273,
+      "expected_bam": 2746493924,
+      "expected_deg": -129.791539,
+      "expected_mag": 22480,
+      "seed": 202699
+    },
+    {
+      "test_id": "CORDIC_RND_014",
+      "x": -18052,
+      "y": -8533,
+      "expected_bam": 2449320032,
+      "expected_deg": -154.700367,
+      "expected_mag": 19967,
+      "seed": 202699
+    },
+    {
+      "test_id": "CORDIC_RND_015",
+      "x": 1771,
+      "y": 14557,
+      "expected_bam": 990986181,
+      "expected_deg": 83.063502,
+      "expected_mag": 14664,
+      "seed": 202699
+    },
+    {
+      "test_id": "CORDIC_RND_016",
+      "x": -4878,
+      "y": -14338,
+      "expected_bam": 2997063194,
+      "expected_deg": -108.789065,
+      "expected_mag": 15145,
+      "seed": 202699
+    },
+    {
+      "test_id": "CORDIC_RND_017",
+      "x": 16663,
+      "y": -16799,
+      "expected_bam": 3755318177,
+      "expected_deg": -45.232867,
+      "expected_mag": 23661,
+      "seed": 202699
+    },
+    {
+      "test_id": "CORDIC_RND_018",
+      "x": 5061,
+      "y": 6511,
+      "expected_bam": 622079227,
+      "expected_deg": 52.142078,
+      "expected_mag": 8247,
+      "seed": 202699
+    },
+    {
+      "test_id": "CORDIC_RND_019",
+      "x": -11694,
+      "y": -14895,
+      "expected_bam": 2766253561,
+      "expected_deg": -128.135305,
+      "expected_mag": 18937,
+      "seed": 202699
+    },
+    {
+      "test_id": "CORDIC_RND_020",
+      "x": 2922,
+      "y": 9857,
+      "expected_bam": 876747402,
+      "expected_deg": 73.488118,
+      "expected_mag": 10281,
+      "seed": 202699
+    },
+    {
+      "test_id": "CORDIC_RND_021",
+      "x": 2685,
+      "y": -38,
+      "expected_bam": 4285293647,
+      "expected_deg": -0.810836,
+      "expected_mag": 2685,
+      "seed": 202699
+    },
+    {
+      "test_id": "CORDIC_RND_022",
+      "x": 8877,
+      "y": -12176,
+      "expected_bam": 3651845902,
+      "expected_deg": -53.905813,
+      "expected_mag": 15068,
+      "seed": 202699
+    },
+    {
+      "test_id": "CORDIC_RND_023",
+      "x": 1618,
+      "y": -8141,
+      "expected_bam": 3355334514,
+      "expected_deg": -78.75911,
+      "expected_mag": 8300,
+      "seed": 202699
+    },
+    {
+      "test_id": "CORDIC_RND_024",
+      "x": 17051,
+      "y": -2805,
+      "expected_bam": 4183514615,
+      "expected_deg": -9.341856,
+      "expected_mag": 17280,
+      "seed": 202699
+    },
+    {
+      "test_id": "CORDIC_RND_025",
+      "x": 17102,
+      "y": 2324,
+      "expected_bam": 92324530,
+      "expected_deg": 7.738553,
+      "expected_mag": 17259,
+      "seed": 202699
+    },
+    {
+      "test_id": "CORDIC_RND_026",
+      "x": -12777,
+      "y": 19718,
+      "expected_bam": 1466763510,
+      "expected_deg": 122.942697,
+      "expected_mag": 23496,
+      "seed": 202699
+    },
+    {
+      "test_id": "CORDIC_RND_027",
+      "x": -5957,
+      "y": 13840,
+      "expected_bam": 1351578082,
+      "expected_deg": 113.287966,
+      "expected_mag": 15068,
+      "seed": 202699
+    },
+    {
+      "test_id": "CORDIC_RND_028",
+      "x": -14747,
+      "y": 5585,
+      "expected_bam": 1900013193,
+      "expected_deg": 159.257266,
+      "expected_mag": 15769,
+      "seed": 202699
+    },
+    {
+      "test_id": "CORDIC_RND_029",
+      "x": -11460,
+      "y": -11514,
+      "expected_bam": 2685961266,
+      "expected_deg": -134.865327,
+      "expected_mag": 16245,
+      "seed": 202699
+    },
+    {
+      "test_id": "CORDIC_RND_030",
+      "x": -1667,
+      "y": -13936,
+      "expected_bam": 3139845260,
+      "expected_deg": -96.821211,
+      "expected_mag": 14035,
+      "seed": 202699
+    },
+    {
+      "test_id": "CORDIC_RND_031",
+      "x": 12533,
+      "y": 3016,
+      "expected_bam": 161427000,
+      "expected_deg": 13.530655,
+      "expected_mag": 12891,
+      "seed": 202699
+    },
+    {
+      "test_id": "CORDIC_RND_032",
+      "x": -8282,
+      "y": -11055,
+      "expected_bam": 2781716658,
+      "expected_deg": -126.839203,
+      "expected_mag": 13813,
+      "seed": 202699
+    },
+    {
+      "test_id": "CORDIC_RND_033",
+      "x": 13042,
+      "y": 4542,
+      "expected_bam": 229078716,
+      "expected_deg": 19.201156,
+      "expected_mag": 13810,
+      "seed": 202699
+    },
+    {
+      "test_id": "CORDIC_RND_034",
+      "x": -12365,
+      "y": 3227,
+      "expected_bam": 1972980065,
+      "expected_deg": 165.373279,
+      "expected_mag": 12779,
+      "seed": 202699
+    },
+    {
+      "test_id": "CORDIC_RND_035",
+      "x": -10712,
+      "y": -19298,
+      "expected_bam": 2874837207,
+      "expected_deg": -119.033929,
+      "expected_mag": 22072,
+      "seed": 202699
+    },
+    {
+      "test_id": "CORDIC_RND_036",
+      "x": -1881,
+      "y": -3830,
+      "expected_bam": 2909163846,
+      "expected_deg": -116.156703,
+      "expected_mag": 4267,
+      "seed": 202699
+    }
+  ]
+}

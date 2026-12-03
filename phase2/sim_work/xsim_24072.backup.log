@@ -1,0 +1,48 @@
+#-----------------------------------------------------------
+# xsim v2018.3 (64-bit)
+# SW Build 2405991 on Thu Dec  6 23:38:27 MST 2018
+# IP Build 2404404 on Fri Dec  7 01:43:56 MST 2018
+# Start of session at: Mon Nov 30 22:49:31 2026
+# Process ID: 24072
+# Current directory: C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/sim_work
+# Command line: xsim.exe -mode tcl -source {xsim.dir/sim_onecase/xsim_script.tcl}
+# Log file: C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/sim_work/xsim.log
+# Journal file: C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/sim_work\xsim.jou
+#-----------------------------------------------------------
+source xsim.dir/sim_onecase/xsim_script.tcl
+# xsim {sim_onecase} -autoloadwcfg -tclbatch {run_onecase.tcl}
+Vivado Simulator 2018.3
+Time resolution is 1 ps
+source run_onecase.tcl
+## run all
+============================================================================
+ TB_ONECASE : Full CubeSat SoC Single Navigation Testcase
+============================================================================
+[FLYATTITUDE] PicoRV32 + P-CMAC P(32,2) Boot
+[PCMAC] FMA PASS
+[PCMAC] QUIRE512 PASS
+[PCMAC] CORDIC_ROT PASS
+[PCMAC] ILLEGAL_CMD DETECT PASS
+[NAV] CUBESAT STATE CORRECTION LOCK (0x55)
+
+----------------------------------------------------------------------------
+ CUBESAT SINGLE-TESTCASE TELEMETRY RESULT (@ 873420.0 ns)
+   Prior State   : EST_RX = 0x40000000 (1.0) | YAW = 0x3c90fd91 (45 deg)
+   Sensor Input  : GNSS_RX= 0x50000000 (4.0) | MAG=(0.0, 1.0) [90 deg] | TS=2
+   Updated State : EST_RX = 0x4a000000 (2.5) | YAW = 0x4490fdaa (pi/2 = 90 deg)
+   Status Flags  : nav_status=0x00000021 (valid=1 degraded=0 seq=2) | rej_cnt=0 | gpio=0x55 | trap=0
+   Verdict       : PASS
+----------------------------------------------------------------------------
+[INFO] Simulation paused at 873420.0 ns with all inputs held steady.
+[INFO] Run `run 100ns` in Vivado Tcl Console to advance 100ns.
+## puts "TCL_PAUSE_TIME = [current_time]"
+TCL_PAUSE_TIME = 873420 ns
+## puts "BEFORE_100NS: rst_n=[get_value rst_n] sens_ext_we=[get_value sens_ext_we] nav_rx=[get_value nav_rx] nav_yaw=[get_value nav_yaw] nav_status=[get_value nav_status] gpio_out=[get_value gpio_out]"
+BEFORE_100NS: rst_n=1 sens_ext_we=0 nav_rx=4a000000 nav_yaw=4490fdaa nav_status=00000021 gpio_out=55
+## run 100ns
+## puts "TCL_CONT_TIME  = [current_time]"
+TCL_CONT_TIME  = 873520 ns
+## puts "AFTER_100NS : rst_n=[get_value rst_n] sens_ext_we=[get_value sens_ext_we] nav_rx=[get_value nav_rx] nav_yaw=[get_value nav_yaw] nav_status=[get_value nav_status] gpio_out=[get_value gpio_out]"
+AFTER_100NS : rst_n=1 sens_ext_we=0 nav_rx=4a000000 nav_yaw=4490fdaa nav_status=00000021 gpio_out=55
+## quit
+INFO: [Common 17-206] Exiting xsim at Mon Nov 30 22:49:34 2026...

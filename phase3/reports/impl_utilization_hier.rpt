@@ -1,0 +1,47 @@
+Copyright 1986-2018 Xilinx, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2018.3 (win64) Build 2405991 Thu Dec  6 23:38:27 MST 2018
+| Date         : Tue Dec  1 21:44:49 2026
+| Host         : Santhosh running 64-bit major release  (build 9200)
+| Command      : report_utilization -hierarchical -hierarchical_depth 3 -file {C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase3/reports/impl_utilization_hier.rpt}
+| Design       : soc_top_boolean
+| Device       : 7s50csga324-1
+| Design State : Routed
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Utilization Design Information
+
+Table of Contents
+-----------------
+1. Utilization by Hierarchy
+
+1. Utilization by Hierarchy
+---------------------------
+
++----------------------+----------------------+------------+------------+---------+------+------+--------+--------+--------------+
+|       Instance       |        Module        | Total LUTs | Logic LUTs | LUTRAMs | SRLs |  FFs | RAMB36 | RAMB18 | DSP48 Blocks |
++----------------------+----------------------+------------+------------+---------+------+------+--------+--------+--------------+
+| soc_top_boolean      |                (top) |       9485 |       9415 |      48 |   22 | 6901 |      4 |      0 |            3 |
+|   (soc_top_boolean)  |                (top) |          0 |          0 |       0 |    0 |    3 |      0 |      0 |            0 |
+|   u_soc              |      flyattitude_soc |       9485 |       9415 |      48 |   22 | 6898 |      4 |      0 |            3 |
+|     u_gpio           |                 gpio |         21 |         21 |       0 |    0 |   53 |      0 |      0 |            0 |
+|     u_i2c            |       i2c_controller |         95 |         95 |       0 |    0 |   82 |      0 |      0 |            0 |
+|     u_interconnect   | soc_bus_interconnect |          0 |          0 |       0 |    0 |    1 |      0 |      0 |            0 |
+|     u_pcmac          |   posit_cordic_pcmac |       6811 |       6789 |       0 |   22 | 4290 |      0 |      0 |            3 |
+|       (u_pcmac)      |   posit_cordic_pcmac |        449 |        449 |       0 |    0 |  445 |      0 |      0 |            0 |
+|       u_angle_adder  |       posar_add_pipe |        703 |        683 |       0 |   20 |  404 |      0 |      0 |            0 |
+|       u_fma_lane1    |       posar_fma_pipe |       1150 |       1150 |       0 |    0 |  601 |      0 |      0 |            1 |
+|       u_fma_lane2    |     posar_fma_pipe_0 |       1160 |       1160 |       0 |    0 |  601 |      0 |      0 |            1 |
+|       u_quire        |    posar_quire_param |       3351 |       3349 |       0 |    2 | 2239 |      0 |      0 |            1 |
+|     u_picorv32       |             picorv32 |       2046 |       1998 |      48 |    0 | 1149 |      0 |      0 |            0 |
+|       (u_picorv32)   |             picorv32 |       1345 |       1297 |      48 |    0 |  694 |      0 |      0 |            0 |
+|       pcpi_div       |    picorv32_pcpi_div |        430 |        430 |       0 |    0 |  200 |      0 |      0 |            0 |
+|       pcpi_mul       |    picorv32_pcpi_mul |        271 |        271 |       0 |    0 |  255 |      0 |      0 |            0 |
+|     u_ram            |              soc_ram |         42 |         42 |       0 |    0 |    1 |      4 |      0 |            0 |
+|     u_sensor_mailbox |       sensor_mailbox |        314 |        314 |       0 |    0 | 1063 |      0 |      0 |            0 |
+|     u_timer          |                timer |         68 |         68 |       0 |    0 |  146 |      0 |      0 |            0 |
+|     u_uart           |      uart_controller |         89 |         89 |       0 |    0 |  113 |      0 |      0 |            0 |
++----------------------+----------------------+------------+------------+---------+------+------+--------+--------+--------------+
+* Note: The sum of lower-level cells may be larger than their parent cells total, due to cross-hierarchy LUT combining
+
+

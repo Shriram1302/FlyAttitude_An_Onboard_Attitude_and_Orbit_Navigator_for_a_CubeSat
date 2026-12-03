@@ -1,0 +1,32 @@
+============================================================================
+ FLYATTITUDE PHASE-3 VERIFICATION REPORT (P(16,1) P-CMAC, FPU REMOVED)
+============================================================================
+
+1. P-CMAC RTL & Coprocessor Verification (tb_pcmac_verif.v):
+  - FMA_P16         : 70/70 PASS (fail=0)
+  - QUIRE256        : 40/40 PASS (fail=0)
+  - PCMAC_ARITH     : 40/40 PASS (fail=0)
+  - PCMAC_QUIRE     : 1/1 PASS (fail=0)
+  - PROTOCOL        : 3/3 PASS (fail=0)
+  - CORDIC_ROT      : 50/50 PASS (fail=0)
+  - CORDIC_VEC      : 50/50 PASS (fail=0)
+  -> TOTAL           : 254/254 PASS (fail=0)
+  - CORDIC ROT Error : max=5.8600e-03, mean=1.2454e-03
+  - CORDIC VEC Angle : max=9.7700e-04 rad, mean=3.2737e-04 rad
+  - CORDIC VEC Mag   : max=3.1200e-02, mean=5.6770e-03
+
+2. Vivado Implementation Summary (xc7s50csga324-1, P(16,1), No-FPU):
+  | Slice LUTs                 | 9485 |     0 |     32600 | 29.10 |
+  | Slice Registers            | 6901 |     0 |     65200 | 10.58 |
+  | Block RAM Tile    |    4 |     0 |        75 |  5.33 |
+  | DSPs           |    3 |     0 |       120 |  2.50 |
+  [Timing Extract]:
+    Design Timing Summary
+    | ---------------------
+    ------------------------------------------------------------------------------------------------
+        WNS(ns)      TNS(ns)  TNS Failing Endpoints  TNS Total Endpoints      WHS(ns)      THS(ns)  THS Failing Endpoints  THS Total Endpoints     WPWS(ns)     TPWS(ns)  TPWS Failing Endpoints  TPWS Total Endpoints  
+        -------      -------  ---------------------  -------------------      -------      -------  ---------------------  -------------------     --------     --------  ----------------------  --------------------  
+          0.005        0.000                      0    
+  | Total On-Chip Power (W)  | 0.146        |
+  | Dynamic (W)              | 0.074        |
+  | Device Static (W)        | 0.072        |

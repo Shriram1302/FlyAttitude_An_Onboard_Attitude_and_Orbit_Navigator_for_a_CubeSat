@@ -1,0 +1,44 @@
+#-----------------------------------------------------------
+# xsim v2018.3 (64-bit)
+# SW Build 2405991 on Thu Dec  6 23:38:27 MST 2018
+# IP Build 2404404 on Fri Dec  7 01:43:56 MST 2018
+# Start of session at: Tue Dec  1 13:46:54 2026
+# Process ID: 42152
+# Current directory: C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase3/sim_work
+# Command line: xsim.exe -mode tcl -source {xsim.dir/sim_p3_pcmac/xsim_script.tcl}
+# Log file: C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase3/sim_work/xsim.log
+# Journal file: C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase3/sim_work\xsim.jou
+#-----------------------------------------------------------
+source xsim.dir/sim_p3_pcmac/xsim_script.tcl
+# xsim {sim_p3_pcmac} -autoloadwcfg -runall
+Vivado Simulator 2018.3
+Time resolution is 1 ps
+run -all
+============================================================================
+ FLYATTITUDE PHASE-3 P(16,1) FMA, 256b QUIRE & P-CMAC VERIFICATION (254 CASES)
+============================================================================
+
+[SUITE 1] posar_fma P(16,1) Fused Multiply-Add (70 cases)...
+[SUITE 2] posar_quire_param P(16,1) 256-bit Quire (40 cases)...
+[SUITE 3] P-CMAC MMIO Arith, 256b Quire, Illegal/NaR Faults & Reset (44 cases)...
+[SUITE 4] P-CMAC Posit-Native CORDIC Rotation Mode (50 cases)...
+[SUITE 5] P-CMAC Posit-Native CORDIC Vectoring Mode (50 cases)...
+
+============================================================================
+ FLYATTITUDE PHASE-3 VERIFICATION SUMMARY (P(16,1) UNIFIED P-CMAC, NO FPU)
+----------------------------------------------------------------------------
+  Suite / Module               | Total | Pass | Fail | Status
+ ------------------------------+-------+------+------+-------
+  1. posar_fma P(16,1)         |   70  |  70  |   0  | PASS
+  2. posar_quire_param (256b)  |   40  |  40  |   0  | PASS
+  3. P-CMAC MMIO Arith/Faults  |   44  |  44  |   0  | PASS
+  4. P-CMAC CORDIC Rotation    |   50  |  50  |   0  | PASS
+  5. P-CMAC CORDIC Vectoring   |   50  |  50  |   0  | PASS
+ ------------------------------+-------+------+------+-------
+  TOTAL                        |  254  | 254  |   0  |
+  Assert Errors : 0 | Max ROT Err: 5.859e-03 | Max VEC Ang: 9.766e-04 rad, Mag: 3.125e-02
+  Results CSV   : pcmac_test_results.csv
+============================================================================
+$finish called at time : 211825 ns : File "C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase3/tb/tb_pcmac_verif.v" Line 507
+exit
+INFO: [Common 17-206] Exiting xsim at Tue Dec  1 13:46:57 2026...

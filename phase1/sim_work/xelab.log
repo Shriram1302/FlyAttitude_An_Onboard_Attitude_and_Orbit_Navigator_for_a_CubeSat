@@ -1,0 +1,32 @@
+Vivado Simulator 2018.3
+Copyright 1986-1999, 2001-2018 Xilinx, Inc. All Rights Reserved.
+Running: C:/Xilinx/Vivado/2018.3/bin/unwrapped/win64.o/xelab.exe -debug typical tb_soc_smoke -s sim_soc 
+Multi-threading is on. Using 18 slave threads.
+Starting static elaboration
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module work.picorv32_pcpi_fast_mul
+Compiling module work.picorv32_pcpi_div
+Compiling module work.picorv32(ENABLE_COUNTERS=1'b1,EN...
+Compiling module work.soc_bus_interconnect
+Compiling module work.soc_ram(INIT_FILE="firmware.hex"...
+Compiling module work.uart_controller(DEFAULT_BAUD_DIV...
+Compiling module work.double_multiplier
+Compiling module work.fp64_mmio_accel
+Compiling module work.posar_lzc(WIDTH=31,CW=5)
+Compiling module work.posar_decoder(N=32,ES=2,WORK_W=3...
+Compiling module work.posar_lzc(WIDTH=36,CW=6)
+Compiling module work.posar_addsub(N=32,ES=2,WORK_W=36...
+Compiling module work.posar_mul(N=32,ES=2,WORK_W=36,EW...
+Compiling module work.posar_div(N=32,ES=2,WORK_W=36,EW...
+Compiling module work.posar_encoder(N=32,ES=2,WORK_W=3...
+Compiling module work.posar_pau(N=32,ES=2)
+Compiling module work.posit_mac_mmio_accel
+Compiling module work.timer
+Compiling module work.gpio
+Compiling module work.i2c_controller
+Compiling module work.rocket_nav_soc(DEFAULT_BAUD_DIV=...
+Compiling module work.tb_soc_smoke
+Built simulation snapshot sim_soc

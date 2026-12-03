@@ -1,0 +1,37 @@
+========================================================================
+ FLYATTITUDE VERIFICATION SUMMARY REPORT
+========================================================================
+
+1. VIVADO RTL VERIFICATION: 337 / 337 PASSED (0 FAILED)
+   - posar_pau_16_1          :  70 PASS,   0 FAIL
+   - posar_pau_top_16_1      :  71 PASS,   0 FAIL
+   - posar_pau_32_2          :  64 PASS,   0 FAIL
+   - posar_quire             :  40 PASS,   0 FAIL
+   - posit_mac_mmio_accel    :  30 PASS,   0 FAIL
+   - cordic                  :  61 PASS,   0 FAIL
+   - posar_pau_top_32_2      :   1 PASS,   0 FAIL
+
+2. CUBESAT NAVIGATION SCENARIOS (A-H): 10 / 10 PASSED (0 FAILED)
+   - [PASS] SCEN_A       | pos_rmse=  0.475m | vel_rmse= 0.019m/s | att_rmse= 0.050deg | rej=0 | coproc_err=0
+   - [PASS] SCEN_B       | pos_rmse=  0.498m | vel_rmse= 0.018m/s | att_rmse= 2.051deg | rej=0 | coproc_err=0
+   - [PASS] SCEN_C       | pos_rmse=120.894m | vel_rmse= 0.018m/s | att_rmse= 0.043deg | rej=0 | coproc_err=0
+   - [PASS] SCEN_D       | pos_rmse=  2.491m | vel_rmse= 1.502m/s | att_rmse= 0.045deg | rej=0 | coproc_err=0
+   - [PASS] SCEN_E_LOW   | pos_rmse=  0.179m | vel_rmse= 0.009m/s | att_rmse= 0.037deg | rej=0 | coproc_err=0
+   - [PASS] SCEN_E_MED   | pos_rmse=  1.961m | vel_rmse= 0.090m/s | att_rmse= 0.107deg | rej=0 | coproc_err=0
+   - [PASS] SCEN_E_HIGH  | pos_rmse=  8.691m | vel_rmse= 0.466m/s | att_rmse= 0.479deg | rej=0 | coproc_err=0
+   - [PASS] SCEN_F       | pos_rmse=  0.561m | vel_rmse= 0.019m/s | att_rmse= 0.043deg | rej=0 | coproc_err=0
+   - [PASS] SCEN_G       | pos_rmse=  0.444m | vel_rmse= 0.017m/s | att_rmse= 0.047deg | rej=13 | coproc_err=0
+   - [PASS] SCEN_H       | pos_rmse=  0.448m | vel_rmse= 0.020m/s | att_rmse= 0.046deg | rej=0 | coproc_err=4
+
+3. RTL DEFECTS FOUND & RESOLVED:
+   [BUG-1 RESOLVED] posit_mac_mmio_accel -> POSAR P(32,2) Upgrade:
+     Original PACoGen posit_add.v/posit_mult.v collided on reg_exp_op
+     (29/30 0xXxxxxxxx) and had 1-ULP sticky-bit loss on 2 negative sums.
+     Swapped posit_mac_mmio_accel.v internals to posar_pau #(.N(32),.ES(2))
+     -> now 30/30 (100% 0-ULP bit-exact) PASS.
+   [BUG-2 RESOLVED] CORDIC.v Q2 Sign-Extension & Small-Vector Precision:
+     Fixed Q2 sign extension using full signed WORK_W = INTERNAL_WIDTH + 12
+     (FRAC_BITS=12) -> now 61/61 (100%) PASS.
+   [BUG-3 RESOLVED] i2c_controller.v Declaration Order:
+     Moved state/S_IDLE declarations before first use for Vivado xvlog.
+========================================================================

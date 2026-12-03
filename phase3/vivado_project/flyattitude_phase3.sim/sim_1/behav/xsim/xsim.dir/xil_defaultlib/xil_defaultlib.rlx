@@ -1,0 +1,16 @@
+0.6
+2018.3
+Dec  7 2018
+00:33:28
+C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase3/rtl/pcmac/posit_cordic_pcmac.v,1796141562,verilog,,C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase3/tb/tb_pcmac_verif.v,,posit_cordic_pcmac,,,../../../../../rtl/posar,,,,,
+C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase3/rtl/posar/posar_add_pipe.v,1796141562,verilog,,C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase3/rtl/posar/posar_decoder.v,,posar_add_pipe,,,../../../../../rtl/posar,,,,,
+C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase3/rtl/posar/posar_decoder.v,1792114142,verilog,,C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase3/rtl/posar/posar_encoder.v,,posar_decoder,,,../../../../../rtl/posar,,,,,
+C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase3/rtl/posar/posar_defs.vh,1791771070,verilog,,,,,,,,,,,,
+C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase3/rtl/posar/posar_encoder.v,1792197280,verilog,,C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase3/rtl/posar/posar_encoder_pipe.v,,posar_encoder,,,../../../../../rtl/posar,,,,,
+C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase3/rtl/posar/posar_encoder_pipe.v,1796141562,verilog,,C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase3/rtl/posar/posar_fma.v,,posar_encoder_pipe,,,../../../../../rtl/posar,,,,,
+C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase3/rtl/posar/posar_fma.v,1796045175,verilog,,C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase3/rtl/posar/posar_fma_pipe.v,,posar_fma,,,../../../../../rtl/posar,,,,,
+C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase3/rtl/posar/posar_fma_pipe.v,1796141562,verilog,,C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase3/rtl/posar/posar_lzc.v,,posar_fma_pipe,,,../../../../../rtl/posar,,,,,
+C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase3/rtl/posar/posar_lzc.v,1796111939,verilog,,C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase3/rtl/posar/posar_quire_param.v,,posar_lzc,,,../../../../../rtl/posar,,,,,
+C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase3/rtl/posar/posar_quire_param.v,1796141562,verilog,,C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase3/rtl/pcmac/posit_cordic_pcmac.v,,posar_quire_param,,,../../../../../rtl/posar,,,,,
+C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase3/tb/tb_pcmac_verif.v,1796141562,verilog,,,C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase3/rtl/posar/posar_defs.vh,tb_pcmac_verif,,,../../../../../rtl/posar,,,,,
+C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase3/vivado_project/flyattitude_phase3.sim/sim_1/behav/xsim/glbl.v,1544155481,verilog,,,,glbl,,,,,,,,

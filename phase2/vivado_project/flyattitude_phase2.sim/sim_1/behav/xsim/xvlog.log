@@ -1,0 +1,16 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/rtl/posar/posar_add_pipe.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module posar_add_pipe
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/rtl/posar/posar_decoder.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module posar_decoder
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/rtl/posar/posar_encoder.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module posar_encoder
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/rtl/posar/posar_fma_pipe.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module posar_fma_pipe
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/rtl/posar/posar_lzc.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module posar_lzc
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/rtl/posar/posar_quire_param.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module posar_quire_param
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/rtl/pcmac/posit_cordic_pcmac.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module posit_cordic_pcmac
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/tb/tb_onecase.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module tb_onecase

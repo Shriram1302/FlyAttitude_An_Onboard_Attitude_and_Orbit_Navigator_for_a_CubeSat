@@ -1,0 +1,4 @@
+Running: xsim.dir/tb_pcmac_verif_behav/xsimk.exe -simmode gui -wdb tb_pcmac_verif_behav.wdb -simrunnum 0 -socket 49674
+Design successfully loaded
+Design Loading Memory Usage: 11708 KB (Peak: 11708 KB)
+Design Loading CPU Usage: 15 ms

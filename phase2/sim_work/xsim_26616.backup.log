@@ -1,0 +1,37 @@
+#-----------------------------------------------------------
+# xsim v2018.3 (64-bit)
+# SW Build 2405991 on Thu Dec  6 23:38:27 MST 2018
+# IP Build 2404404 on Fri Dec  7 01:43:56 MST 2018
+# Start of session at: Mon Nov 30 22:32:44 2026
+# Process ID: 26616
+# Current directory: C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/sim_work
+# Command line: xsim.exe -mode tcl -source {xsim.dir/sim_onecase/xsim_script.tcl}
+# Log file: C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/sim_work/xsim.log
+# Journal file: C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/sim_work\xsim.jou
+#-----------------------------------------------------------
+source xsim.dir/sim_onecase/xsim_script.tcl
+# xsim {sim_onecase} -autoloadwcfg -tclbatch {run_onecase.tcl}
+Vivado Simulator 2018.3
+Time resolution is 1 ps
+source run_onecase.tcl
+## run all
+============================================================================
+ TB_ONECASE : P(32,2) FMA Single Testcase (2.0 * 3.0 + 1.5)
+   Inputs   : A=0x48000000 (2.0), B=0x4C000000 (3.0), C=0x44000000 (1.5)
+   Expected : 0x57000000 (7.5)
+   Actual   : 0x57000000 | Status=0x00050012 (cycles=5) | Time=1180000 ns
+   Result   : PASS
+============================================================================
+[INFO] Simulation paused at 1180000 ns with inputs held constant.
+[INFO] Next in Vivado Tcl Console: type `run 100ns` to continue 100ns.
+## puts "TCL_PAUSE_TIME = [current_time]"
+TCL_PAUSE_TIME = 1180 ns
+## puts "BEFORE_100NS: rst_n=[get_value rst_n] mem_valid=[get_value mem_valid] mem_addr=[get_value mem_addr] mem_wdata=[get_value mem_wdata] act_result=[get_value act_result]"
+BEFORE_100NS: rst_n=1 mem_valid=1 mem_addr=50000008 mem_wdata=00000001 act_result=57000000
+## run 100ns
+## puts "TCL_CONT_TIME  = [current_time]"
+TCL_CONT_TIME  = 1280 ns
+## puts "AFTER_100NS : rst_n=[get_value rst_n] mem_valid=[get_value mem_valid] mem_addr=[get_value mem_addr] mem_wdata=[get_value mem_wdata] act_result=[get_value act_result] dut_result=[get_value /tb_onecase/dut/reg_result]"
+AFTER_100NS : rst_n=1 mem_valid=0 mem_addr=50000008 mem_wdata=00000001 act_result=57000000 dut_result=57000000
+## quit
+INFO: [Common 17-206] Exiting xsim at Mon Nov 30 22:32:46 2026...

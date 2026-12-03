@@ -1,0 +1,35 @@
+#-----------------------------------------------------------
+# xsim v2018.3 (64-bit)
+# SW Build 2405991 on Thu Dec  6 23:38:27 MST 2018
+# IP Build 2404404 on Fri Dec  7 01:43:56 MST 2018
+# Start of session at: Tue Dec  1 21:41:41 2026
+# Process ID: 49104
+# Current directory: C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase3/sim_work
+# Command line: xsim.exe -mode tcl -source {xsim.dir/sim_p3_soc/xsim_script.tcl}
+# Log file: C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase3/sim_work/xsim.log
+# Journal file: C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase3/sim_work\xsim.jou
+#-----------------------------------------------------------
+source xsim.dir/sim_p3_soc/xsim_script.tcl
+# xsim {sim_p3_soc} -autoloadwcfg -runall
+Vivado Simulator 2018.3
+Time resolution is 1 ps
+run -all
+============================================================================
+ FLYATTITUDE PHASE-3 FULL SOC VERIFICATION (P(16,1) P-CMAC, NO FPU)
+============================================================================
+[FLYATTITUDE] PicoRV32 + P-CMAC P(16,1) Boot (No-FPU)
+[PCMAC] FMA PASS
+[PCMAC] QUIRE256 PASS
+[PCMAC] CORDIC_ROT PASS
+[PCMAC] ILLEGAL_CMD DETECT PASS
+[NAV] CUBESAT P(16,1) STATE LOCK (0x55)
+
+[SOC-CHECK 1 PASS] Boot self-tests + Cycle 1 Nav Update OK (EST_RX=0x4000, YAW=0x3920)
+[SOC-CHECK 2 PASS] Cycle 2 State Correction OK (EST_RX=0x5400 [2.5], YAW=0x4922 [pi/2])
+[SOC-CHECK 3 PASS] Cycle 3 Fault Rejection OK (rej_cnt=1, degraded=1, EST_RX preserved=0x5400)
+============================================================================
+ PHASE-3 SOC VERIFICATION SUMMARY: 3 PASS / 0 FAIL (trap=0)
+============================================================================
+$finish called at time : 439590 ns : File "C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase3/tb/tb_flyattitude_soc.v" Line 164
+exit
+INFO: [Common 17-206] Exiting xsim at Tue Dec  1 21:41:44 2026...

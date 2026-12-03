@@ -1,0 +1,41 @@
+#-----------------------------------------------------------
+# xsim v2018.3 (64-bit)
+# SW Build 2405991 on Thu Dec  6 23:38:27 MST 2018
+# IP Build 2404404 on Fri Dec  7 01:43:56 MST 2018
+# Start of session at: Mon Nov 30 22:58:51 2026
+# Process ID: 46752
+# Current directory: C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/sim_work
+# Command line: xsim.exe -mode tcl -source {xsim.dir/sim_onecase/xsim_script.tcl}
+# Log file: C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/sim_work/xsim.log
+# Journal file: C:/Users/santh/OneDrive/Dokumen/EDUCATION IN ECE/VLSI/Projects/CubeSat/phase2_test/sim_work\xsim.jou
+#-----------------------------------------------------------
+source xsim.dir/sim_onecase/xsim_script.tcl
+# xsim {sim_onecase} -autoloadwcfg -tclbatch {run_onecase.tcl}
+Vivado Simulator 2018.3
+Time resolution is 1 ps
+source run_onecase.tcl
+## run all
+============================================================================
+ TB_ONECASE : CubeSat Multi-Sensor Processing (GNSS + IMU + Sun + Mag)
+============================================================================
+ Processed Single Sensor Packet (@ 40860.0 ns):
+   1) GNSS_RX=0x50000000 (4.0)             -> FMA        -> EST_RX       = 0x48000000 (exp 0x48000000 = 2.0)
+   2) IMU GYRO_WY=0x38000000 + ATT=0x34000000 -> FMA       -> EST_PITCH_QY = 0x30000000 (exp 0x30000000 = 0.25)
+   3) MAG=(0x00000000,0x40000000)           -> QUIRE512   -> EST_MAG_NORM = 0x40000000 (exp 0x40000000 = 1.0)
+   4) MAG=(0x00000000,0x40000000)           -> CORDIC_VEC -> EST_YAW_RAD  = 0x4490fdaa (exp 0x4490fdaa = pi/2)
+   5) SUN=(0x40000000,0x00000000) @ YAW     -> CORDIC_ROT -> SUN_ROT      = (0xfef39e9a, 0x40000000)
+   Status: nav_status=0x00000011 | rej_cnt=0 | gpio_out=0x55 | trap=0
+   Verdict: PASS
+============================================================================
+[INFO] Simulation paused at 40860.0 ns. Type `run 100ns` in Tcl Console to advance.
+## puts "TCL_PAUSE_TIME = [current_time]"
+TCL_PAUSE_TIME = 40860 ns
+## puts "BEFORE_100NS: rst_n=[get_value rst_n] gpio_in=[get_value gpio_in] est_rx=[get_value est_rx] est_pitch_qy=[get_value est_pitch_qy] est_yaw_rad=[get_value est_yaw_rad] est_mag_norm=[get_value est_mag_norm] gpio_out=[get_value gpio_out]"
+BEFORE_100NS: rst_n=1 gpio_in=80 est_rx=48000000 est_pitch_qy=30000000 est_yaw_rad=4490fdaa est_mag_norm=40000000 gpio_out=55
+## run 100ns
+## puts "TCL_CONT_TIME  = [current_time]"
+TCL_CONT_TIME  = 40960 ns
+## puts "AFTER_100NS : rst_n=[get_value rst_n] gpio_in=[get_value gpio_in] est_rx=[get_value est_rx] est_pitch_qy=[get_value est_pitch_qy] est_yaw_rad=[get_value est_yaw_rad] est_mag_norm=[get_value est_mag_norm] gpio_out=[get_value gpio_out]"
+AFTER_100NS : rst_n=1 gpio_in=80 est_rx=48000000 est_pitch_qy=30000000 est_yaw_rad=4490fdaa est_mag_norm=40000000 gpio_out=55
+## quit
+INFO: [Common 17-206] Exiting xsim at Mon Nov 30 22:58:53 2026...

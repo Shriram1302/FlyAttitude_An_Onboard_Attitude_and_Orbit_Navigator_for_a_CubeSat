@@ -1,0 +1,32 @@
+Vivado Simulator 2018.3
+Copyright 1986-1999, 2001-2018 Xilinx, Inc. All Rights Reserved.
+Running: C:/Xilinx/Vivado/2018.3/bin/unwrapped/win64.o/xelab.exe -debug typical tb_onecase -s sim_p3_onecase 
+Multi-threading is on. Using 18 slave threads.
+Starting static elaboration
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module work.picorv32_pcpi_mul
+Compiling module work.picorv32_pcpi_div
+Compiling module work.picorv32(ENABLE_COUNTERS=1'b1,EN...
+Compiling module work.soc_bus_interconnect
+Compiling module work.soc_ram
+Compiling module work.uart_controller(DEFAULT_BAUD_DIV...
+Compiling module work.posar_lzc(WIDTH=15,CW=4)
+Compiling module work.posar_decoder(N=16,ES=1,WORK_W=2...
+Compiling module work.posar_lzc(WIDTH=40,CW=6)
+Compiling module work.posar_encoder_pipe(WORK_W=20,EW=...
+Compiling module work.posar_fma_pipe(N=16,ES=1)
+Compiling module work.posar_lzc(WIDTH=20,CW=5)
+Compiling module work.posar_add_pipe(N=16,ES=1)
+Compiling module work.posar_lzc(WIDTH=256,CW=9)
+Compiling module work.posar_quire_param(N=16,ES=1)
+Compiling module work.posit_cordic_pcmac_default
+Compiling module work.timer
+Compiling module work.gpio
+Compiling module work.i2c_controller
+Compiling module work.sensor_mailbox
+Compiling module work.flyattitude_soc(DEFAULT_BAUD_DIV...
+Compiling module work.tb_onecase
+Built simulation snapshot sim_p3_onecase

@@ -1,0 +1,79 @@
+Analyzed soc_bus_interconnect.v:L1-90
+Analyzed soc_bus_interconnect.v:L91-144
+
+Everything you see in that waveform (`8 us` to `40.86 us`) is normal PicoRV32 MMIO bus behavior while running the **one CubeSat multi-sensor testcase** across all 5 sensor-processing steps:
+
+---
+
+### 1. Why `pcmac_addr` and `pcmac_wdata` Change Continuously Even When Idle
+In [soc_bus_interconnect.v](file:///C:/Users/santh/OneDrive/Dokumen/EDUCATION%20IN%20ECE/VLSI/Projects/CubeSat/phase2_test/rtl/soc/soc_bus_interconnect.v#L109-L120):
+- `pcmac_addr = cpu_mem_addr` and `pcmac_wdata = cpu_mem_wdata` are **broadcast directly from PicoRV32 to every slave** (SRAM instruction fetches, `sensor_mailbox` accesses, `gpio`).
+- Whenever the CPU fetches an instruction from SRAM (`0x0000_xxxx`) or updates `gpio_out` (`0x4000_0000`, visible as `40000000` / `00000055` near `40 us`), those wires still show the CPU's current bus address/data—**but `P-CMAC` ignores them unless `pcmac_valid == 1`** (`cpu_mem_addr[31:28] == 4'h5`).
+
+---
+
+### 2. Why `pcmac_valid` and `pcmac_ready` Pulse Multiple Times (`8 us`–`37.5 us`)
+Each hardware math operation on `P-CMAC` (`0x5000_0000`) is **not** a single-cycle gate; it uses a sequence of CPU `lw`/`sw` MMIO transfers (**write config $\rightarrow$ write operands $\rightarrow$ write start $\rightarrow$ read result**). Inside [flyattitude_nav.s](file:///C:/Users/santh/OneDrive/Dokumen/EDUCATION%20IN%20ECE/VLSI/Projects/CubeSat/phase2_test/firmware/flyattitude_nav.s#L146-L228), processing that **single** CubeSat sensor frame invokes **8 `P-CMAC` operations**, which line up one-to-one with your waveform transitions:
+
+1. **`8–13 us` $\rightarrow$ `est_rx` becomes `0x48000000` (`2.0`)**: 2 `P-CMAC` ops (`MUL` + `FMA`) for GNSS position update (`~10` `pcmac_valid` pulses).
+2. **`13–21 us` $\rightarrow$ `est_pitch_qy` becomes `0x30000000` (`0.25`)**: 3 `P-CMAC` ops (`FMA` + `MUL` + `FMA`) for IMU gyro pitch integration + attitude blend.
+3. **`21–26 us` $\rightarrow$ `est_mag_norm` becomes `0x40000000` (`1.0`)**: 2 `P-CMAC` 512-bit Quire ops (`clr_quire`, `MAG_BX²`, then `+ MAG_BY²`).
+4. **`26–30 us` $\rightarrow$ `est_yaw_rad` becomes `0x4490fdaa` ($\pi/2$)**: 1 `CORDIC_VEC` op — the wider `pcmac_valid = 1` pulse near `28 us` is the CPU reading `Z_OUT` (`mem_ready` holds `0` until the 24 CORDIC iterations finish, then pulses `1` for 1 cycle).
+5. **`30–37.5 us` $\rightarrow$ `est_sun_rot_x/y` become `(0xfef39e9a, 0x40000000)`**: 1 `CORDIC_ROT` op — the long `pcmac_valid = 1` block (`~33–36.5 us`, `pcmac_addr = 0x50000028` visible in your screenshot) is PicoRV32 waiting on `X_OUT` (`pcmac_ready` auto-stalls until all 24 rotation iterations complete), followed by reading `Y_OUT` (`0x5000002C`).
+
+And at **`40 us`**, `gpio_out` switches from `01` to `55` (lock complete) and `nav_status` becomes `0x00000011` (`valid=1`, `seq=1`).
+
+
+**No — running the full CubeSat SoC testcase (`PicoRV32` + `P-CMAC` + multi-sensor loop) within `100 ns` on real Spartan-7 hardware is physically not possible.** Here is the exact quantitative breakdown of why, and what *can* vs. *cannot* run in `< 100 ns`:
+
+---
+
+### 1. Hard Physical Limits on Spartan-7 (`xc7s50csga324-1`)
+
+1. **Clock Period Constraint ($F_{\max} \approx 25.89\text{ MHz}$)**:
+   - From [impl_timing.rpt](file:///C:/Users/santh/OneDrive/Dokumen/EDUCATION%20IN%20ECE/VLSI/Projects/CubeSat/phase2_test/reports/impl_timing.rpt#L127-L155), the implemented design closes timing at **25.0 MHz (`40 ns` per clock cycle)** with `WNS = +1.372 ns` (worst-case pipeline stage delay = `38.628 ns`).
+   - In **`100 ns`**, the FPGA only gets **2.5 clock cycles** ($\frac{100\text{ ns}}{40\text{ ns}} = 2.5$).
+2. **Sequential Execution Requirements**:
+   - **CPU + Multi-Sensor Loop (`tb_onecase`)**: Needs **1,019 clock cycles** (`40,760 ns` / **40.76 µs** at 25 MHz) from reset release to lock, or **817 cycles (`32.68 µs`)** per sensor update after boot, because PicoRV32 executes instructions sequentially (~4–8 cycles/instruction) and `P-CMAC` runs 8 sequential math calls.
+   - **Even Without the CPU (Hardware-Only FSM)**: A single 24-iteration `P(32,2)` CORDIC operation takes **~103 cycles** ($\approx 4.12\text{ µs}$ at 25 MHz); even a single 3-stage `posar_fma_pipe` call takes `4–5` cycles (`160–200 ns`).
+3. **Why Unrolling Everything into Pure Combinational Logic Won't Fit `< 100 ns` Either**:
+   - Earlier unpipelined synthesis measured a **single** combinational `posar_fma` stage at **75.022 ns** (`115` logic levels on `xc7s50csga324-1`). Unrolling 24 CORDIC stages + Quire + FMA combinationally without registers would push critical path delay far past several hundred nanoseconds and exceed the `32,600` LUT budget of the Spartan-7 (`xc7s50`, currently at `56.63%` utilization).
+
+---
+
+### 2. What *Is* Possible Depending on Your Goal
+
+| Goal | Minimum Time on `xc7s50csga324-1` | Notes |
+|---|---|---|
+| **Full CubeSat SoC (`flyattitude_soc`, multi-sensor loop)** | **~32.68 µs** (`817` cycles after boot @ 25 MHz) | Current design; ~30,600 sensor frames/sec rate (well above real CubeSat 10–100 Hz ADCS rates). |
+| **Hardware-only FSM driving `P-CMAC` (removing PicoRV32 CPU overhead)** | **~4.5 – 6 µs** (`~120–150` cycles @ 25 MHz) | Would require replacing software control with a dedicated parallel FSM; still `> 45×` longer than 100 ns. |
+| **Single combinational Posit FMA/PAU operation (`posar_fma` alone, no CPU/CORDIC)** | **~75 ns** (real hardware prop delay for `P(32,2)` FMA; `< 50 ns` for `P(16,1)`) | **Only** a standalone combinational arithmetic block fits within `100 ns`. |
+| **Artificially shrinking `CLK_PERIOD_NS` in behavioral sim** | *(Not real timing)* | Setting `CLK_PERIOD_NS = 0.08` (`12.5 GHz`) would finish 1,019 cycles in ~82 ns of *behavioral* sim time, but is physically impossible on Spartan-7 and **invalid for timing verification**. |
+
+---
+
+### Bottom Line
+- For **timing verification** of the real CubeSat SoC (`25 MHz` hardware clock), **`40.76 µs` (`1,019` cycles)** is genuine hardware performance (`30.6 kHz` update capability vs. typical CubeSat `10–100 Hz` control loops).
+- In Vivado Behavioral Simulation GUI, you do **not** need everything to finish inside the default `1000 ns` startup window—simply type `run all` (which runs to `$stop` at `40,860 ns` / `40.86 µs`), then `run 100ns` to verify the held state.
+
+
+Ran search all FP64/FPU references in phase2_test
+
+**Yes, you can remove the IEEE-754 FP64 FPU (`u_fp64_accel` / `double_multiplier`) completely and run strictly on `P-CMAC` (`PAU` + FMA + 512-bit Quire + CORDIC) with zero functional problems.**
+
+---
+
+### 1. Why Removing It Causes No Issues Right Now
+- **Unused by Firmware & Testbenches**: Nothing in [flyattitude_nav.s](file:///C:/Users/santh/OneDrive/Dokumen/EDUCATION%20IN%20ECE/VLSI/Projects/CubeSat/phase2_test/firmware/flyattitude_nav.s), [tb_pcmac_verif.v](file:///C:/Users/santh/OneDrive/Dokumen/EDUCATION%20IN%20ECE/VLSI/Projects/CubeSat/phase2_test/tb/tb_pcmac_verif.v), [tb_flyattitude_soc.v](file:///C:/Users/santh/OneDrive/Dokumen/EDUCATION%20IN%20ECE/VLSI/Projects/CubeSat/phase2_test/tb/tb_flyattitude_soc.v), or [tb_onecase.v](file:///C:/Users/santh/OneDrive/Dokumen/EDUCATION%20IN%20ECE/VLSI/Projects/CubeSat/phase2_test/tb/tb_onecase.v) ever accesses `0x2000_0000` (`u_fp64_accel`).
+- **Safe Bus Unmapping**: In [soc_bus_interconnect.v](file:///C:/Users/santh/OneDrive/Dokumen/EDUCATION%20IN%20ECE/VLSI/Projects/CubeSat/phase2_test/rtl/soc/soc_bus_interconnect.v#L122-L141), removing Slave 2 (making `0x2000_xxxx` fall into `sel_unmapped`) safely responds with `unmapped_ready` and `32'hDEADBEEF` instead of hanging the CPU if an accidental access ever occurred.
+- **Dynamic Range Check (`P(32,2)`)**: With `ES=2`, Posit(32,2) spans up to $\text{maxpos} = 2^{4(32-2)} = 2^{120} \approx 1.33\times 10^{36}$, which easily covers CubeSat attitude quaternions, angles, LEO positions ($r \approx 6.87\times 10^6\text{ m}$), and even Earth's gravitational constant ($\mu \approx 3.986\times 10^{14}\text{ m}^3/\text{s}^2$) without needing FP64. *(Note: if you later test **`P(16,1)`**, whose $\text{maxpos} = 2^{28} \approx 2.68\times 10^8$, you just scale orbital distances to km instead of meters.)*
+
+---
+
+### 2. What You Gain vs. What You Give Up
+- **Gains**: Frees **585 LUTs, 755 FFs, and 9 DSP48 blocks** on `xc7s50csga324-1` (dropping total SoC DSPs from `25` to `16`) and eliminates the `[Synth 8-3332] u_mult/product_reg[47]` warning from `fp64_mmio_accel`.
+- **Only Tradeoffs**:
+  1. You no longer have an on-chip IEEE-754 FP64 multiplier inside `flyattitude_soc` if you want side-by-side FPGA area/DSP numbers against `P-CMAC` *(though you already captured those numbers in [impl_utilization_hier.rpt](file:///C:/Users/santh/OneDrive/Dokumen/EDUCATION%20IN%20ECE/VLSI/Projects/CubeSat/phase2_test/reports/impl_utilization_hier.rpt#L27-L29))*.
+  2. PicoRV32 (`RV32IM`) has no hardware float ISA instructions (`RV32F/D`), so any future firmware code must keep doing non-integer math through **`P-CMAC` (`0x5000_0000`)** rather than hardware IEEE floats.
+
+If you want, I can remove `u_fp64_accel` / `double_multiplier` from [flyattitude_soc.v](file:///C:/Users/santh/OneDrive/Dokumen/EDUCATION%20IN%20ECE/VLSI/Projects/CubeSat/phase2_test/rtl/soc/flyattitude_soc.v) and [soc_bus_interconnect.v](file:///C:/Users/santh/OneDrive/Dokumen/EDUCATION%20IN%20ECE/VLSI/Projects/CubeSat/phase2_test/rtl/soc/soc_bus_interconnect.v) and update `run_all_p2.ps1` cleanly.
