@@ -2,9 +2,13 @@
 
 ### An Onboard Attitude and Orbit Navigation SoC for CubeSat
 
-\<p align="center">   \<strong>A RISC-V based navigation architecture with a custom Posit FMA–CORDIC hardware accelerator\</strong> \</p>
+**A RISC-V-based navigation architecture with a custom Posit FMA–CORDIC hardware accelerator.**
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Platform-FPGA-blue?style=for-the-badge&logo=xilinx](https://img.shields.io/badge/Platform-FPGA-blue?style=for-the-badge\&logo=xilinx)" alt="FPGA">   \<img src="[https://img.shields.io/badge/Processor-PicoRV32-orange?style=for-the-badge](https://img.shields.io/badge/Processor-PicoRV32-orange?style=for-the-badge)" alt="RISC-V">   \<img src="[https://img.shields.io/badge/HDL-Verilog%20%7C%20SystemVerilog-green?style=for-the-badge](https://img.shields.io/badge/HDL-Verilog%20%7C%20SystemVerilog-green?style=for-the-badge)" alt="HDL">   \<img src="[https://img.shields.io/badge/Target-Spartan--7-purple?style=for-the-badge](https://img.shields.io/badge/Target-Spartan--7-purple?style=for-the-badge)" alt="Spartan-7">   \<img src="[https://img.shields.io/badge/Simulation-Vivado-red?style=for-the-badge](https://img.shields.io/badge/Simulation-Vivado-red?style=for-the-badge)" alt="Vivado"> \</p>
+![FPGA](https://img.shields.io/badge/Platform-FPGA-blue?style=for-the-badge&logo=xilinx)
+![RISC-V](https://img.shields.io/badge/Processor-PicoRV32-orange?style=for-the-badge)
+![HDL](https://img.shields.io/badge/HDL-Verilog%20%7C%20SystemVerilog-green?style=for-the-badge)
+![Spartan-7](https://img.shields.io/badge/Target-Spartan--7-purple?style=for-the-badge)
+![Vivado](https://img.shields.io/badge/Simulation-Vivado-red?style=for-the-badge)
 
 ---
 
@@ -38,15 +42,15 @@ flowchart TB
 
 ### Core Architecture Components
 
-| Component                | Function                                                 |
-| ------------------------ | -------------------------------------------------------- |
-| PicoRV32                 | RISC-V control processor                                 |
-| Posit Arithmetic Unit    | Posit addition, subtraction, multiplication and division |
-| FMA / Quire              | Fused multiply-add and accumulation                      |
-| CORDIC Engine            | Rotation, vectoring and trigonometric computation        |
-| MMIO Interface           | Processor-to-coprocessor communication                   |
-| Navigation Firmware      | Coordinates navigation computations                      |
-| Verification Environment | Testbenches and reference-model comparison               |
+| Component | Function |
+|---|---|
+| PicoRV32 | RISC-V control processor |
+| Posit Arithmetic Unit | Posit addition, subtraction, multiplication and division |
+| FMA / Quire | Fused multiply-add and accumulation |
+| CORDIC Engine | Rotation, vectoring and trigonometric computation |
+| MMIO Interface | Processor-to-coprocessor communication |
+| Navigation Firmware | Coordinates navigation computations |
+| Verification Environment | Testbenches and reference-model comparison |
 
 ## ⚙️ Key Technical Features
 
@@ -86,11 +90,11 @@ The initial verification workflow uses simulated or replayed sensor datasets.
 
 The repository is organized into three development phases.
 
-| Phase   | Focus                                                                  |
-| ------- | ---------------------------------------------------------------------- |
+| Phase | Focus |
+|---|---|
 | Phase 1 | RTL integration, arithmetic verification and initial CORDIC/SoC checks |
-| Phase 2 | Expanded Posit datapath and FMA–CORDIC integration                     |
-| Phase 3 | FPU-free P(16,1) datapath and FPGA implementation evaluation           |
+| Phase 2 | Expanded Posit datapath and FMA–CORDIC integration |
+| Phase 3 | FPU-free P(16,1) datapath and FPGA implementation evaluation |
 
 Each phase has its own RTL, testbenches, reference models, scripts and reports.
 
@@ -106,31 +110,34 @@ The following results are reported in the respective project phase documentation
 
 ### Phase 3 — P(16,1), FPU-Free Configuration
 
-| Verification                         |         Result |
-| ------------------------------------ | -------------: |
-| P-CMAC verification testbench        | 254 / 254 PASS |
-| SoC integration testbench            |     3 / 3 PASS |
-| End-to-end navigation test           |           PASS |
-| CPU trap during tested SoC scenarios |              0 |
+| Verification | Result |
+|---|---:|
+| P-CMAC verification testbench | 254 / 254 PASS |
+| SoC integration testbench | 3 / 3 PASS |
+| End-to-end navigation test | PASS |
+| CPU trap during tested SoC scenarios | 0 |
 
 The Phase 3 end-to-end test reports **987 clock cycles (39.48 μs)** at a 25 MHz system clock.
 
 ### Numerical Error Analysis
 
-
+![Posit CORDIC Numerical Error Analysis](phase3/plots/pcmac_error_analysis.png)
 
 *Posit CORDIC numerical error analysis from the Phase 3 verification results.*
 
 ### Navigation Verification Plots
 
-\<p align="center">
-&#x20; \<img src="phase1/plots/nav_convergence_bcd.png" width="48%" alt="Navigation convergence">
-&#x20; \<img src="phase1/plots/nav_faults_outage.png" width="48%" alt="Navigation fault and outage analysis">
-\</p>
+![Navigation Convergence](phase1/plots/nav_convergence_bcd.png)
 
-\<p align="center">
-&#x20; \<img src="phase1/plots/nav_noise_sweep.png" width="70%" alt="Navigation noise sweep">
-\</p>
+*Navigation convergence analysis.*
+
+![Navigation Faults and Outage Analysis](phase1/plots/nav_faults_outage.png)
+
+*Navigation performance under fault and outage conditions.*
+
+![Navigation Noise Sweep](phase1/plots/nav_noise_sweep.png)
+
+*Navigation performance across different noise levels.*
 
 ## 📈 FPGA Implementation Comparison
 
@@ -138,34 +145,37 @@ Phase 3 compares the P(16,1), FPU-free implementation against the Phase 2 P(32,2
 
 **Target FPGA:** Xilinx Spartan-7 XC7S50CSGA324-1
 
-| FPGA Metric             | Phase 2: P(32,2) + FPU | Phase 3: P(16,1), No FPU |
-| ----------------------- | ---------------------: | -----------------------: |
-| Slice LUTs              |                 18,461 |                    9,963 |
-| Slice Registers         |                  6,322 |                    4,100 |
-| DSP48 Blocks            |                     25 |                        7 |
-| Block RAM               |                      4 |                        4 |
-| Setup Slack (WNS)       |              +1.372 ns |               +12.894 ns |
-| Estimated Fmax          |            \~25.89 MHz |              \~36.89 MHz |
-| Estimated Dynamic Power |                0.040 W |                  0.034 W |
+| FPGA Metric | Phase 2: P(32,2) + FPU | Phase 3: P(16,1), No FPU |
+|---|---:|---:|
+| Slice LUTs | 18,461 | 9,963 |
+| Slice Registers | 6,322 | 4,100 |
+| DSP48 Blocks | 25 | 7 |
+| Block RAM | 4 | 4 |
+| Setup Slack (WNS) | +1.372 ns | +12.894 ns |
+| Estimated Fmax | ~25.89 MHz | ~36.89 MHz |
+| Estimated Dynamic Power | 0.040 W | 0.034 W |
 
 ### Resource Utilization
 
-| Resource      | Reduction in Phase 3 |
-| ------------- | -------------------: |
-| LUTs          |                46.0% |
-| Flip-Flops    |                35.1% |
-| DSP48 Blocks  |                72.0% |
-| Dynamic Power |                15.0% |
+| Resource | Reduction in Phase 3 |
+|---|---:|
+| LUTs | 46.0% |
+| Flip-Flops | 35.1% |
+| DSP48 Blocks | 72.0% |
+| Dynamic Power | 15.0% |
 
 ### FPGA Performance Summary
 
-
-
-*The numerical error plot complements the FPGA implementation metrics. Refer to the Phase 3 reports for detailed timing, utilization, power and DRC results.*
+The numerical error plot complements the FPGA implementation metrics. Refer to the Phase 3 reports for detailed timing, utilization, power and DRC results.
 
 ## 🧪 Tools and Technologies
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Verilog-HDL-blue?style=flat-square](https://img.shields.io/badge/Verilog-HDL-blue?style=flat-square)" alt="Verilog">   \<img src="[https://img.shields.io/badge/SystemVerilog-Verification-green?style=flat-square](https://img.shields.io/badge/SystemVerilog-Verification-green?style=flat-square)" alt="SystemVerilog">   \<img src="[https://img.shields.io/badge/Xilinx-Vivado-red?style=flat-square&logo=amd](https://img.shields.io/badge/Xilinx-Vivado-red?style=flat-square\&logo=amd)" alt="Vivado">   \<img src="[https://img.shields.io/badge/Python-Reference%20Models-yellow?style=flat-square&logo=python](https://img.shields.io/badge/Python-Reference%20Models-yellow?style=flat-square\&logo=python)" alt="Python">   \<img src="[https://img.shields.io/badge/MATLAB-Navigation%20Simulation-orange?style=flat-square&logo=mathworks](https://img.shields.io/badge/MATLAB-Navigation%20Simulation-orange?style=flat-square\&logo=mathworks)" alt="MATLAB">   \<img src="[https://img.shields.io/badge/RISC--V-Processor-purple?style=flat-square](https://img.shields.io/badge/RISC--V-Processor-purple?style=flat-square)" alt="RISC-V"> \</p>
+![Verilog](https://img.shields.io/badge/Verilog-HDL-blue?style=flat-square)
+![SystemVerilog](https://img.shields.io/badge/SystemVerilog-Verification-green?style=flat-square)
+![Vivado](https://img.shields.io/badge/Xilinx-Vivado-red?style=flat-square&logo=amd)
+![Python](https://img.shields.io/badge/Python-Reference%20Models-yellow?style=flat-square&logo=python)
+![MATLAB](https://img.shields.io/badge/MATLAB-Navigation%20Simulation-orange?style=flat-square&logo=mathworks)
+![RISC-V](https://img.shields.io/badge/RISC--V-Processor-purple?style=flat-square)
 
 - **RTL Design:** Verilog, SystemVerilog
 - **Processor:** PicoRV32 RISC-V
@@ -261,13 +271,13 @@ Future development directions include:
 - Further optimization for area, timing and power.
 - Exploration of radiation-aware and fault-tolerant hardware techniques.
 
-**Note:** The current documented verification uses simulated or replayed sensor data. The project should not be interpreted as a flight-qualified or space-deployed navigation system.
+> **Note:** The current documented verification uses simulated or replayed sensor data. The project should not be interpreted as a flight-qualified or space-deployed navigation system.
 
 ## 👨‍💻 Project Team
 
-**Team Name:** FlyLogic
-**Team ID:** M2026-095
-**Institution:** Bannari Amman Institute of Technology
+**Team Name:** FlyLogic  
+**Team ID:** M2026-095  
+**Institution:** Bannari Amman Institute of Technology  
 **Event:** VConnecTech Engineering Marathon 2026
 
 **Project Role:** Team Lead & SoC Integration
@@ -284,6 +294,4 @@ Future development directions include:
 
 ---
 
-\<p align="center">
-&#x20; \<strong>FlyAttitude — Efficient Onboard Computation for Next-Generation Small Satellites 🚀\</strong>
-\</p>
+**FlyAttitude — Efficient Onboard Computation for Next-Generation Small Satellites 🚀**
